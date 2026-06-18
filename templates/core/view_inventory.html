@@ -1,0 +1,41 @@
+{% extends 'core/base.html' %}
+{% block title %}Inventory - PharmaShield{% endblock %}
+{% block content %}
+<div class="bg-white rounded-lg shadow p-6 mt-8">
+    <h2 class="text-2xl font-bold text-slate-900 mb-4">Medicine Inventory</h2>
+    <p class="text-slate-600 mb-4">{{ total }} total medicine batches</p>
+
+    {% if records %}
+    <div class="overflow-x-auto">
+        <table class="w-full text-sm border border-slate-200">
+            <thead class="bg-slate-50 border-b">
+                <tr>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Batch ID</th>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Medicine</th>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Type</th>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Quantity</th>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Expiry</th>
+                    <th class="px-4 py-2 text-left font-semibold text-slate-900">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in records %}
+                <tr class="border-b hover:bg-slate-50">
+                    <td class="px-4 py-2">{{ row.batch_id }}</td>
+                    <td class="px-4 py-2">{{ row.medicine_name }}</td>
+                    <td class="px-4 py-2">{{ row.type }}</td>
+                    <td class="px-4 py-2">{{ row.quantity }}</td>
+                    <td class="px-4 py-2">{{ row.expiry_date }}</td>
+                    <td class="px-4 py-2 {% if row.status == 'EXPIRED' %}text-red-600{% elif row.status == 'REJECTED' %}text-orange-600{% else %}text-green-600{% endif %}">
+                        {{ row.status }}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <p class="text-slate-600">No stock records found. Please upload dataset or add stock.</p>
+    {% endif %}
+</div>
+{% endblock %}

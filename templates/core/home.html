@@ -1,0 +1,137 @@
+{% extends 'core/base.html' %}
+
+{% block title %}MedSafe 360 - Smart Medicine Storage & Monitoring System{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-gradient-to-br from-green-50 via-white to-emerald-50">
+    <!-- Hero Section -->
+    <section class="pt-20 pb-32 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl sm:text-6xl font-bold text-slate-900 mb-6 leading-tight">
+                    Smart <span class="text-green-600">Medicine Storage</span> & Monitoring
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Medicines must be stored under controlled environmental conditions to retain their quality and safety. 
+                    <strong>MedSafe 360</strong> ensures real-time tracking, expiry prediction, and intelligent alerts using IoT and machine learning.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="{% url 'register' %}" class="px-8 py-4 bg-green-600 text-white rounded-lg hover:bg-green-700 font-semibold text-lg transition transform hover:scale-105">
+                        Get Started Free
+                    </a>
+                    <a href="{% url 'login' %}" class="px-8 py-4 bg-white text-green-600 border-2 border-green-600 rounded-lg hover:bg-green-50 font-semibold text-lg transition">
+                        Sign In
+                    </a>
+                </div>
+            </div>
+
+            <!-- Feature Highlights -->
+            <div class="grid md:grid-cols-3 gap-8 mt-20">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M12 20a8 8 0 100-16 8 8 0 000 16z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Environmental Monitoring</h3>
+                    <p class="text-slate-600">Track temperature, humidity, and movement conditions in real-time to ensure medicine safety.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c.627 0 1.225.16 1.758.46A4 4 0 1116 16h-2m-2 4v-4H8" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Expiry Prediction</h3>
+                    <p class="text-slate-600">Predict and classify near-expiry and expired medicines to prevent wastage and health risks.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m0 6a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Smart Alerts</h3>
+                    <p class="text-slate-600">Receive automatic notifications when medicines are displaced, expired, or exposed to unsafe conditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Modules Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 text-center mb-12">System Features</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 border-l-4 border-green-600 bg-green-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Authentication & Role Access</h3>
+                    <p class="text-slate-600">Separate dashboards for pharmacies, doctors, and administrators with secure role-based access.</p>
+                </div>
+                <div class="p-6 border-l-4 border-emerald-600 bg-emerald-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Inventory Management</h3>
+                    <p class="text-slate-600">Add, update, and track medicine stock with expiry date and supplier details.</p>
+                </div>
+                <div class="p-6 border-l-4 border-teal-600 bg-teal-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Sensor Integration</h3>
+                    <p class="text-slate-600">IoT sensors monitor environmental factors and automatically log readings in the system.</p>
+                </div>
+                <div class="p-6 border-l-4 border-lime-600 bg-lime-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Automated Alerts</h3>
+                    <p class="text-slate-600">Email and dashboard notifications for unsafe conditions, expiries, and displacements.</p>
+                </div>
+                <div class="p-6 border-l-4 border-green-700 bg-green-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Dashboard & Analytics</h3>
+                    <p class="text-slate-600">Interactive dashboards showing expiry trends, environmental graphs, and stock usage.</p>
+                </div>
+                <div class="p-6 border-l-4 border-emerald-700 bg-emerald-50 rounded-lg">
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Insight Generation</h3>
+                    <p class="text-slate-600">Get insights like near-expiry frequency, supplier quality, and degradation patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-green-50 to-emerald-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 text-center mb-12">How MedSafe 360 Works</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">1</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Register</h3>
+                    <p class="text-slate-600">Sign up as a store, hospital, or admin to access your dashboard.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">2</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Connect Sensors</h3>
+                    <p class="text-slate-600">Integrate IoT devices for temperature, humidity, and motion detection.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">3</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Monitor & Track</h3>
+                    <p class="text-slate-600">View real-time environmental data and medicine stock insights.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">4</div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Get Alerts & Analytics</h3>
+                    <p class="text-slate-600">Receive automatic alerts and analyze system-generated reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-green-600">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ensure Medicine Safety & Reduce Wastage</h2>
+            <p class="text-xl text-green-100 mb-8">MedSafe 360 helps pharmacies and hospitals manage storage, safety, and efficiency with IoT and AI-powered intelligence.</p>
+            <a href="{% url 'register' %}" class="inline-block px-8 py-4 bg-white text-green-600 rounded-lg hover:bg-green-50 font-semibold text-lg transition transform hover:scale-105">
+                Start Monitoring Now
+            </a>
+        </div>
+    </section>
+
+</div>
+{% endblock %}

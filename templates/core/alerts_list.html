@@ -1,0 +1,36 @@
+{% extends 'core/base.html' %}
+{% block title %}Active Alerts - PharmaShield{% endblock %}
+{% block content %}
+<div class="bg-white rounded-lg shadow p-6 mt-8">
+    <h2 class="text-2xl font-bold text-slate-900 mb-4">Active Alerts</h2>
+
+    {% if alerts %}
+    <div class="space-y-3">
+        {% for alert in alerts %}
+        <div class="border-l-4 pl-4 py-3 rounded shadow-sm 
+                    {% if alert.color == 'red' %}border-red-600 bg-red-50
+                    {% elif alert.color == 'orange' %}border-orange-600 bg-orange-50
+                    {% elif alert.color == 'yellow' %}border-yellow-500 bg-yellow-50
+                    {% else %}border-green-600 bg-green-50{% endif %}">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h3 class="font-semibold text-slate-900">{{ alert.type }}</h3>
+                    <p class="text-sm text-slate-700">{{ alert.message }}</p>
+                    <p class="text-xs text-slate-500">Batch: {{ alert.batch_id }}</p>
+                </div>
+                <span class="text-sm font-bold uppercase 
+                             {% if alert.color == 'red' %}text-red-700
+                             {% elif alert.color == 'orange' %}text-orange-700
+                             {% elif alert.color == 'yellow' %}text-yellow-700
+                             {% else %}text-green-700{% endif %}">
+                    {{ alert.urgency }}
+                </span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+        <p class="text-slate-600">No active alerts at this time 🎉</p>
+    {% endif %}
+</div>
+{% endblock %}

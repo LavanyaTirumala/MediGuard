@@ -1,0 +1,134 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Smart Stock Dashboard - PharmaShield{% endblock %}
+
+{% block content %}
+<div class="space-y-8">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-green-700 to-indigo-900 text-white rounded-lg p-8 shadow">
+        <h1 class="text-3xl font-bold mb-2">Welcome, {{ user.first_name|default:user.username }}</h1>
+        <p class="text-green-100">Real-time IoT Monitoring of Stock, Quality & Expiry</p>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a href="{% url 'upload_dataset' %}" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-l-4 border-green-600">
+            <h3 class="text-lg font-semibold text-slate-900 mb-2">Add New Stock</h3>
+            <p class="text-slate-600">Register a new medicine batch with details</p>
+        </a>
+        <a href="{% url 'store_dashboard' %}" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-l-4 border-green-600"></a>
+            <h3 class="text-lg font-semibold text-slate-900 mb-2">View Inventory</h3>
+            <p class="text-slate-600">{{ total_batches }} total medicine batches</p>
+        </a>
+        <a href="{% url 'alerts_list' %}" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition border-l-4 border-red-600">
+            <h3 class="text-lg font-semibold text-slate-900 mb-2">Active Alerts</h3>
+            <p class="text-slate-600">{{ active_alerts|length }} unresolved alerts</p>
+        </a>
+    </div>
+
+    <!-- Live IoT Sensor Data -->
+    <div class="bg-white rounded-lg shadow p-6">
+        <div class="flex justify-between items-center mb-4">
+            <h2 class="text-2xl font-bold text-slate-900">Live Environmental Data</h2>
+            <button id="refresh-sensor-data" class="text-sm bg-green-600 text-white px-3 py-1.5 rounded hover:bg-green-700">Refresh</button>
+        </div>
+        <div id="sensor-live-data" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {% for sensor in sensor_data %}
+            <div class="border border-slate-200 rounded-lg p-4 hover:bg-slate-50 transition">
+                <h3 class="font-semibold text-slate-900">{{ sensor.medicine_name }}</h3>
+                <p class="text-sm text-slate-500">Batch: {{ sensor.batch_id }}</p>
+                <div class="mt-3 space-y-1 text-sm">
+                    <p>🌡️ <b>Temp:</b> {{ sensor.temperature }} °C</p>
+                    <p>💧 <b>Humidity:</b> {{ sensor.humidity }} %</p>
+                    <p>⚙️ <b>Pressure:</b> {{ sensor.pressure }} hPa</p>
+                    <p>📦 <b>Status:</b> 
+                        <span class="{% if sensor.status == 'EXPIRED' %}text-red-600{% elif sensor.status == 'REJECTED' %}text-orange-600{% else %}text-green-600{% endif %}">
+                            {{ sensor.status }}
+                        </span>
+                    </p>
+                </div>
+            </div>
+            {% empty %}
+            <p class="text-slate-600">No live data yet. Connect IoT devices or import dataset.</p>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Expiry Summary -->
+    <div class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-4">Expiry Summary</h2>
+        {% if expiry_data %}
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead class="bg-slate-50 border-b">
+                        <tr>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-900">Batch ID</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-900">Medicine</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-900">Expiry Date</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-900">Days Remaining</th>
+                            <th class="px-4 py-2 text-left font-semibold text-slate-900">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in expiry_data|slice:":10" %}
+                        <tr class="border-b hover:bg-slate-50">
+                            <td class="px-4 py-2">{{ item.batch_id }}</td>
+                            <td class="px-4 py-2">{{ item.medicine_name }}</td>
+                            <td class="px-4 py-2">{{ item.expiry_date }}</td>
+                            <td class="px-4 py-2 {% if item.days_to_expiry <= 0 %}text-red-600{% elif item.days_to_expiry <= 30 %}text-orange-600{% else %}text-green-600{% endif %}">
+                                {{ item.days_to_expiry }}
+                            </td>
+                            <td class="px-4 py-2">
+                                {% if item.days_to_expiry <= 0 %}
+                                    <span class="text-red-600 font-semibold">Expired</span>
+                                {% elif item.days_to_expiry <= 30 %}
+                                    <span class="text-orange-600 font-semibold">Near Expiry</span>
+                                {% else %}
+                                    <span class="text-green-600">Safe</span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <p class="text-slate-600">No expiry data found.</p>
+        {% endif %}
+    </div>
+
+    <!-- Environmental Trends (Chart Ready Section) -->
+    <div class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold text-slate-900 mb-4">Environmental Trends</h2>
+        <p class="text-slate-600 mb-2">Historical averages over past week (auto-generated from logs)</p>
+        <div id="sensor-chart" class="h-64 flex items-center justify-center text-slate-400">
+            <p>📊 Chart Coming Soon (integrate with Chart.js or D3.js)</p>
+        </div>
+    </div>
+</div>
+
+<!-- Live Update Script -->
+<script>
+document.getElementById("refresh-sensor-data").addEventListener("click", function() {
+    fetch("{% url 'live_sensor_api' %}")
+    .then(response => response.json())
+    .then(data => {
+        const container = document.getElementById("sensor-live-data");
+        container.innerHTML = "";
+        data.forEach(sensor => {
+            container.innerHTML += `
+                <div class="border border-slate-200 rounded-lg p-4 hover:bg-slate-50 transition">
+                    <h3 class="font-semibold text-slate-900">${sensor.medicine_name}</h3>
+                    <p class="text-sm text-slate-500">Batch: ${sensor.batch_id}</p>
+                    <div class="mt-3 space-y-1 text-sm">
+                        <p>🌡️ <b>Temp:</b> ${sensor.temperature} °C</p>
+                        <p>💧 <b>Humidity:</b> ${sensor.humidity} %</p>
+                        <p>⚙️ <b>Pressure:</b> ${sensor.pressure} hPa</p>
+                        <p>📦 <b>Status:</b> ${sensor.status}</p>
+                    </div>
+                </div>`;
+        });
+    });
+});
+</script>
+{% endblock %}

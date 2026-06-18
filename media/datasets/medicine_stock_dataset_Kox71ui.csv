@@ -1,0 +1,1001 @@
+Batch_ID,Medicine_Name,Type,Manufacturing_Date,Expiry_Date,Quantity,Unit_Type,Storage_Location,Status,Supplier,Temperature(°C),Humidity(%),Pressure(hPa),Days_To_Expiry,Role_Assigned
+BATCH-1000,Calcium Tablet,Tablet,2025-03-31,2028-02-23,150,Bottles,Shelf-B,CONSUMED,MediCare Ltd,26.49,48.62,1019.48,834,Admin
+BATCH-1001,Omeprazole,Capsule,2025-03-24,2026-02-17,57,Bottles,Shelf-B,EXPIRED,BioPharma India,29.57,47.66,1010.66,98,Admin
+BATCH-1002,Atorvastatin,Syrup,2023-04-23,2025-12-13,369,Vials,Shelf-B,REJECTED,BioPharma India,29.74,57.67,1008.31,32,Store Manager
+BATCH-1003,Insulin,Tablet,2023-03-10,2026-04-08,91,Vials,Shelf-C,DISCARDED,HealthPlus Pharma,26.63,45.37,1008.34,148,Admin
+BATCH-1004,Insulin,Injection,2025-01-11,2026-02-09,204,Strips,Shelf-C,DISCARDED,BioPharma India,25.73,30.87,995.75,90,Store Manager
+BATCH-1005,Insulin,Tablet,2023-04-09,2025-05-18,284,Strips,Fridge-1,AVAILABLE,BioPharma India,23.31,39.87,1016.14,-177,Store Manager
+BATCH-1006,Pain Relief Gel,Injection,2023-09-12,2025-01-20,370,Strips,Shelf-A,CONSUMED,SunLife Drugs,22.28,35.88,1027.66,-295,Admin
+BATCH-1007,Pain Relief Gel,Syrup,2025-01-12,2026-12-02,152,Vials,Cold Storage,DISCARDED,HealthPlus Pharma,24.32,50.68,998.75,386,Store Manager
+BATCH-1008,Vitamin C,Syrup,2023-06-09,2025-01-02,369,Strips,Fridge-2,CONSUMED,BioPharma India,23.37,51.11,1001.49,-313,Admin
+BATCH-1009,Cough Syrup,Capsule,2024-04-02,2025-10-30,483,Bottles,Cold Storage,DISCARDED,MediCare Ltd,26.13,43.99,1010.08,-12,Admin
+BATCH-1010,Pain Relief Gel,Tablet,2024-06-06,2026-05-17,147,Strips,Shelf-B,EXPIRED,SunLife Drugs,23.19,68.52,1012.87,187,Admin
+BATCH-1011,Calcium Tablet,Capsule,2024-03-16,2026-10-30,244,Bottles,Shelf-C,CONSUMED,HealthPlus Pharma,21.83,58.23,1000.79,353,Store Manager
+BATCH-1012,Iron Syrup,Capsule,2023-09-06,2025-08-14,195,Bottles,Shelf-B,EXPIRED,CureWell Labs,25.63,30.4,999.72,-89,Admin
+BATCH-1013,Insulin,Tablet,2025-01-03,2026-04-04,331,Bottles,Cold Storage,REJECTED,BioPharma India,25.59,57.38,1014.71,144,Admin
+BATCH-1014,Azithromycin,Capsule,2023-08-24,2025-10-11,280,Packets,Fridge-2,AVAILABLE,MediCare Ltd,24.65,46.99,998.21,-31,Store Manager
+BATCH-1015,Insulin,Injection,2025-01-01,2026-08-24,232,Bottles,Fridge-1,AVAILABLE,SunLife Drugs,22.84,45.39,1023.57,286,Admin
+BATCH-1016,Atorvastatin,Tablet,2023-07-25,2025-03-21,440,Bottles,Shelf-B,DISCARDED,HealthPlus Pharma,26.03,32.37,1016.24,-235,Admin
+BATCH-1017,Omeprazole,Injection,2023-12-12,2024-10-26,67,Packets,Shelf-C,CONSUMED,MediCare Ltd,23.84,43.23,1019.12,-381,Admin
+BATCH-1018,Omeprazole,Tablet,2025-01-28,2027-12-13,258,Strips,Fridge-2,CONSUMED,HealthPlus Pharma,28.09,59.31,1004.61,762,Store Manager
+BATCH-1019,Atorvastatin,Syrup,2024-07-28,2026-11-15,456,Vials,Shelf-B,EXPIRED,HealthPlus Pharma,24.07,53.31,1022.76,369,Store Manager
+BATCH-1020,Azithromycin,Injection,2024-02-02,2026-05-11,241,Strips,Shelf-B,CONSUMED,MediCare Ltd,23.56,48.14,1001.94,181,Store Manager
+BATCH-1021,Paracetamol,Syrup,2023-09-01,2025-02-07,13,Strips,Cold Storage,AVAILABLE,HealthPlus Pharma,21.41,58.13,1026.56,-277,Admin
+BATCH-1022,Paracetamol,Injection,2025-02-12,2027-05-19,131,Packets,Cold Storage,REJECTED,HealthPlus Pharma,24.78,60.04,1016.62,554,Admin
+BATCH-1023,Iron Syrup,Capsule,2024-08-20,2027-08-28,252,Vials,Shelf-B,AVAILABLE,MediCare Ltd,23.06,53.61,1028.38,655,Store Manager
+BATCH-1024,Vitamin C,Capsule,2024-03-01,2026-04-18,452,Strips,Cold Storage,AVAILABLE,MediCare Ltd,24.89,65.65,986.8,158,Store Manager
+BATCH-1025,Iron Syrup,Injection,2025-01-04,2026-07-12,108,Bottles,Fridge-2,REJECTED,HealthPlus Pharma,27.47,50.87,1010.01,243,Store Manager
+BATCH-1026,Cough Syrup,Injection,2024-01-08,2025-07-16,457,Strips,Fridge-1,EXPIRED,MediCare Ltd,25.28,30.12,1010.8,-118,Admin
+BATCH-1027,Calcium Tablet,Tablet,2025-01-20,2027-12-27,444,Bottles,Shelf-B,REJECTED,CureWell Labs,26.07,64.78,1007.82,776,Store Manager
+BATCH-1028,Ibuprofen,Capsule,2025-02-24,2026-06-07,204,Strips,Fridge-1,DISCARDED,CureWell Labs,22.57,44.98,1022.15,208,Store Manager
+BATCH-1029,Azithromycin,Capsule,2024-11-18,2026-03-27,161,Bottles,Shelf-A,EXPIRED,BioPharma India,25.99,44.7,1018.13,136,Admin
+BATCH-1030,Iron Syrup,Injection,2025-02-26,2026-02-12,309,Vials,Fridge-2,EXPIRED,HealthPlus Pharma,25.29,59.69,1005.98,93,Admin
+BATCH-1031,Atorvastatin,Tablet,2024-10-17,2025-10-22,314,Strips,Cold Storage,CONSUMED,CureWell Labs,24.02,46.08,998.36,-20,Admin
+BATCH-1032,Omeprazole,Syrup,2023-09-11,2026-03-07,30,Strips,Fridge-1,EXPIRED,BioPharma India,25.89,52.61,1013.05,116,Store Manager
+BATCH-1033,Cetirizine,Syrup,2023-06-10,2026-04-08,170,Bottles,Shelf-C,REJECTED,HealthPlus Pharma,24.3,35.85,1008.79,148,Store Manager
+BATCH-1034,Metformin,Injection,2023-03-18,2024-03-26,14,Vials,Fridge-2,EXPIRED,MediCare Ltd,23.97,41.98,1011.39,-595,Admin
+BATCH-1035,Atorvastatin,Syrup,2023-11-24,2025-06-17,77,Packets,Shelf-A,CONSUMED,SunLife Drugs,26.21,68.86,1014.75,-147,Store Manager
+BATCH-1036,Cough Syrup,Capsule,2023-10-17,2026-08-02,164,Strips,Cold Storage,EXPIRED,SunLife Drugs,25.77,49.26,993.81,264,Admin
+BATCH-1037,Cough Syrup,Injection,2024-12-28,2026-02-10,390,Bottles,Shelf-C,DISCARDED,BioPharma India,24.92,50.6,1037.63,91,Admin
+BATCH-1038,Iron Syrup,Injection,2024-09-29,2027-06-29,334,Packets,Fridge-2,REJECTED,SunLife Drugs,24.42,53.02,1012.65,595,Admin
+BATCH-1039,Amoxicillin,Capsule,2024-07-16,2025-06-26,11,Packets,Shelf-B,DISCARDED,HealthPlus Pharma,21.49,61.43,1020.52,-138,Store Manager
+BATCH-1040,Atorvastatin,Capsule,2023-09-29,2024-08-03,67,Strips,Cold Storage,CONSUMED,BioPharma India,27.37,40.91,1027.03,-465,Admin
+BATCH-1041,Pain Relief Gel,Injection,2023-09-07,2026-01-19,85,Vials,Shelf-B,AVAILABLE,SunLife Drugs,20.79,55.87,1034.9,69,Store Manager
+BATCH-1042,Insulin,Tablet,2024-04-24,2025-09-21,359,Bottles,Cold Storage,AVAILABLE,SunLife Drugs,22.03,44.34,1014.0,-51,Store Manager
+BATCH-1043,Omeprazole,Syrup,2024-08-26,2027-11-24,93,Bottles,Fridge-1,AVAILABLE,HealthPlus Pharma,23.49,34.49,1013.69,743,Store Manager
+BATCH-1044,Insulin,Capsule,2023-06-10,2026-09-06,386,Bottles,Shelf-C,CONSUMED,MediCare Ltd,21.81,54.74,1003.81,299,Store Manager
+BATCH-1045,Pain Relief Gel,Tablet,2023-12-31,2025-06-10,112,Vials,Shelf-C,DISCARDED,HealthPlus Pharma,29.65,42.17,1009.78,-154,Admin
+BATCH-1046,Paracetamol,Syrup,2024-03-13,2025-12-09,152,Strips,Shelf-C,DISCARDED,BioPharma India,27.44,37.69,1015.27,28,Store Manager
+BATCH-1047,Calcium Tablet,Injection,2025-03-28,2026-05-20,459,Packets,Shelf-B,EXPIRED,SunLife Drugs,28.92,33.93,1014.85,190,Admin
+BATCH-1048,Amoxicillin,Capsule,2024-05-07,2027-03-19,412,Packets,Fridge-1,EXPIRED,BioPharma India,25.78,57.82,1000.63,493,Admin
+BATCH-1049,Azithromycin,Syrup,2024-08-08,2025-07-19,372,Vials,Shelf-A,EXPIRED,BioPharma India,21.04,55.22,1015.97,-115,Admin
+BATCH-1050,Vitamin C,Capsule,2025-02-13,2027-10-21,481,Packets,Fridge-2,DISCARDED,MediCare Ltd,25.75,53.46,1006.2,709,Store Manager
+BATCH-1051,Atorvastatin,Injection,2023-06-13,2025-05-31,177,Vials,Cold Storage,DISCARDED,BioPharma India,25.7,52.93,1005.86,-164,Admin
+BATCH-1052,Ibuprofen,Capsule,2023-06-15,2025-05-03,356,Bottles,Fridge-2,EXPIRED,SunLife Drugs,30.6,54.74,1001.09,-192,Store Manager
+BATCH-1053,Atorvastatin,Tablet,2024-06-18,2026-02-01,117,Vials,Fridge-2,EXPIRED,SunLife Drugs,26.97,40.25,1020.87,82,Store Manager
+BATCH-1054,Metformin,Capsule,2023-06-04,2024-11-03,271,Vials,Cold Storage,CONSUMED,MediCare Ltd,28.48,41.79,1022.63,-373,Store Manager
+BATCH-1055,Atorvastatin,Injection,2025-01-20,2028-03-03,497,Bottles,Cold Storage,DISCARDED,HealthPlus Pharma,26.24,58.22,1031.97,843,Admin
+BATCH-1056,Cough Syrup,Tablet,2025-03-09,2026-09-10,253,Strips,Fridge-1,REJECTED,BioPharma India,24.26,42.46,1004.1,303,Admin
+BATCH-1057,Iron Syrup,Capsule,2023-12-06,2025-11-14,134,Bottles,Cold Storage,AVAILABLE,MediCare Ltd,22.55,49.23,1016.41,3,Store Manager
+BATCH-1058,Ibuprofen,Syrup,2023-05-14,2025-08-21,247,Strips,Fridge-2,CONSUMED,MediCare Ltd,25.83,58.27,1013.13,-82,Store Manager
+BATCH-1059,Cough Syrup,Capsule,2023-06-12,2025-10-02,296,Packets,Fridge-1,EXPIRED,BioPharma India,29.36,47.35,1040.2,-40,Store Manager
+BATCH-1060,Pain Relief Gel,Capsule,2024-11-14,2027-10-11,451,Vials,Fridge-1,DISCARDED,HealthPlus Pharma,26.88,41.43,1002.29,699,Store Manager
+BATCH-1061,Insulin,Capsule,2023-07-24,2025-01-18,150,Vials,Shelf-A,DISCARDED,HealthPlus Pharma,26.45,47.77,1020.14,-297,Store Manager
+BATCH-1062,Vitamin C,Injection,2023-10-20,2024-11-05,80,Bottles,Shelf-B,REJECTED,HealthPlus Pharma,26.42,49.27,1004.53,-371,Admin
+BATCH-1063,Amoxicillin,Capsule,2024-03-04,2025-12-02,287,Vials,Fridge-1,AVAILABLE,HealthPlus Pharma,20.46,45.53,1021.56,21,Store Manager
+BATCH-1064,Azithromycin,Tablet,2023-03-04,2025-08-09,204,Vials,Shelf-A,DISCARDED,SunLife Drugs,25.64,37.54,1014.73,-94,Store Manager
+BATCH-1065,Pain Relief Gel,Capsule,2023-10-22,2026-09-21,386,Bottles,Fridge-1,CONSUMED,SunLife Drugs,26.16,41.16,1014.54,314,Store Manager
+BATCH-1066,Metformin,Tablet,2024-03-23,2025-12-27,352,Vials,Cold Storage,CONSUMED,CureWell Labs,25.17,38.57,1016.58,46,Admin
+BATCH-1067,Omeprazole,Tablet,2024-03-18,2026-09-10,298,Strips,Shelf-A,REJECTED,HealthPlus Pharma,26.68,60.83,1023.54,303,Store Manager
+BATCH-1068,Cough Syrup,Tablet,2024-08-02,2026-06-21,177,Bottles,Fridge-1,DISCARDED,SunLife Drugs,20.87,40.62,1018.15,222,Store Manager
+BATCH-1069,Cetirizine,Capsule,2024-08-10,2027-10-08,51,Vials,Shelf-A,EXPIRED,MediCare Ltd,26.54,55.15,1051.53,696,Store Manager
+BATCH-1070,Ibuprofen,Tablet,2023-02-16,2025-10-10,30,Strips,Shelf-B,CONSUMED,MediCare Ltd,26.71,61.36,1022.54,-32,Admin
+BATCH-1071,Ibuprofen,Syrup,2023-12-28,2026-09-08,68,Bottles,Fridge-1,DISCARDED,SunLife Drugs,26.95,46.85,1020.59,301,Admin
+BATCH-1072,Omeprazole,Tablet,2023-02-19,2026-04-02,93,Packets,Shelf-A,EXPIRED,MediCare Ltd,22.68,47.63,1008.15,142,Store Manager
+BATCH-1073,Omeprazole,Capsule,2024-03-15,2027-01-11,111,Strips,Fridge-2,CONSUMED,MediCare Ltd,25.25,73.15,994.33,426,Store Manager
+BATCH-1074,Pain Relief Gel,Tablet,2023-09-24,2026-09-29,31,Packets,Fridge-2,REJECTED,SunLife Drugs,27.06,33.87,1008.28,322,Admin
+BATCH-1075,Atorvastatin,Injection,2025-04-13,2028-06-25,225,Vials,Shelf-A,REJECTED,SunLife Drugs,28.27,50.64,1002.22,957,Store Manager
+BATCH-1076,Iron Syrup,Syrup,2024-02-05,2025-05-30,385,Packets,Fridge-2,EXPIRED,CureWell Labs,22.85,56.8,1005.7,-165,Store Manager
+BATCH-1077,Azithromycin,Injection,2024-05-30,2027-08-15,135,Strips,Shelf-C,REJECTED,HealthPlus Pharma,25.65,50.46,1006.48,642,Store Manager
+BATCH-1078,Omeprazole,Capsule,2024-05-16,2025-04-10,263,Packets,Shelf-B,REJECTED,HealthPlus Pharma,31.43,56.34,992.75,-215,Store Manager
+BATCH-1079,Insulin,Injection,2024-05-12,2025-12-19,460,Packets,Fridge-2,AVAILABLE,BioPharma India,25.56,43.38,1021.52,38,Admin
+BATCH-1080,Amoxicillin,Syrup,2023-04-19,2025-04-04,260,Bottles,Cold Storage,REJECTED,CureWell Labs,22.62,48.85,1018.05,-221,Store Manager
+BATCH-1081,Insulin,Tablet,2025-01-20,2026-09-13,123,Vials,Cold Storage,CONSUMED,SunLife Drugs,27.6,38.0,1009.65,306,Store Manager
+BATCH-1082,Metformin,Injection,2024-02-15,2027-01-13,291,Packets,Shelf-C,REJECTED,SunLife Drugs,23.58,43.47,1030.65,428,Store Manager
+BATCH-1083,Cetirizine,Syrup,2024-12-23,2027-10-27,108,Packets,Shelf-A,EXPIRED,HealthPlus Pharma,26.21,37.39,1022.18,715,Admin
+BATCH-1084,Ibuprofen,Capsule,2024-07-16,2027-05-23,311,Packets,Shelf-A,CONSUMED,SunLife Drugs,31.37,60.32,997.81,558,Admin
+BATCH-1085,Vitamin C,Syrup,2024-06-20,2025-04-30,372,Bottles,Shelf-C,AVAILABLE,MediCare Ltd,23.55,62.67,1005.92,-195,Store Manager
+BATCH-1086,Iron Syrup,Syrup,2023-07-12,2026-10-13,395,Vials,Shelf-A,AVAILABLE,BioPharma India,26.33,57.75,1003.73,336,Store Manager
+BATCH-1087,Metformin,Capsule,2024-01-30,2025-11-08,104,Strips,Shelf-C,REJECTED,MediCare Ltd,24.82,17.59,1002.76,-3,Admin
+BATCH-1088,Azithromycin,Capsule,2025-02-09,2027-07-19,332,Strips,Shelf-B,CONSUMED,BioPharma India,24.24,37.52,1029.32,615,Store Manager
+BATCH-1089,Amoxicillin,Syrup,2024-12-25,2027-05-15,401,Vials,Fridge-2,EXPIRED,BioPharma India,20.71,45.6,1014.31,550,Admin
+BATCH-1090,Insulin,Capsule,2024-01-20,2026-02-11,162,Vials,Shelf-C,EXPIRED,BioPharma India,29.32,35.64,1024.63,92,Admin
+BATCH-1091,Omeprazole,Tablet,2023-03-06,2024-07-30,330,Bottles,Shelf-C,AVAILABLE,HealthPlus Pharma,25.03,40.18,1017.62,-469,Admin
+BATCH-1092,Cough Syrup,Tablet,2024-11-16,2025-09-14,219,Vials,Cold Storage,EXPIRED,CureWell Labs,25.6,44.0,1013.7,-58,Store Manager
+BATCH-1093,Paracetamol,Syrup,2024-07-04,2027-04-23,154,Vials,Shelf-A,CONSUMED,SunLife Drugs,23.84,51.14,1019.62,528,Admin
+BATCH-1094,Azithromycin,Tablet,2023-10-16,2025-03-29,341,Bottles,Shelf-C,CONSUMED,MediCare Ltd,29.76,37.62,1034.33,-227,Admin
+BATCH-1095,Cough Syrup,Injection,2023-08-25,2026-07-26,432,Packets,Fridge-1,AVAILABLE,CureWell Labs,19.14,48.48,1018.88,257,Store Manager
+BATCH-1096,Iron Syrup,Capsule,2024-07-21,2026-10-11,286,Vials,Fridge-1,AVAILABLE,BioPharma India,25.84,43.77,1010.92,334,Admin
+BATCH-1097,Azithromycin,Injection,2023-08-16,2025-02-22,23,Strips,Shelf-B,EXPIRED,BioPharma India,23.52,44.11,1021.5,-262,Admin
+BATCH-1098,Insulin,Injection,2023-09-13,2024-08-19,400,Bottles,Fridge-1,EXPIRED,CureWell Labs,26.07,43.07,1022.0,-449,Store Manager
+BATCH-1099,Cough Syrup,Capsule,2023-07-15,2026-08-21,261,Strips,Fridge-1,DISCARDED,CureWell Labs,25.92,58.13,1019.3,283,Store Manager
+BATCH-1100,Vitamin C,Tablet,2024-11-12,2026-08-11,220,Vials,Shelf-C,REJECTED,BioPharma India,22.51,44.4,1020.47,273,Admin
+BATCH-1101,Metformin,Tablet,2024-06-07,2025-12-17,175,Strips,Fridge-1,EXPIRED,MediCare Ltd,26.83,49.79,1014.17,36,Store Manager
+BATCH-1102,Azithromycin,Tablet,2024-10-15,2027-01-23,195,Vials,Cold Storage,REJECTED,MediCare Ltd,28.83,44.08,1018.47,438,Admin
+BATCH-1103,Cetirizine,Syrup,2024-07-05,2026-07-23,460,Vials,Shelf-A,AVAILABLE,BioPharma India,24.39,47.82,1023.99,254,Admin
+BATCH-1104,Iron Syrup,Syrup,2024-06-11,2026-10-23,17,Vials,Shelf-A,CONSUMED,MediCare Ltd,27.48,58.14,1026.05,346,Store Manager
+BATCH-1105,Amoxicillin,Syrup,2023-12-02,2026-09-30,159,Packets,Fridge-1,REJECTED,CureWell Labs,25.06,56.82,1009.9,323,Admin
+BATCH-1106,Metformin,Syrup,2024-03-29,2025-08-06,481,Bottles,Shelf-A,DISCARDED,CureWell Labs,25.97,48.7,1013.97,-97,Store Manager
+BATCH-1107,Insulin,Injection,2025-04-23,2026-12-03,381,Packets,Fridge-2,EXPIRED,CureWell Labs,26.79,41.82,1033.92,387,Admin
+BATCH-1108,Metformin,Capsule,2024-05-07,2026-02-06,292,Vials,Fridge-1,DISCARDED,HealthPlus Pharma,21.98,37.86,1024.58,87,Admin
+BATCH-1109,Omeprazole,Capsule,2024-08-29,2027-11-18,407,Vials,Shelf-A,DISCARDED,CureWell Labs,27.37,56.24,1019.28,737,Store Manager
+BATCH-1110,Azithromycin,Syrup,2023-12-05,2024-11-06,74,Packets,Shelf-A,REJECTED,MediCare Ltd,24.96,41.03,1013.76,-370,Store Manager
+BATCH-1111,Paracetamol,Syrup,2024-03-02,2027-06-06,345,Bottles,Shelf-A,REJECTED,SunLife Drugs,22.97,59.75,1011.53,572,Store Manager
+BATCH-1112,Omeprazole,Capsule,2023-06-30,2024-07-16,446,Packets,Cold Storage,EXPIRED,CureWell Labs,22.52,46.79,1017.13,-483,Store Manager
+BATCH-1113,Calcium Tablet,Capsule,2023-10-19,2024-09-19,326,Strips,Shelf-B,DISCARDED,HealthPlus Pharma,23.31,41.78,1015.44,-418,Admin
+BATCH-1114,Azithromycin,Tablet,2023-03-09,2025-10-12,370,Strips,Fridge-1,CONSUMED,SunLife Drugs,25.73,44.93,1008.29,-30,Admin
+BATCH-1115,Paracetamol,Injection,2025-02-27,2026-10-20,193,Packets,Fridge-1,CONSUMED,HealthPlus Pharma,25.7,35.52,998.93,343,Store Manager
+BATCH-1116,Omeprazole,Syrup,2024-11-02,2026-02-24,50,Vials,Fridge-2,CONSUMED,CureWell Labs,22.84,47.87,1016.11,105,Admin
+BATCH-1117,Ibuprofen,Capsule,2023-07-12,2025-01-22,245,Packets,Cold Storage,AVAILABLE,CureWell Labs,29.43,58.58,1011.4,-293,Store Manager
+BATCH-1118,Calcium Tablet,Syrup,2025-02-09,2027-03-03,493,Packets,Fridge-2,DISCARDED,CureWell Labs,24.94,39.97,1012.81,477,Store Manager
+BATCH-1119,Metformin,Injection,2024-10-04,2026-08-28,446,Vials,Shelf-A,CONSUMED,CureWell Labs,24.13,53.23,1004.73,290,Store Manager
+BATCH-1120,Omeprazole,Injection,2023-05-10,2025-01-01,21,Vials,Shelf-C,AVAILABLE,BioPharma India,26.56,65.33,1011.91,-314,Admin
+BATCH-1121,Omeprazole,Capsule,2024-07-06,2027-07-05,419,Bottles,Fridge-2,DISCARDED,HealthPlus Pharma,26.21,56.9,1008.99,601,Admin
+BATCH-1122,Omeprazole,Injection,2023-06-01,2026-05-09,379,Bottles,Cold Storage,AVAILABLE,MediCare Ltd,25.67,50.13,1013.98,179,Store Manager
+BATCH-1123,Insulin,Capsule,2025-03-22,2027-09-01,196,Bottles,Shelf-A,DISCARDED,SunLife Drugs,22.68,50.25,1017.98,659,Store Manager
+BATCH-1124,Cough Syrup,Syrup,2024-12-11,2027-12-21,286,Packets,Fridge-2,EXPIRED,SunLife Drugs,29.35,59.59,1034.53,770,Admin
+BATCH-1125,Cetirizine,Capsule,2024-06-27,2027-05-27,455,Packets,Shelf-A,REJECTED,MediCare Ltd,22.7,58.72,1014.83,562,Admin
+BATCH-1126,Insulin,Syrup,2023-06-03,2026-04-09,355,Vials,Fridge-2,DISCARDED,MediCare Ltd,31.57,41.92,1004.6,149,Store Manager
+BATCH-1127,Paracetamol,Injection,2023-10-24,2024-12-23,242,Packets,Cold Storage,DISCARDED,BioPharma India,23.2,28.76,1007.74,-323,Store Manager
+BATCH-1128,Pain Relief Gel,Injection,2025-01-05,2027-09-23,129,Vials,Shelf-A,EXPIRED,BioPharma India,22.72,51.5,1016.42,681,Store Manager
+BATCH-1129,Omeprazole,Syrup,2023-07-02,2024-06-30,335,Vials,Cold Storage,DISCARDED,CureWell Labs,30.63,59.5,1007.23,-499,Admin
+BATCH-1130,Cough Syrup,Tablet,2025-03-18,2026-11-19,262,Strips,Shelf-A,CONSUMED,BioPharma India,22.3,54.92,999.8,373,Admin
+BATCH-1131,Azithromycin,Capsule,2024-04-11,2026-12-23,496,Vials,Fridge-2,CONSUMED,CureWell Labs,30.49,61.79,1008.31,407,Admin
+BATCH-1132,Pain Relief Gel,Capsule,2023-08-04,2025-07-21,490,Packets,Shelf-A,DISCARDED,HealthPlus Pharma,19.86,63.54,1011.85,-113,Store Manager
+BATCH-1133,Metformin,Syrup,2024-04-19,2025-05-25,361,Packets,Fridge-2,DISCARDED,MediCare Ltd,28.71,34.06,1007.01,-170,Store Manager
+BATCH-1134,Cetirizine,Syrup,2024-12-21,2028-03-03,431,Vials,Shelf-A,CONSUMED,BioPharma India,25.02,50.47,1008.5,843,Admin
+BATCH-1135,Paracetamol,Injection,2024-08-19,2025-10-21,412,Bottles,Shelf-A,EXPIRED,HealthPlus Pharma,26.87,39.32,1011.58,-21,Admin
+BATCH-1136,Pain Relief Gel,Syrup,2024-05-24,2027-05-21,85,Strips,Shelf-C,CONSUMED,HealthPlus Pharma,25.36,55.14,1020.12,556,Store Manager
+BATCH-1137,Insulin,Syrup,2025-01-03,2027-09-06,453,Strips,Shelf-B,AVAILABLE,SunLife Drugs,21.63,34.66,1025.78,664,Admin
+BATCH-1138,Omeprazole,Injection,2025-04-09,2026-07-31,145,Strips,Shelf-B,REJECTED,BioPharma India,26.0,42.52,1028.51,262,Admin
+BATCH-1139,Iron Syrup,Tablet,2023-12-25,2026-01-22,408,Packets,Fridge-2,EXPIRED,MediCare Ltd,25.35,61.79,1013.68,72,Store Manager
+BATCH-1140,Atorvastatin,Syrup,2023-08-05,2024-07-14,382,Packets,Fridge-1,AVAILABLE,MediCare Ltd,31.18,67.55,1010.51,-485,Store Manager
+BATCH-1141,Pain Relief Gel,Capsule,2024-02-14,2026-11-12,65,Vials,Cold Storage,REJECTED,MediCare Ltd,27.91,56.45,1026.69,366,Admin
+BATCH-1142,Vitamin C,Syrup,2025-02-17,2026-04-22,150,Packets,Fridge-1,EXPIRED,BioPharma India,22.11,56.86,1023.58,162,Store Manager
+BATCH-1143,Metformin,Capsule,2025-01-14,2028-01-31,369,Strips,Cold Storage,EXPIRED,HealthPlus Pharma,19.72,38.17,992.61,811,Store Manager
+BATCH-1144,Metformin,Syrup,2024-02-27,2025-12-05,433,Vials,Fridge-1,REJECTED,MediCare Ltd,24.19,57.18,1028.02,24,Store Manager
+BATCH-1145,Azithromycin,Injection,2023-06-14,2024-12-26,201,Bottles,Cold Storage,REJECTED,MediCare Ltd,25.22,66.29,999.2,-320,Admin
+BATCH-1146,Pain Relief Gel,Tablet,2025-01-20,2027-02-01,59,Packets,Shelf-B,EXPIRED,MediCare Ltd,19.89,49.44,1016.84,447,Store Manager
+BATCH-1147,Calcium Tablet,Tablet,2024-03-01,2025-12-23,457,Vials,Cold Storage,AVAILABLE,SunLife Drugs,24.9,29.33,1012.11,42,Store Manager
+BATCH-1148,Vitamin C,Tablet,2023-09-12,2025-12-09,118,Bottles,Cold Storage,REJECTED,HealthPlus Pharma,21.09,56.7,1016.67,28,Admin
+BATCH-1149,Vitamin C,Injection,2024-12-29,2027-12-14,152,Bottles,Fridge-1,EXPIRED,BioPharma India,22.18,44.86,1002.41,763,Admin
+BATCH-1150,Omeprazole,Injection,2025-03-27,2026-07-24,149,Packets,Shelf-C,DISCARDED,MediCare Ltd,24.81,59.55,1003.14,255,Admin
+BATCH-1151,Pain Relief Gel,Syrup,2023-09-24,2026-05-24,215,Strips,Shelf-B,AVAILABLE,MediCare Ltd,26.51,44.7,1005.07,194,Admin
+BATCH-1152,Azithromycin,Capsule,2024-01-17,2025-10-27,90,Packets,Shelf-C,DISCARDED,BioPharma India,24.68,39.65,1007.46,-15,Admin
+BATCH-1153,Paracetamol,Syrup,2024-11-15,2027-10-23,326,Strips,Cold Storage,AVAILABLE,SunLife Drugs,21.41,69.65,1013.35,711,Store Manager
+BATCH-1154,Calcium Tablet,Capsule,2023-12-15,2026-06-23,236,Vials,Shelf-C,CONSUMED,BioPharma India,22.9,52.14,1011.88,224,Admin
+BATCH-1155,Vitamin C,Capsule,2025-01-02,2026-08-15,357,Vials,Fridge-2,DISCARDED,MediCare Ltd,24.34,56.14,1020.58,277,Admin
+BATCH-1156,Azithromycin,Tablet,2025-04-18,2026-09-09,164,Bottles,Shelf-B,DISCARDED,SunLife Drugs,23.41,44.24,1010.25,302,Store Manager
+BATCH-1157,Amoxicillin,Tablet,2023-12-03,2026-11-01,230,Bottles,Shelf-B,REJECTED,BioPharma India,18.09,34.85,1026.67,355,Admin
+BATCH-1158,Atorvastatin,Injection,2025-02-11,2027-01-18,451,Strips,Fridge-1,AVAILABLE,CureWell Labs,29.93,47.51,1018.77,433,Admin
+BATCH-1159,Pain Relief Gel,Injection,2023-09-14,2025-09-22,303,Vials,Cold Storage,REJECTED,SunLife Drugs,25.93,80.79,1024.2,-50,Admin
+BATCH-1160,Azithromycin,Tablet,2024-05-28,2025-09-15,420,Vials,Cold Storage,DISCARDED,MediCare Ltd,24.62,40.44,996.94,-57,Store Manager
+BATCH-1161,Pain Relief Gel,Tablet,2024-08-19,2026-09-04,311,Vials,Fridge-2,AVAILABLE,CureWell Labs,25.61,42.44,998.78,297,Store Manager
+BATCH-1162,Iron Syrup,Injection,2024-09-11,2026-06-14,408,Bottles,Shelf-A,EXPIRED,MediCare Ltd,23.06,39.18,1029.87,215,Admin
+BATCH-1163,Insulin,Injection,2024-05-01,2027-03-11,500,Bottles,Shelf-B,AVAILABLE,HealthPlus Pharma,27.64,49.92,1027.8,485,Store Manager
+BATCH-1164,Ibuprofen,Syrup,2023-08-18,2024-11-16,399,Strips,Shelf-B,REJECTED,CureWell Labs,25.23,41.39,1028.23,-360,Store Manager
+BATCH-1165,Calcium Tablet,Injection,2023-07-23,2025-04-06,87,Vials,Shelf-A,REJECTED,CureWell Labs,26.62,39.63,1011.1,-219,Store Manager
+BATCH-1166,Insulin,Injection,2023-08-29,2024-08-20,190,Strips,Shelf-C,REJECTED,CureWell Labs,22.37,36.17,1022.26,-448,Admin
+BATCH-1167,Paracetamol,Injection,2024-07-06,2025-07-19,340,Strips,Fridge-2,EXPIRED,BioPharma India,30.73,36.01,1018.63,-115,Store Manager
+BATCH-1168,Metformin,Tablet,2024-01-21,2027-02-23,302,Bottles,Shelf-C,EXPIRED,CureWell Labs,23.05,45.13,1007.08,469,Admin
+BATCH-1169,Paracetamol,Capsule,2025-01-10,2028-02-14,470,Packets,Cold Storage,AVAILABLE,BioPharma India,22.41,50.49,1004.69,825,Admin
+BATCH-1170,Paracetamol,Syrup,2023-05-02,2025-05-19,234,Bottles,Shelf-C,DISCARDED,SunLife Drugs,25.81,49.5,1010.61,-176,Store Manager
+BATCH-1171,Azithromycin,Injection,2023-05-31,2025-11-28,36,Packets,Shelf-A,DISCARDED,MediCare Ltd,22.28,44.23,1020.55,17,Store Manager
+BATCH-1172,Cetirizine,Injection,2023-04-15,2026-06-30,346,Bottles,Shelf-C,AVAILABLE,BioPharma India,26.5,40.22,1013.99,231,Admin
+BATCH-1173,Vitamin C,Injection,2023-06-24,2026-04-04,349,Vials,Shelf-B,EXPIRED,MediCare Ltd,27.25,33.31,1018.43,144,Store Manager
+BATCH-1174,Atorvastatin,Capsule,2023-07-07,2026-07-21,178,Bottles,Cold Storage,EXPIRED,MediCare Ltd,23.01,55.71,1005.37,252,Store Manager
+BATCH-1175,Atorvastatin,Injection,2025-04-07,2027-02-07,168,Bottles,Shelf-B,DISCARDED,CureWell Labs,19.59,33.72,1013.48,453,Admin
+BATCH-1176,Ibuprofen,Syrup,2024-11-18,2025-12-02,161,Strips,Fridge-2,EXPIRED,BioPharma India,25.78,40.96,1019.39,21,Admin
+BATCH-1177,Calcium Tablet,Injection,2023-03-03,2025-09-20,77,Vials,Shelf-B,CONSUMED,HealthPlus Pharma,20.02,49.34,1000.89,-52,Admin
+BATCH-1178,Iron Syrup,Capsule,2025-03-12,2027-03-02,196,Bottles,Fridge-1,EXPIRED,SunLife Drugs,23.04,50.47,1004.4,476,Store Manager
+BATCH-1179,Ibuprofen,Syrup,2024-06-13,2027-07-16,411,Vials,Shelf-B,DISCARDED,BioPharma India,23.85,60.06,1007.23,612,Store Manager
+BATCH-1180,Metformin,Injection,2023-02-19,2025-01-10,267,Vials,Shelf-B,CONSUMED,BioPharma India,27.51,38.7,1018.3,-305,Admin
+BATCH-1181,Pain Relief Gel,Injection,2025-03-03,2027-10-15,256,Packets,Fridge-2,AVAILABLE,BioPharma India,29.32,25.28,1005.03,703,Admin
+BATCH-1182,Cetirizine,Tablet,2023-03-06,2024-06-12,149,Vials,Fridge-2,CONSUMED,CureWell Labs,26.73,47.97,1016.71,-517,Admin
+BATCH-1183,Ibuprofen,Capsule,2024-05-03,2025-03-26,222,Strips,Fridge-1,EXPIRED,SunLife Drugs,23.19,50.87,1011.44,-230,Admin
+BATCH-1184,Azithromycin,Tablet,2024-04-07,2025-09-18,24,Packets,Shelf-A,DISCARDED,HealthPlus Pharma,28.5,52.54,1016.38,-54,Admin
+BATCH-1185,Paracetamol,Injection,2023-12-29,2026-10-06,435,Bottles,Cold Storage,REJECTED,CureWell Labs,23.76,45.12,1008.67,329,Admin
+BATCH-1186,Amoxicillin,Tablet,2024-08-06,2026-01-08,437,Bottles,Fridge-2,EXPIRED,BioPharma India,26.18,45.79,1015.9,58,Store Manager
+BATCH-1187,Amoxicillin,Injection,2024-08-25,2026-04-25,72,Strips,Shelf-B,REJECTED,BioPharma India,31.23,58.71,1009.74,165,Store Manager
+BATCH-1188,Amoxicillin,Tablet,2023-12-01,2026-05-30,284,Strips,Cold Storage,EXPIRED,BioPharma India,28.6,45.92,992.62,200,Admin
+BATCH-1189,Iron Syrup,Syrup,2024-07-01,2026-07-10,10,Packets,Shelf-B,EXPIRED,CureWell Labs,21.98,31.29,1009.48,241,Admin
+BATCH-1190,Calcium Tablet,Tablet,2023-11-06,2025-09-05,44,Strips,Fridge-1,REJECTED,MediCare Ltd,25.06,66.76,1016.27,-67,Store Manager
+BATCH-1191,Vitamin C,Injection,2023-03-22,2024-02-01,192,Strips,Shelf-C,CONSUMED,MediCare Ltd,24.34,58.29,990.89,-649,Store Manager
+BATCH-1192,Cough Syrup,Tablet,2024-04-30,2026-09-06,183,Bottles,Cold Storage,REJECTED,CureWell Labs,25.71,57.71,998.21,299,Admin
+BATCH-1193,Insulin,Syrup,2025-02-20,2027-12-20,407,Vials,Shelf-A,DISCARDED,HealthPlus Pharma,28.43,53.38,1008.85,769,Admin
+BATCH-1194,Insulin,Syrup,2025-03-14,2026-11-27,487,Packets,Fridge-2,REJECTED,BioPharma India,26.9,72.71,1014.82,381,Store Manager
+BATCH-1195,Cetirizine,Tablet,2023-03-16,2025-11-02,107,Packets,Shelf-C,AVAILABLE,SunLife Drugs,25.74,45.41,1004.5,-9,Store Manager
+BATCH-1196,Amoxicillin,Injection,2024-02-03,2026-01-12,390,Vials,Fridge-1,DISCARDED,HealthPlus Pharma,27.49,41.44,1013.72,62,Store Manager
+BATCH-1197,Iron Syrup,Capsule,2024-04-14,2027-05-05,275,Packets,Shelf-A,REJECTED,MediCare Ltd,23.57,54.79,1016.34,540,Store Manager
+BATCH-1198,Omeprazole,Syrup,2023-10-15,2025-06-06,174,Strips,Shelf-A,DISCARDED,SunLife Drugs,28.11,44.9,1010.3,-158,Store Manager
+BATCH-1199,Metformin,Capsule,2024-11-06,2027-08-09,237,Packets,Fridge-1,AVAILABLE,SunLife Drugs,22.06,45.56,1016.77,636,Store Manager
+BATCH-1200,Cetirizine,Tablet,2025-02-08,2027-10-23,336,Vials,Shelf-C,EXPIRED,HealthPlus Pharma,27.27,40.78,1021.7,711,Admin
+BATCH-1201,Cough Syrup,Capsule,2025-03-21,2026-05-24,44,Bottles,Cold Storage,DISCARDED,SunLife Drugs,29.07,54.13,1031.77,194,Store Manager
+BATCH-1202,Omeprazole,Tablet,2023-08-15,2024-11-14,357,Vials,Shelf-C,DISCARDED,CureWell Labs,22.68,37.55,995.21,-362,Admin
+BATCH-1203,Omeprazole,Syrup,2023-10-31,2025-09-05,213,Packets,Cold Storage,DISCARDED,HealthPlus Pharma,29.49,56.54,1012.44,-67,Admin
+BATCH-1204,Paracetamol,Syrup,2023-12-01,2026-03-10,208,Strips,Shelf-C,DISCARDED,CureWell Labs,25.84,38.75,1037.46,119,Admin
+BATCH-1205,Omeprazole,Injection,2023-05-16,2025-07-26,112,Strips,Shelf-B,AVAILABLE,CureWell Labs,25.39,51.09,1020.26,-108,Admin
+BATCH-1206,Iron Syrup,Capsule,2025-01-26,2028-02-29,359,Packets,Cold Storage,DISCARDED,MediCare Ltd,26.44,52.24,1005.1,840,Store Manager
+BATCH-1207,Cetirizine,Syrup,2023-04-28,2026-02-17,484,Bottles,Shelf-C,EXPIRED,HealthPlus Pharma,26.41,68.82,1026.45,98,Admin
+BATCH-1208,Ibuprofen,Syrup,2024-08-26,2027-09-09,262,Strips,Shelf-C,EXPIRED,BioPharma India,29.78,44.89,1003.1,667,Store Manager
+BATCH-1209,Metformin,Syrup,2023-08-08,2024-08-30,43,Packets,Fridge-1,REJECTED,BioPharma India,24.62,50.56,1023.94,-438,Store Manager
+BATCH-1210,Insulin,Capsule,2023-09-15,2024-09-24,74,Packets,Cold Storage,AVAILABLE,CureWell Labs,19.92,65.3,1011.42,-413,Store Manager
+BATCH-1211,Calcium Tablet,Injection,2024-12-15,2028-03-28,434,Bottles,Shelf-B,REJECTED,BioPharma India,23.72,39.88,996.45,868,Admin
+BATCH-1212,Pain Relief Gel,Tablet,2023-11-12,2025-02-10,165,Bottles,Shelf-B,DISCARDED,HealthPlus Pharma,27.47,50.73,1000.1,-274,Store Manager
+BATCH-1213,Atorvastatin,Injection,2025-02-04,2026-08-14,110,Packets,Shelf-B,DISCARDED,BioPharma India,21.11,46.64,1029.69,276,Admin
+BATCH-1214,Atorvastatin,Syrup,2023-08-28,2026-02-07,88,Bottles,Cold Storage,EXPIRED,BioPharma India,24.22,34.97,1010.54,88,Store Manager
+BATCH-1215,Pain Relief Gel,Tablet,2025-03-27,2026-04-14,33,Packets,Cold Storage,CONSUMED,BioPharma India,24.18,23.03,1012.46,154,Store Manager
+BATCH-1216,Omeprazole,Tablet,2023-12-03,2026-07-02,289,Packets,Cold Storage,DISCARDED,CureWell Labs,24.31,56.96,1031.49,233,Admin
+BATCH-1217,Insulin,Capsule,2024-06-25,2026-07-29,47,Strips,Shelf-B,REJECTED,CureWell Labs,28.38,47.31,1001.93,260,Store Manager
+BATCH-1218,Metformin,Syrup,2024-05-12,2026-11-19,83,Packets,Cold Storage,DISCARDED,SunLife Drugs,32.72,50.59,1013.14,373,Store Manager
+BATCH-1219,Cough Syrup,Injection,2023-11-15,2026-04-08,64,Packets,Shelf-B,REJECTED,MediCare Ltd,24.93,51.98,1011.56,148,Store Manager
+BATCH-1220,Metformin,Syrup,2024-12-02,2026-01-05,35,Packets,Fridge-1,EXPIRED,CureWell Labs,23.28,44.53,1012.67,55,Admin
+BATCH-1221,Pain Relief Gel,Syrup,2024-05-25,2026-11-02,379,Packets,Shelf-B,CONSUMED,CureWell Labs,23.37,42.87,1014.06,356,Store Manager
+BATCH-1222,Metformin,Injection,2023-12-03,2024-10-21,56,Vials,Fridge-2,REJECTED,HealthPlus Pharma,24.24,65.04,986.49,-386,Admin
+BATCH-1223,Omeprazole,Injection,2025-03-07,2026-02-21,154,Vials,Fridge-2,REJECTED,SunLife Drugs,28.27,62.46,992.27,102,Admin
+BATCH-1224,Pain Relief Gel,Tablet,2024-02-09,2025-04-21,461,Packets,Cold Storage,DISCARDED,CureWell Labs,23.97,46.29,998.92,-204,Store Manager
+BATCH-1225,Paracetamol,Capsule,2025-03-04,2027-08-04,297,Bottles,Shelf-C,EXPIRED,SunLife Drugs,22.67,38.89,1030.52,631,Admin
+BATCH-1226,Azithromycin,Capsule,2023-03-05,2025-07-15,153,Strips,Shelf-B,AVAILABLE,CureWell Labs,27.81,62.72,1020.22,-119,Store Manager
+BATCH-1227,Insulin,Injection,2023-10-02,2025-08-06,396,Bottles,Shelf-B,EXPIRED,BioPharma India,21.61,44.75,1017.89,-97,Store Manager
+BATCH-1228,Atorvastatin,Tablet,2025-03-10,2026-02-12,80,Packets,Fridge-1,EXPIRED,CureWell Labs,21.33,57.13,1010.6,93,Admin
+BATCH-1229,Omeprazole,Syrup,2024-05-25,2026-12-08,173,Bottles,Fridge-1,EXPIRED,SunLife Drugs,23.88,57.11,1017.44,392,Store Manager
+BATCH-1230,Atorvastatin,Capsule,2023-05-01,2025-09-23,163,Vials,Shelf-A,DISCARDED,SunLife Drugs,23.92,61.59,1002.19,-49,Admin
+BATCH-1231,Azithromycin,Injection,2023-04-14,2026-07-20,362,Strips,Fridge-2,REJECTED,SunLife Drugs,26.85,55.93,1009.9,251,Admin
+BATCH-1232,Iron Syrup,Tablet,2023-09-06,2025-11-05,97,Vials,Shelf-B,CONSUMED,MediCare Ltd,25.98,37.49,1022.24,-6,Admin
+BATCH-1233,Ibuprofen,Tablet,2024-01-30,2025-10-12,224,Bottles,Fridge-1,CONSUMED,CureWell Labs,24.45,44.77,1023.49,-30,Store Manager
+BATCH-1234,Pain Relief Gel,Tablet,2023-05-04,2024-07-18,275,Bottles,Fridge-2,DISCARDED,CureWell Labs,22.89,35.92,997.43,-481,Store Manager
+BATCH-1235,Vitamin C,Syrup,2024-01-11,2026-05-05,185,Packets,Cold Storage,DISCARDED,BioPharma India,26.82,37.2,1030.55,175,Store Manager
+BATCH-1236,Ibuprofen,Syrup,2024-07-14,2026-12-02,162,Bottles,Shelf-C,DISCARDED,HealthPlus Pharma,18.75,66.96,1015.11,386,Store Manager
+BATCH-1237,Vitamin C,Capsule,2024-05-03,2026-09-23,488,Packets,Shelf-C,AVAILABLE,BioPharma India,24.71,44.55,1016.99,316,Store Manager
+BATCH-1238,Azithromycin,Injection,2023-02-24,2026-03-23,84,Packets,Shelf-A,DISCARDED,MediCare Ltd,24.89,61.03,1014.14,132,Store Manager
+BATCH-1239,Metformin,Injection,2023-03-22,2025-05-20,119,Bottles,Fridge-2,DISCARDED,BioPharma India,25.45,46.36,1012.43,-175,Store Manager
+BATCH-1240,Cough Syrup,Tablet,2023-08-04,2026-06-27,310,Bottles,Shelf-B,AVAILABLE,BioPharma India,25.92,32.9,999.52,228,Admin
+BATCH-1241,Calcium Tablet,Syrup,2025-03-03,2026-04-09,221,Packets,Cold Storage,REJECTED,MediCare Ltd,27.23,51.71,1011.16,149,Admin
+BATCH-1242,Paracetamol,Syrup,2024-03-05,2026-10-29,488,Vials,Fridge-1,CONSUMED,SunLife Drugs,25.06,53.48,1007.6,352,Store Manager
+BATCH-1243,Cetirizine,Tablet,2023-02-28,2024-03-25,343,Bottles,Fridge-2,AVAILABLE,HealthPlus Pharma,22.67,51.96,1003.22,-596,Store Manager
+BATCH-1244,Pain Relief Gel,Syrup,2025-03-19,2028-05-18,213,Vials,Shelf-B,DISCARDED,MediCare Ltd,26.22,32.97,1023.29,919,Admin
+BATCH-1245,Cetirizine,Tablet,2024-05-17,2025-12-29,242,Vials,Shelf-B,EXPIRED,CureWell Labs,26.42,52.56,1022.83,48,Store Manager
+BATCH-1246,Ibuprofen,Tablet,2024-05-22,2025-08-31,384,Vials,Cold Storage,DISCARDED,HealthPlus Pharma,30.0,60.14,994.59,-72,Admin
+BATCH-1247,Iron Syrup,Injection,2024-06-27,2026-11-25,355,Bottles,Shelf-B,EXPIRED,CureWell Labs,21.16,43.75,1013.26,379,Store Manager
+BATCH-1248,Atorvastatin,Injection,2025-01-27,2027-01-07,352,Strips,Shelf-B,CONSUMED,CureWell Labs,26.55,42.74,1014.87,422,Store Manager
+BATCH-1249,Ibuprofen,Tablet,2024-08-01,2026-06-24,130,Vials,Shelf-C,DISCARDED,SunLife Drugs,22.73,43.88,998.93,225,Admin
+BATCH-1250,Cetirizine,Injection,2023-05-17,2024-11-08,41,Strips,Fridge-1,DISCARDED,HealthPlus Pharma,22.23,36.48,1003.24,-368,Store Manager
+BATCH-1251,Calcium Tablet,Injection,2023-05-20,2024-07-13,337,Packets,Shelf-C,EXPIRED,HealthPlus Pharma,28.16,40.51,1039.32,-486,Admin
+BATCH-1252,Cough Syrup,Capsule,2024-11-20,2026-12-25,392,Packets,Fridge-1,EXPIRED,CureWell Labs,26.48,51.85,1004.42,409,Admin
+BATCH-1253,Insulin,Syrup,2023-05-30,2026-05-06,315,Strips,Fridge-2,REJECTED,BioPharma India,27.1,44.24,1014.22,176,Store Manager
+BATCH-1254,Amoxicillin,Tablet,2025-02-21,2028-04-14,290,Bottles,Fridge-2,EXPIRED,HealthPlus Pharma,32.68,49.04,1024.49,885,Admin
+BATCH-1255,Vitamin C,Capsule,2024-12-27,2027-09-19,115,Vials,Shelf-A,EXPIRED,CureWell Labs,22.89,49.65,1030.71,677,Admin
+BATCH-1256,Metformin,Syrup,2023-11-17,2025-11-11,243,Strips,Fridge-2,REJECTED,SunLife Drugs,23.12,68.12,1020.08,0,Admin
+BATCH-1257,Azithromycin,Injection,2025-04-22,2028-03-20,121,Strips,Shelf-A,REJECTED,SunLife Drugs,23.31,56.32,1022.73,860,Admin
+BATCH-1258,Atorvastatin,Tablet,2025-02-14,2027-04-08,26,Packets,Fridge-1,CONSUMED,HealthPlus Pharma,26.87,34.3,1005.73,513,Store Manager
+BATCH-1259,Vitamin C,Capsule,2024-01-22,2027-04-26,479,Vials,Fridge-1,AVAILABLE,BioPharma India,24.26,49.26,1019.21,531,Admin
+BATCH-1260,Calcium Tablet,Injection,2024-12-25,2026-04-21,285,Vials,Fridge-2,CONSUMED,HealthPlus Pharma,25.53,36.65,1016.8,161,Admin
+BATCH-1261,Insulin,Tablet,2024-06-24,2026-08-07,354,Vials,Fridge-2,REJECTED,HealthPlus Pharma,26.83,55.6,1023.81,269,Admin
+BATCH-1262,Metformin,Injection,2024-11-18,2026-06-23,106,Strips,Shelf-A,REJECTED,BioPharma India,27.5,54.59,1012.3,224,Admin
+BATCH-1263,Ibuprofen,Syrup,2025-02-16,2026-03-26,314,Strips,Fridge-1,EXPIRED,MediCare Ltd,20.02,54.3,1015.08,135,Admin
+BATCH-1264,Iron Syrup,Tablet,2024-03-10,2026-03-29,129,Bottles,Shelf-A,CONSUMED,BioPharma India,25.81,37.23,1002.19,138,Store Manager
+BATCH-1265,Ibuprofen,Injection,2023-09-12,2026-03-12,405,Packets,Shelf-B,DISCARDED,HealthPlus Pharma,28.16,49.6,1019.82,121,Admin
+BATCH-1266,Azithromycin,Injection,2024-07-18,2025-07-15,295,Bottles,Cold Storage,REJECTED,BioPharma India,25.08,50.3,1022.38,-119,Store Manager
+BATCH-1267,Paracetamol,Injection,2023-07-07,2026-03-20,205,Packets,Cold Storage,REJECTED,CureWell Labs,23.45,50.96,1008.38,129,Admin
+BATCH-1268,Cetirizine,Capsule,2024-10-19,2027-09-26,285,Vials,Shelf-B,CONSUMED,SunLife Drugs,23.7,46.91,1015.22,684,Admin
+BATCH-1269,Insulin,Capsule,2025-02-25,2027-07-20,221,Vials,Fridge-2,EXPIRED,HealthPlus Pharma,23.56,62.56,1004.05,616,Store Manager
+BATCH-1270,Ibuprofen,Injection,2024-09-29,2026-06-29,341,Strips,Fridge-1,DISCARDED,MediCare Ltd,24.44,45.6,1027.47,230,Admin
+BATCH-1271,Paracetamol,Injection,2024-04-04,2026-12-19,319,Strips,Shelf-A,CONSUMED,BioPharma India,25.59,60.32,998.14,403,Admin
+BATCH-1272,Metformin,Syrup,2024-05-20,2026-01-20,499,Strips,Shelf-B,CONSUMED,MediCare Ltd,25.8,58.9,1013.82,70,Store Manager
+BATCH-1273,Ibuprofen,Syrup,2024-03-15,2025-09-11,292,Packets,Shelf-C,REJECTED,CureWell Labs,28.2,44.83,1027.09,-61,Store Manager
+BATCH-1274,Cetirizine,Injection,2024-04-22,2026-07-26,461,Vials,Fridge-1,AVAILABLE,CureWell Labs,31.9,46.37,1008.54,257,Store Manager
+BATCH-1275,Ibuprofen,Injection,2024-06-09,2026-06-02,33,Bottles,Cold Storage,CONSUMED,MediCare Ltd,29.36,65.8,1007.77,203,Store Manager
+BATCH-1276,Atorvastatin,Capsule,2024-06-27,2025-09-26,110,Packets,Shelf-B,REJECTED,BioPharma India,23.74,47.18,999.56,-46,Admin
+BATCH-1277,Metformin,Injection,2024-08-05,2027-07-22,430,Vials,Cold Storage,REJECTED,CureWell Labs,22.24,39.96,1005.32,618,Admin
+BATCH-1278,Iron Syrup,Injection,2024-11-03,2026-01-20,378,Vials,Shelf-B,EXPIRED,MediCare Ltd,24.9,52.34,1028.51,70,Admin
+BATCH-1279,Pain Relief Gel,Tablet,2023-06-11,2024-05-25,401,Strips,Fridge-1,CONSUMED,HealthPlus Pharma,22.0,59.84,1010.86,-535,Admin
+BATCH-1280,Iron Syrup,Syrup,2025-04-16,2026-09-21,268,Vials,Shelf-C,AVAILABLE,BioPharma India,24.85,56.75,1001.77,314,Store Manager
+BATCH-1281,Calcium Tablet,Capsule,2025-04-09,2026-02-09,282,Vials,Shelf-A,AVAILABLE,BioPharma India,26.15,51.66,1017.92,90,Store Manager
+BATCH-1282,Atorvastatin,Injection,2025-04-08,2027-07-01,426,Vials,Shelf-B,AVAILABLE,MediCare Ltd,25.87,74.55,1006.62,597,Admin
+BATCH-1283,Ibuprofen,Syrup,2023-07-31,2025-11-16,139,Packets,Shelf-C,REJECTED,MediCare Ltd,23.41,43.77,1007.45,5,Store Manager
+BATCH-1284,Azithromycin,Capsule,2023-09-25,2025-03-27,366,Bottles,Shelf-C,AVAILABLE,MediCare Ltd,23.09,61.89,1027.21,-229,Admin
+BATCH-1285,Azithromycin,Capsule,2024-04-04,2026-08-17,253,Strips,Cold Storage,AVAILABLE,HealthPlus Pharma,23.29,41.68,1017.71,279,Admin
+BATCH-1286,Metformin,Capsule,2023-07-05,2026-07-12,179,Strips,Fridge-2,AVAILABLE,HealthPlus Pharma,23.34,56.33,1015.03,243,Admin
+BATCH-1287,Pain Relief Gel,Capsule,2024-07-22,2025-07-04,483,Strips,Cold Storage,DISCARDED,BioPharma India,20.45,65.48,1030.96,-130,Admin
+BATCH-1288,Cough Syrup,Injection,2025-04-09,2026-09-03,310,Bottles,Cold Storage,REJECTED,MediCare Ltd,23.16,46.12,1015.86,296,Store Manager
+BATCH-1289,Cough Syrup,Syrup,2023-09-23,2026-11-20,444,Vials,Cold Storage,EXPIRED,SunLife Drugs,26.0,56.59,1033.1,374,Store Manager
+BATCH-1290,Insulin,Syrup,2023-05-21,2026-03-27,50,Packets,Shelf-A,AVAILABLE,CureWell Labs,24.47,42.02,999.21,136,Admin
+BATCH-1291,Pain Relief Gel,Tablet,2024-05-12,2026-11-17,403,Vials,Shelf-C,AVAILABLE,SunLife Drugs,22.81,49.67,1030.95,371,Store Manager
+BATCH-1292,Metformin,Syrup,2024-04-26,2026-09-09,491,Vials,Fridge-1,CONSUMED,BioPharma India,23.45,52.24,1012.84,302,Store Manager
+BATCH-1293,Amoxicillin,Injection,2024-08-16,2027-06-12,47,Strips,Shelf-C,CONSUMED,CureWell Labs,28.57,75.27,1007.69,578,Admin
+BATCH-1294,Iron Syrup,Capsule,2024-06-05,2026-04-05,64,Strips,Shelf-A,DISCARDED,CureWell Labs,23.53,60.44,1019.82,145,Store Manager
+BATCH-1295,Insulin,Injection,2025-01-11,2026-03-22,54,Bottles,Fridge-1,REJECTED,BioPharma India,30.54,55.84,1009.41,131,Store Manager
+BATCH-1296,Amoxicillin,Tablet,2025-01-24,2026-11-17,293,Strips,Fridge-2,EXPIRED,SunLife Drugs,26.77,61.09,1021.2,371,Store Manager
+BATCH-1297,Paracetamol,Injection,2024-02-27,2026-01-24,408,Strips,Cold Storage,EXPIRED,HealthPlus Pharma,26.52,60.67,1024.69,74,Admin
+BATCH-1298,Calcium Tablet,Capsule,2024-11-03,2026-01-19,147,Packets,Shelf-C,REJECTED,HealthPlus Pharma,29.15,56.49,1011.33,69,Admin
+BATCH-1299,Cough Syrup,Capsule,2024-07-17,2026-07-18,163,Vials,Shelf-A,DISCARDED,SunLife Drugs,25.44,62.07,1004.83,249,Admin
+BATCH-1300,Iron Syrup,Capsule,2023-08-26,2026-03-14,110,Vials,Shelf-A,CONSUMED,SunLife Drugs,26.11,46.07,1013.29,123,Admin
+BATCH-1301,Azithromycin,Injection,2023-07-30,2025-06-18,421,Packets,Fridge-1,DISCARDED,CureWell Labs,28.84,51.91,1013.46,-146,Admin
+BATCH-1302,Cetirizine,Injection,2023-08-17,2026-05-24,112,Vials,Shelf-C,CONSUMED,CureWell Labs,20.92,57.46,1019.45,194,Store Manager
+BATCH-1303,Cetirizine,Capsule,2023-09-14,2026-09-18,134,Packets,Fridge-1,DISCARDED,CureWell Labs,31.49,46.92,1015.19,311,Store Manager
+BATCH-1304,Amoxicillin,Syrup,2023-08-28,2026-01-02,102,Strips,Cold Storage,REJECTED,HealthPlus Pharma,25.75,65.77,1012.05,52,Store Manager
+BATCH-1305,Insulin,Injection,2023-05-17,2024-05-21,429,Vials,Cold Storage,REJECTED,HealthPlus Pharma,25.84,56.08,1014.87,-539,Store Manager
+BATCH-1306,Ibuprofen,Injection,2023-06-21,2024-09-20,376,Vials,Fridge-1,AVAILABLE,CureWell Labs,23.66,51.94,1023.74,-417,Store Manager
+BATCH-1307,Omeprazole,Capsule,2023-10-26,2026-01-21,482,Vials,Fridge-2,AVAILABLE,SunLife Drugs,21.92,51.33,1006.0,71,Admin
+BATCH-1308,Amoxicillin,Syrup,2023-06-22,2026-02-26,191,Bottles,Cold Storage,EXPIRED,MediCare Ltd,28.59,34.77,1007.41,107,Store Manager
+BATCH-1309,Insulin,Injection,2024-02-10,2025-03-24,15,Strips,Shelf-C,CONSUMED,BioPharma India,26.13,65.66,1012.34,-232,Admin
+BATCH-1310,Metformin,Injection,2024-03-21,2026-05-04,405,Bottles,Shelf-C,AVAILABLE,CureWell Labs,23.33,68.81,998.52,174,Admin
+BATCH-1311,Cetirizine,Capsule,2025-01-28,2026-03-22,435,Bottles,Shelf-C,DISCARDED,SunLife Drugs,18.4,54.4,1007.98,131,Store Manager
+BATCH-1312,Insulin,Syrup,2023-11-09,2026-01-11,188,Vials,Shelf-A,REJECTED,CureWell Labs,21.94,57.08,1015.44,61,Store Manager
+BATCH-1313,Amoxicillin,Injection,2025-03-11,2028-04-13,373,Strips,Shelf-A,DISCARDED,MediCare Ltd,23.31,37.2,1021.72,884,Admin
+BATCH-1314,Iron Syrup,Syrup,2023-11-14,2025-03-06,292,Bottles,Shelf-C,EXPIRED,CureWell Labs,26.95,49.01,1031.47,-250,Store Manager
+BATCH-1315,Ibuprofen,Capsule,2023-07-21,2024-11-20,105,Vials,Fridge-1,AVAILABLE,BioPharma India,21.79,34.74,1006.08,-356,Admin
+BATCH-1316,Metformin,Capsule,2024-03-23,2025-01-21,370,Bottles,Shelf-B,DISCARDED,MediCare Ltd,24.86,52.43,1010.59,-294,Admin
+BATCH-1317,Insulin,Syrup,2024-04-16,2026-01-09,110,Vials,Shelf-A,DISCARDED,CureWell Labs,26.06,37.48,1027.44,59,Store Manager
+BATCH-1318,Omeprazole,Capsule,2023-08-09,2025-07-10,310,Strips,Shelf-C,DISCARDED,CureWell Labs,24.75,61.17,1016.43,-124,Admin
+BATCH-1319,Pain Relief Gel,Injection,2023-08-05,2026-01-25,53,Bottles,Shelf-C,AVAILABLE,HealthPlus Pharma,26.37,55.7,1017.48,75,Store Manager
+BATCH-1320,Amoxicillin,Syrup,2024-04-08,2027-01-13,82,Vials,Fridge-1,EXPIRED,HealthPlus Pharma,26.93,63.29,1014.97,428,Store Manager
+BATCH-1321,Azithromycin,Syrup,2023-12-14,2026-07-21,285,Bottles,Fridge-2,CONSUMED,CureWell Labs,27.13,49.1,1027.4,252,Store Manager
+BATCH-1322,Cough Syrup,Syrup,2024-06-07,2027-08-13,240,Strips,Shelf-C,AVAILABLE,CureWell Labs,22.97,68.01,1012.6,640,Admin
+BATCH-1323,Ibuprofen,Capsule,2023-09-28,2025-12-23,344,Vials,Fridge-1,REJECTED,CureWell Labs,20.71,51.28,1006.19,42,Store Manager
+BATCH-1324,Metformin,Syrup,2025-01-31,2027-06-28,25,Bottles,Shelf-C,AVAILABLE,SunLife Drugs,27.52,43.47,1008.54,594,Admin
+BATCH-1325,Atorvastatin,Injection,2024-11-04,2027-11-08,244,Vials,Fridge-2,EXPIRED,MediCare Ltd,19.33,45.48,988.76,727,Admin
+BATCH-1326,Cetirizine,Injection,2023-10-18,2026-12-03,397,Strips,Cold Storage,REJECTED,BioPharma India,20.25,57.6,1020.86,387,Admin
+BATCH-1327,Azithromycin,Tablet,2023-04-03,2026-05-26,344,Bottles,Shelf-C,AVAILABLE,CureWell Labs,26.28,40.33,1012.52,196,Store Manager
+BATCH-1328,Vitamin C,Tablet,2024-02-01,2027-05-02,70,Bottles,Shelf-B,EXPIRED,SunLife Drugs,24.99,38.42,1028.03,537,Store Manager
+BATCH-1329,Cough Syrup,Syrup,2024-09-26,2027-11-03,115,Strips,Fridge-2,DISCARDED,BioPharma India,27.63,47.79,1013.27,722,Store Manager
+BATCH-1330,Omeprazole,Syrup,2024-05-29,2027-03-15,159,Packets,Fridge-2,DISCARDED,BioPharma India,25.63,29.58,1010.53,489,Admin
+BATCH-1331,Cough Syrup,Capsule,2025-02-24,2026-09-30,453,Bottles,Cold Storage,CONSUMED,HealthPlus Pharma,22.95,39.98,1010.19,323,Admin
+BATCH-1332,Iron Syrup,Injection,2024-08-15,2027-07-30,441,Vials,Fridge-1,CONSUMED,BioPharma India,30.39,56.41,1007.29,626,Store Manager
+BATCH-1333,Calcium Tablet,Capsule,2024-04-06,2026-05-08,48,Strips,Fridge-1,EXPIRED,SunLife Drugs,26.72,63.99,1022.25,178,Store Manager
+BATCH-1334,Metformin,Capsule,2024-05-25,2026-11-06,11,Strips,Cold Storage,REJECTED,SunLife Drugs,25.18,43.53,1019.98,360,Admin
+BATCH-1335,Insulin,Capsule,2024-09-14,2026-09-23,432,Bottles,Fridge-1,DISCARDED,SunLife Drugs,26.18,58.95,1019.35,316,Store Manager
+BATCH-1336,Vitamin C,Syrup,2023-09-24,2026-12-09,258,Packets,Cold Storage,AVAILABLE,MediCare Ltd,28.15,44.65,1026.17,393,Admin
+BATCH-1337,Calcium Tablet,Capsule,2025-04-09,2026-06-10,485,Bottles,Fridge-1,REJECTED,MediCare Ltd,25.59,70.75,1006.11,211,Store Manager
+BATCH-1338,Ibuprofen,Syrup,2023-06-30,2025-02-28,91,Packets,Shelf-A,DISCARDED,SunLife Drugs,30.21,51.98,1006.49,-256,Admin
+BATCH-1339,Vitamin C,Syrup,2025-03-03,2027-02-06,330,Packets,Cold Storage,CONSUMED,CureWell Labs,23.55,46.8,1017.24,452,Admin
+BATCH-1340,Iron Syrup,Tablet,2025-04-24,2026-09-24,254,Strips,Shelf-B,EXPIRED,HealthPlus Pharma,26.57,44.26,1012.76,317,Store Manager
+BATCH-1341,Paracetamol,Tablet,2023-05-14,2025-02-23,428,Strips,Fridge-1,CONSUMED,CureWell Labs,31.43,67.28,1017.36,-261,Admin
+BATCH-1342,Ibuprofen,Capsule,2025-01-24,2027-12-08,422,Strips,Shelf-A,DISCARDED,SunLife Drugs,25.11,51.2,1019.14,757,Store Manager
+BATCH-1343,Cough Syrup,Capsule,2023-02-23,2026-03-31,395,Bottles,Cold Storage,CONSUMED,MediCare Ltd,21.93,47.43,996.31,140,Admin
+BATCH-1344,Omeprazole,Syrup,2024-01-31,2025-11-20,379,Bottles,Cold Storage,CONSUMED,CureWell Labs,26.2,56.47,1008.17,9,Store Manager
+BATCH-1345,Pain Relief Gel,Syrup,2025-01-27,2026-03-05,81,Strips,Fridge-2,REJECTED,SunLife Drugs,29.72,37.74,998.36,114,Store Manager
+BATCH-1346,Vitamin C,Syrup,2024-08-15,2026-03-21,340,Strips,Shelf-B,EXPIRED,BioPharma India,25.67,60.47,1029.84,130,Store Manager
+BATCH-1347,Insulin,Tablet,2023-06-21,2026-09-29,164,Bottles,Fridge-2,EXPIRED,BioPharma India,23.62,60.79,1012.61,322,Admin
+BATCH-1348,Iron Syrup,Capsule,2024-06-27,2027-02-13,37,Bottles,Fridge-1,REJECTED,MediCare Ltd,24.48,58.84,1019.52,459,Admin
+BATCH-1349,Metformin,Tablet,2023-11-02,2024-09-09,194,Packets,Shelf-B,REJECTED,BioPharma India,20.27,64.77,1026.8,-428,Store Manager
+BATCH-1350,Vitamin C,Syrup,2023-03-06,2025-04-26,498,Strips,Shelf-A,EXPIRED,MediCare Ltd,23.12,53.96,1017.94,-199,Admin
+BATCH-1351,Cetirizine,Syrup,2025-03-16,2026-03-12,495,Vials,Fridge-2,DISCARDED,BioPharma India,25.78,44.5,1006.28,121,Store Manager
+BATCH-1352,Azithromycin,Capsule,2025-01-31,2027-09-13,284,Bottles,Shelf-C,AVAILABLE,SunLife Drugs,24.92,61.73,1018.44,671,Admin
+BATCH-1353,Atorvastatin,Syrup,2024-11-17,2027-03-16,177,Vials,Fridge-2,AVAILABLE,SunLife Drugs,23.89,57.72,984.51,490,Store Manager
+BATCH-1354,Iron Syrup,Syrup,2025-02-25,2026-08-29,54,Vials,Shelf-A,REJECTED,BioPharma India,28.45,32.6,1009.38,291,Admin
+BATCH-1355,Cetirizine,Syrup,2024-12-24,2025-11-01,372,Bottles,Cold Storage,AVAILABLE,HealthPlus Pharma,21.64,37.05,1024.61,-10,Store Manager
+BATCH-1356,Vitamin C,Injection,2024-11-06,2026-09-17,74,Packets,Cold Storage,AVAILABLE,MediCare Ltd,23.6,53.47,1012.53,310,Store Manager
+BATCH-1357,Insulin,Capsule,2024-07-21,2026-11-04,42,Packets,Cold Storage,EXPIRED,MediCare Ltd,26.43,50.77,1000.17,358,Store Manager
+BATCH-1358,Metformin,Injection,2025-02-28,2027-05-20,449,Bottles,Shelf-C,CONSUMED,SunLife Drugs,27.99,45.06,997.43,555,Admin
+BATCH-1359,Omeprazole,Tablet,2024-09-04,2027-07-29,270,Strips,Shelf-A,AVAILABLE,HealthPlus Pharma,23.72,65.01,1021.5,625,Admin
+BATCH-1360,Metformin,Injection,2024-03-29,2025-06-25,101,Strips,Fridge-2,REJECTED,HealthPlus Pharma,23.95,46.51,1009.78,-139,Store Manager
+BATCH-1361,Ibuprofen,Capsule,2023-04-19,2025-01-05,148,Strips,Fridge-2,DISCARDED,MediCare Ltd,31.23,53.82,1017.3,-310,Admin
+BATCH-1362,Cough Syrup,Syrup,2023-11-14,2024-10-26,498,Vials,Shelf-A,REJECTED,SunLife Drugs,28.09,52.39,1010.41,-381,Store Manager
+BATCH-1363,Vitamin C,Tablet,2023-10-07,2025-11-12,14,Packets,Shelf-B,DISCARDED,BioPharma India,24.41,49.28,1012.63,1,Store Manager
+BATCH-1364,Iron Syrup,Syrup,2024-01-06,2025-11-13,312,Vials,Shelf-B,EXPIRED,HealthPlus Pharma,27.18,50.52,1020.33,2,Admin
+BATCH-1365,Paracetamol,Capsule,2025-04-01,2026-09-21,287,Packets,Cold Storage,AVAILABLE,SunLife Drugs,24.76,50.79,993.02,314,Admin
+BATCH-1366,Insulin,Capsule,2023-04-01,2026-02-08,167,Strips,Shelf-B,EXPIRED,HealthPlus Pharma,27.75,53.46,1022.98,89,Store Manager
+BATCH-1367,Metformin,Tablet,2024-12-01,2027-09-25,153,Strips,Shelf-A,CONSUMED,BioPharma India,16.31,70.88,1011.6,683,Store Manager
+BATCH-1368,Iron Syrup,Injection,2024-01-12,2026-12-12,53,Strips,Fridge-2,CONSUMED,CureWell Labs,28.32,39.6,1019.13,396,Admin
+BATCH-1369,Omeprazole,Tablet,2024-02-05,2026-10-10,76,Bottles,Shelf-C,DISCARDED,SunLife Drugs,21.84,43.76,1032.14,333,Store Manager
+BATCH-1370,Iron Syrup,Injection,2024-06-04,2026-07-07,149,Bottles,Shelf-A,CONSUMED,HealthPlus Pharma,24.43,52.17,1021.7,238,Admin
+BATCH-1371,Cough Syrup,Tablet,2024-11-08,2026-12-08,248,Packets,Fridge-1,AVAILABLE,BioPharma India,26.49,51.5,1016.65,392,Store Manager
+BATCH-1372,Insulin,Syrup,2024-01-19,2025-09-25,247,Packets,Shelf-A,AVAILABLE,HealthPlus Pharma,32.21,49.42,1015.01,-47,Store Manager
+BATCH-1373,Pain Relief Gel,Tablet,2024-09-17,2027-11-16,448,Packets,Shelf-B,AVAILABLE,HealthPlus Pharma,28.15,61.06,1024.87,735,Store Manager
+BATCH-1374,Azithromycin,Tablet,2023-06-02,2025-01-28,143,Bottles,Shelf-A,REJECTED,CureWell Labs,26.92,38.57,1029.33,-287,Admin
+BATCH-1375,Amoxicillin,Capsule,2025-01-11,2028-02-08,416,Bottles,Shelf-A,AVAILABLE,MediCare Ltd,21.56,53.03,1005.46,819,Admin
+BATCH-1376,Cough Syrup,Syrup,2024-03-11,2026-01-21,361,Strips,Fridge-2,EXPIRED,SunLife Drugs,24.81,53.29,1016.21,71,Admin
+BATCH-1377,Paracetamol,Tablet,2024-10-05,2027-05-24,237,Bottles,Shelf-A,DISCARDED,MediCare Ltd,26.27,66.14,1017.54,559,Admin
+BATCH-1378,Metformin,Tablet,2024-11-04,2027-04-10,231,Vials,Fridge-1,AVAILABLE,CureWell Labs,24.27,59.64,1024.89,515,Store Manager
+BATCH-1379,Cough Syrup,Injection,2024-09-18,2026-01-22,150,Packets,Fridge-1,CONSUMED,MediCare Ltd,21.32,55.97,1020.01,72,Admin
+BATCH-1380,Calcium Tablet,Injection,2023-12-02,2025-11-22,461,Vials,Shelf-A,AVAILABLE,SunLife Drugs,24.11,63.76,1011.5,11,Store Manager
+BATCH-1381,Cough Syrup,Capsule,2024-10-03,2027-05-19,462,Bottles,Cold Storage,EXPIRED,MediCare Ltd,25.38,48.27,1013.16,554,Store Manager
+BATCH-1382,Insulin,Injection,2023-12-21,2026-04-26,410,Vials,Shelf-C,EXPIRED,BioPharma India,21.71,35.6,1028.95,166,Store Manager
+BATCH-1383,Azithromycin,Injection,2024-10-23,2025-09-14,173,Bottles,Shelf-A,DISCARDED,MediCare Ltd,22.46,40.09,991.47,-58,Store Manager
+BATCH-1384,Atorvastatin,Injection,2023-03-02,2025-08-16,129,Bottles,Shelf-A,CONSUMED,HealthPlus Pharma,23.08,36.77,1029.42,-87,Store Manager
+BATCH-1385,Atorvastatin,Tablet,2023-03-05,2024-08-10,304,Vials,Shelf-C,CONSUMED,HealthPlus Pharma,28.03,43.12,1035.52,-458,Admin
+BATCH-1386,Omeprazole,Injection,2023-04-01,2026-01-09,193,Strips,Cold Storage,DISCARDED,BioPharma India,27.95,46.75,988.01,59,Admin
+BATCH-1387,Omeprazole,Syrup,2023-12-08,2026-04-11,168,Bottles,Fridge-1,AVAILABLE,MediCare Ltd,31.87,36.1,996.55,151,Admin
+BATCH-1388,Ibuprofen,Syrup,2025-04-05,2027-07-23,254,Strips,Shelf-C,EXPIRED,HealthPlus Pharma,28.07,74.4,1026.84,619,Admin
+BATCH-1389,Vitamin C,Syrup,2024-05-29,2025-05-24,21,Bottles,Fridge-2,CONSUMED,MediCare Ltd,26.69,55.95,1021.53,-171,Store Manager
+BATCH-1390,Amoxicillin,Injection,2023-05-05,2026-01-07,212,Strips,Shelf-C,DISCARDED,SunLife Drugs,27.28,52.81,1014.04,57,Admin
+BATCH-1391,Cough Syrup,Capsule,2023-07-11,2025-09-16,342,Packets,Shelf-B,EXPIRED,BioPharma India,24.81,42.46,1010.19,-56,Store Manager
+BATCH-1392,Ibuprofen,Syrup,2024-04-03,2025-12-08,385,Packets,Shelf-B,CONSUMED,MediCare Ltd,19.92,49.02,1003.11,27,Store Manager
+BATCH-1393,Pain Relief Gel,Tablet,2024-10-21,2027-04-25,172,Bottles,Cold Storage,EXPIRED,MediCare Ltd,21.69,51.8,1026.92,530,Store Manager
+BATCH-1394,Cough Syrup,Injection,2023-03-24,2024-04-06,131,Packets,Shelf-C,CONSUMED,MediCare Ltd,27.75,34.29,1003.1,-584,Store Manager
+BATCH-1395,Metformin,Tablet,2024-07-28,2025-12-24,137,Strips,Shelf-C,DISCARDED,MediCare Ltd,27.82,40.18,1010.75,43,Admin
+BATCH-1396,Paracetamol,Capsule,2024-02-02,2026-12-18,224,Bottles,Fridge-1,REJECTED,CureWell Labs,26.65,40.32,1014.05,402,Store Manager
+BATCH-1397,Atorvastatin,Capsule,2025-01-12,2028-03-05,255,Bottles,Shelf-B,REJECTED,MediCare Ltd,21.0,43.99,1016.2,845,Admin
+BATCH-1398,Cetirizine,Tablet,2024-06-03,2025-12-22,497,Strips,Shelf-A,DISCARDED,HealthPlus Pharma,20.22,54.4,1012.8,41,Store Manager
+BATCH-1399,Cough Syrup,Tablet,2023-10-13,2024-11-11,183,Vials,Cold Storage,AVAILABLE,CureWell Labs,26.66,52.24,1026.64,-365,Admin
+BATCH-1400,Omeprazole,Capsule,2024-11-16,2025-11-05,61,Packets,Shelf-B,CONSUMED,CureWell Labs,25.38,45.71,1014.22,-6,Store Manager
+BATCH-1401,Calcium Tablet,Injection,2024-06-25,2025-12-20,59,Strips,Fridge-1,EXPIRED,BioPharma India,26.63,50.49,1013.41,39,Store Manager
+BATCH-1402,Cough Syrup,Tablet,2024-04-21,2025-02-18,228,Strips,Shelf-C,EXPIRED,CureWell Labs,22.89,43.37,998.97,-266,Admin
+BATCH-1403,Amoxicillin,Tablet,2024-09-26,2026-01-13,336,Packets,Shelf-A,REJECTED,MediCare Ltd,30.25,37.56,1006.07,63,Store Manager
+BATCH-1404,Insulin,Capsule,2023-12-30,2026-03-09,468,Packets,Shelf-A,EXPIRED,CureWell Labs,22.84,58.95,1010.05,118,Admin
+BATCH-1405,Vitamin C,Capsule,2024-04-12,2025-08-16,238,Strips,Shelf-C,REJECTED,CureWell Labs,28.74,43.27,1015.79,-87,Store Manager
+BATCH-1406,Ibuprofen,Injection,2023-09-26,2024-09-23,87,Strips,Shelf-A,DISCARDED,BioPharma India,22.49,71.45,1001.12,-414,Store Manager
+BATCH-1407,Insulin,Syrup,2023-10-07,2024-10-03,440,Vials,Fridge-2,REJECTED,BioPharma India,25.93,56.34,1017.14,-404,Store Manager
+BATCH-1408,Omeprazole,Syrup,2023-12-25,2025-08-22,50,Vials,Cold Storage,AVAILABLE,BioPharma India,24.44,48.7,1013.44,-81,Admin
+BATCH-1409,Amoxicillin,Capsule,2024-10-30,2026-02-13,118,Bottles,Shelf-B,AVAILABLE,CureWell Labs,24.56,59.64,1035.11,94,Admin
+BATCH-1410,Calcium Tablet,Capsule,2024-10-01,2027-11-17,331,Bottles,Fridge-2,DISCARDED,SunLife Drugs,23.33,36.3,1012.12,736,Admin
+BATCH-1411,Amoxicillin,Capsule,2023-10-04,2025-09-09,292,Packets,Shelf-C,EXPIRED,CureWell Labs,32.74,41.96,1029.39,-63,Admin
+BATCH-1412,Insulin,Capsule,2024-12-31,2026-12-25,86,Bottles,Fridge-2,EXPIRED,BioPharma India,30.03,44.46,1018.69,409,Admin
+BATCH-1413,Amoxicillin,Tablet,2024-07-07,2027-10-08,284,Packets,Fridge-1,DISCARDED,CureWell Labs,29.89,46.21,1010.96,696,Store Manager
+BATCH-1414,Omeprazole,Capsule,2025-03-18,2026-07-07,151,Vials,Shelf-B,EXPIRED,BioPharma India,23.25,39.85,1006.51,238,Store Manager
+BATCH-1415,Paracetamol,Capsule,2024-05-21,2027-02-22,131,Strips,Cold Storage,REJECTED,SunLife Drugs,21.33,50.34,1005.3,468,Store Manager
+BATCH-1416,Paracetamol,Injection,2024-06-19,2026-02-27,153,Vials,Cold Storage,AVAILABLE,HealthPlus Pharma,25.7,34.44,1016.31,108,Admin
+BATCH-1417,Cetirizine,Capsule,2023-02-23,2026-04-13,174,Packets,Cold Storage,REJECTED,BioPharma India,27.5,30.06,1016.74,153,Admin
+BATCH-1418,Ibuprofen,Capsule,2024-09-21,2027-11-08,218,Vials,Fridge-2,DISCARDED,MediCare Ltd,28.68,37.9,1029.73,727,Admin
+BATCH-1419,Amoxicillin,Injection,2023-04-30,2025-07-26,216,Bottles,Fridge-2,EXPIRED,MediCare Ltd,26.26,42.95,1012.44,-108,Admin
+BATCH-1420,Ibuprofen,Syrup,2025-02-25,2026-09-03,26,Vials,Shelf-A,DISCARDED,HealthPlus Pharma,26.67,50.76,1018.39,296,Store Manager
+BATCH-1421,Vitamin C,Capsule,2023-11-25,2025-10-31,335,Strips,Cold Storage,AVAILABLE,HealthPlus Pharma,22.24,51.69,998.86,-11,Store Manager
+BATCH-1422,Metformin,Capsule,2024-10-26,2028-01-30,252,Packets,Shelf-C,CONSUMED,SunLife Drugs,24.67,40.96,1005.64,810,Admin
+BATCH-1423,Cetirizine,Tablet,2024-03-26,2025-03-11,93,Bottles,Shelf-B,CONSUMED,HealthPlus Pharma,28.71,60.91,1019.09,-245,Store Manager
+BATCH-1424,Calcium Tablet,Capsule,2023-11-17,2024-10-02,452,Strips,Fridge-1,CONSUMED,HealthPlus Pharma,21.72,46.84,1025.13,-405,Admin
+BATCH-1425,Ibuprofen,Injection,2023-08-12,2026-09-09,492,Packets,Cold Storage,DISCARDED,CureWell Labs,25.43,73.19,1016.93,302,Store Manager
+BATCH-1426,Pain Relief Gel,Injection,2024-01-11,2025-07-22,121,Vials,Shelf-C,EXPIRED,BioPharma India,25.58,46.91,1014.34,-112,Store Manager
+BATCH-1427,Omeprazole,Tablet,2025-04-18,2027-07-20,349,Packets,Fridge-2,EXPIRED,BioPharma India,24.54,57.08,1022.57,616,Store Manager
+BATCH-1428,Cetirizine,Tablet,2023-12-19,2024-12-18,182,Packets,Cold Storage,DISCARDED,SunLife Drugs,22.64,36.69,994.64,-328,Store Manager
+BATCH-1429,Calcium Tablet,Injection,2024-10-15,2026-01-11,274,Bottles,Shelf-A,EXPIRED,CureWell Labs,26.52,38.97,991.47,61,Store Manager
+BATCH-1430,Calcium Tablet,Syrup,2023-04-18,2024-03-09,345,Vials,Shelf-C,DISCARDED,CureWell Labs,26.17,74.93,1012.94,-612,Store Manager
+BATCH-1431,Azithromycin,Tablet,2023-09-06,2026-06-27,302,Bottles,Shelf-C,CONSUMED,BioPharma India,27.52,50.82,1012.01,228,Store Manager
+BATCH-1432,Calcium Tablet,Injection,2023-11-23,2025-07-22,442,Bottles,Cold Storage,EXPIRED,HealthPlus Pharma,27.76,47.1,1015.67,-112,Store Manager
+BATCH-1433,Amoxicillin,Capsule,2024-12-15,2027-11-08,142,Bottles,Cold Storage,DISCARDED,MediCare Ltd,25.97,43.32,1022.92,727,Admin
+BATCH-1434,Vitamin C,Syrup,2023-03-25,2026-06-29,167,Vials,Shelf-C,DISCARDED,SunLife Drugs,24.48,42.44,1018.37,230,Store Manager
+BATCH-1435,Metformin,Tablet,2023-12-31,2024-12-19,453,Strips,Fridge-1,CONSUMED,BioPharma India,22.3,50.28,1012.91,-327,Admin
+BATCH-1436,Pain Relief Gel,Capsule,2023-10-31,2025-06-27,221,Strips,Shelf-B,CONSUMED,HealthPlus Pharma,28.26,54.75,1012.75,-137,Store Manager
+BATCH-1437,Azithromycin,Capsule,2024-11-30,2026-08-15,451,Bottles,Shelf-A,REJECTED,SunLife Drugs,27.45,63.9,1018.58,277,Admin
+BATCH-1438,Vitamin C,Tablet,2025-04-21,2027-05-23,150,Bottles,Shelf-B,EXPIRED,HealthPlus Pharma,25.03,36.88,1002.35,558,Store Manager
+BATCH-1439,Insulin,Tablet,2024-12-14,2027-07-01,232,Vials,Fridge-1,REJECTED,CureWell Labs,24.08,43.9,1011.13,597,Store Manager
+BATCH-1440,Paracetamol,Tablet,2023-10-27,2025-03-14,384,Packets,Shelf-A,DISCARDED,BioPharma India,25.17,55.3,1012.3,-242,Admin
+BATCH-1441,Paracetamol,Tablet,2023-07-24,2026-06-09,137,Bottles,Cold Storage,DISCARDED,SunLife Drugs,26.46,50.64,993.25,210,Admin
+BATCH-1442,Amoxicillin,Capsule,2023-11-27,2026-05-17,166,Bottles,Shelf-A,AVAILABLE,SunLife Drugs,22.18,48.56,1000.9,187,Store Manager
+BATCH-1443,Metformin,Injection,2024-02-06,2026-11-05,78,Packets,Fridge-1,DISCARDED,HealthPlus Pharma,26.8,65.31,1025.19,359,Admin
+BATCH-1444,Insulin,Capsule,2025-04-06,2026-09-21,124,Bottles,Shelf-B,AVAILABLE,BioPharma India,24.36,64.91,1014.49,314,Admin
+BATCH-1445,Amoxicillin,Injection,2023-04-28,2025-12-19,415,Strips,Fridge-1,DISCARDED,BioPharma India,23.99,43.87,1009.98,38,Admin
+BATCH-1446,Omeprazole,Tablet,2023-06-18,2024-08-01,344,Strips,Shelf-A,AVAILABLE,CureWell Labs,23.84,51.7,1014.61,-467,Store Manager
+BATCH-1447,Azithromycin,Tablet,2023-10-13,2025-04-23,252,Bottles,Shelf-B,AVAILABLE,SunLife Drugs,25.01,54.37,1024.91,-202,Store Manager
+BATCH-1448,Calcium Tablet,Tablet,2023-06-17,2025-09-26,148,Bottles,Fridge-1,AVAILABLE,BioPharma India,27.85,35.15,987.46,-46,Admin
+BATCH-1449,Cetirizine,Tablet,2025-01-07,2027-03-27,111,Bottles,Shelf-C,EXPIRED,HealthPlus Pharma,27.8,36.33,1010.75,501,Store Manager
+BATCH-1450,Iron Syrup,Capsule,2024-06-27,2025-10-04,30,Vials,Shelf-B,REJECTED,SunLife Drugs,21.49,31.98,1018.41,-38,Admin
+BATCH-1451,Paracetamol,Tablet,2023-06-08,2024-07-03,474,Strips,Fridge-2,REJECTED,HealthPlus Pharma,27.28,44.23,987.09,-496,Admin
+BATCH-1452,Insulin,Tablet,2023-04-16,2026-02-19,61,Packets,Cold Storage,CONSUMED,CureWell Labs,23.36,53.92,998.21,100,Store Manager
+BATCH-1453,Cetirizine,Capsule,2025-03-05,2026-04-11,426,Bottles,Shelf-A,DISCARDED,SunLife Drugs,25.55,49.85,1018.79,151,Store Manager
+BATCH-1454,Azithromycin,Tablet,2025-01-18,2028-04-03,398,Strips,Shelf-A,CONSUMED,HealthPlus Pharma,25.36,40.27,1024.97,874,Store Manager
+BATCH-1455,Vitamin C,Capsule,2023-07-29,2025-02-22,459,Strips,Shelf-C,DISCARDED,HealthPlus Pharma,24.52,49.73,1003.67,-262,Admin
+BATCH-1456,Azithromycin,Capsule,2024-01-14,2025-08-14,437,Vials,Cold Storage,REJECTED,CureWell Labs,23.67,41.15,1011.27,-89,Admin
+BATCH-1457,Amoxicillin,Syrup,2023-05-14,2026-03-22,40,Bottles,Shelf-A,REJECTED,BioPharma India,30.14,36.28,996.86,131,Store Manager
+BATCH-1458,Insulin,Capsule,2024-10-22,2027-05-05,204,Packets,Fridge-2,AVAILABLE,HealthPlus Pharma,29.41,47.91,1006.31,540,Store Manager
+BATCH-1459,Metformin,Tablet,2024-02-29,2026-03-21,33,Strips,Shelf-C,DISCARDED,MediCare Ltd,28.12,43.94,1031.26,130,Admin
+BATCH-1460,Calcium Tablet,Injection,2023-11-11,2026-02-23,362,Strips,Fridge-1,CONSUMED,CureWell Labs,27.03,45.12,1034.57,104,Store Manager
+BATCH-1461,Calcium Tablet,Capsule,2024-11-24,2028-01-27,433,Strips,Shelf-A,CONSUMED,BioPharma India,23.18,57.42,1015.99,807,Store Manager
+BATCH-1462,Pain Relief Gel,Capsule,2024-11-07,2025-11-18,394,Vials,Shelf-C,CONSUMED,SunLife Drugs,28.91,65.62,1013.32,7,Store Manager
+BATCH-1463,Paracetamol,Syrup,2023-10-10,2026-05-25,203,Vials,Shelf-B,AVAILABLE,CureWell Labs,22.74,54.6,1006.22,195,Store Manager
+BATCH-1464,Insulin,Capsule,2025-01-25,2028-04-16,265,Vials,Shelf-C,AVAILABLE,CureWell Labs,31.04,51.37,1009.35,887,Admin
+BATCH-1465,Amoxicillin,Capsule,2024-02-28,2025-01-29,295,Strips,Shelf-A,EXPIRED,BioPharma India,25.55,36.53,1003.28,-286,Store Manager
+BATCH-1466,Atorvastatin,Syrup,2023-06-25,2026-03-08,243,Packets,Shelf-C,AVAILABLE,HealthPlus Pharma,28.6,43.43,1002.53,117,Store Manager
+BATCH-1467,Vitamin C,Capsule,2023-04-23,2025-12-20,196,Vials,Shelf-A,AVAILABLE,HealthPlus Pharma,26.61,61.86,1020.19,39,Admin
+BATCH-1468,Vitamin C,Injection,2023-07-17,2026-08-09,159,Packets,Cold Storage,AVAILABLE,MediCare Ltd,27.99,42.43,998.78,271,Admin
+BATCH-1469,Metformin,Syrup,2023-04-22,2026-03-17,379,Vials,Shelf-A,DISCARDED,BioPharma India,29.5,46.77,1010.49,126,Admin
+BATCH-1470,Ibuprofen,Tablet,2024-03-19,2025-08-21,244,Bottles,Cold Storage,DISCARDED,MediCare Ltd,28.98,55.56,1017.56,-82,Store Manager
+BATCH-1471,Paracetamol,Tablet,2023-02-25,2025-03-27,244,Bottles,Fridge-1,AVAILABLE,BioPharma India,31.5,43.56,1022.28,-229,Admin
+BATCH-1472,Atorvastatin,Capsule,2023-09-04,2025-11-06,483,Bottles,Cold Storage,EXPIRED,HealthPlus Pharma,25.17,52.69,1028.28,-5,Admin
+BATCH-1473,Amoxicillin,Capsule,2023-06-22,2025-12-22,320,Packets,Fridge-2,REJECTED,CureWell Labs,26.52,55.38,1023.73,41,Admin
+BATCH-1474,Cetirizine,Capsule,2024-05-09,2025-12-31,241,Bottles,Shelf-B,REJECTED,BioPharma India,23.91,41.61,1002.55,50,Store Manager
+BATCH-1475,Pain Relief Gel,Injection,2023-04-28,2026-03-17,488,Bottles,Shelf-B,CONSUMED,BioPharma India,19.1,70.56,1001.97,126,Store Manager
+BATCH-1476,Calcium Tablet,Injection,2023-06-07,2024-08-15,373,Bottles,Fridge-2,EXPIRED,SunLife Drugs,24.34,47.23,1016.07,-453,Admin
+BATCH-1477,Insulin,Injection,2023-09-28,2025-11-27,308,Vials,Cold Storage,EXPIRED,SunLife Drugs,27.45,58.6,1007.17,16,Store Manager
+BATCH-1478,Insulin,Tablet,2023-11-07,2024-12-20,22,Vials,Shelf-B,AVAILABLE,MediCare Ltd,24.5,52.83,1010.51,-326,Admin
+BATCH-1479,Cetirizine,Syrup,2024-07-06,2027-04-01,138,Bottles,Shelf-A,DISCARDED,HealthPlus Pharma,29.82,54.91,1020.35,506,Admin
+BATCH-1480,Vitamin C,Capsule,2025-01-11,2027-07-30,454,Bottles,Cold Storage,EXPIRED,CureWell Labs,26.99,61.73,1014.81,626,Admin
+BATCH-1481,Atorvastatin,Injection,2023-05-17,2026-01-21,34,Vials,Fridge-1,REJECTED,SunLife Drugs,21.11,54.0,1006.49,71,Admin
+BATCH-1482,Paracetamol,Injection,2024-09-30,2027-04-23,454,Vials,Shelf-B,DISCARDED,BioPharma India,23.41,55.86,1025.38,528,Admin
+BATCH-1483,Insulin,Syrup,2024-06-28,2026-07-27,100,Strips,Shelf-B,CONSUMED,BioPharma India,25.06,53.09,1030.02,258,Admin
+BATCH-1484,Azithromycin,Tablet,2024-02-12,2025-09-19,294,Packets,Shelf-B,CONSUMED,BioPharma India,25.72,76.02,1018.66,-53,Store Manager
+BATCH-1485,Paracetamol,Injection,2024-01-04,2026-10-26,489,Bottles,Shelf-A,CONSUMED,SunLife Drugs,19.72,57.53,1016.81,349,Admin
+BATCH-1486,Insulin,Injection,2023-12-10,2026-12-22,303,Packets,Shelf-A,DISCARDED,BioPharma India,28.87,56.73,1011.62,406,Admin
+BATCH-1487,Cough Syrup,Tablet,2023-11-25,2025-03-02,222,Vials,Shelf-A,DISCARDED,HealthPlus Pharma,21.33,47.91,1004.49,-254,Admin
+BATCH-1488,Calcium Tablet,Injection,2024-05-21,2026-03-21,160,Bottles,Fridge-2,EXPIRED,CureWell Labs,23.26,55.89,1029.7,130,Admin
+BATCH-1489,Amoxicillin,Injection,2024-01-25,2025-07-24,473,Bottles,Shelf-A,DISCARDED,CureWell Labs,26.18,38.04,1017.45,-110,Admin
+BATCH-1490,Azithromycin,Injection,2023-10-20,2026-08-26,154,Strips,Fridge-2,DISCARDED,BioPharma India,28.59,43.9,1011.66,288,Store Manager
+BATCH-1491,Metformin,Tablet,2024-06-26,2027-02-18,108,Packets,Fridge-2,AVAILABLE,MediCare Ltd,25.04,42.15,1019.48,464,Admin
+BATCH-1492,Insulin,Tablet,2023-07-24,2024-07-25,117,Bottles,Cold Storage,REJECTED,MediCare Ltd,24.64,54.2,1004.13,-474,Admin
+BATCH-1493,Atorvastatin,Capsule,2023-07-03,2026-08-12,491,Strips,Cold Storage,CONSUMED,MediCare Ltd,23.69,57.22,1009.27,274,Store Manager
+BATCH-1494,Iron Syrup,Injection,2025-03-18,2026-04-11,47,Strips,Shelf-B,DISCARDED,BioPharma India,30.18,46.0,1015.25,151,Admin
+BATCH-1495,Omeprazole,Syrup,2024-08-04,2026-07-22,208,Vials,Cold Storage,REJECTED,CureWell Labs,27.8,35.82,995.39,253,Store Manager
+BATCH-1496,Paracetamol,Capsule,2023-06-06,2024-07-31,283,Strips,Cold Storage,EXPIRED,MediCare Ltd,20.42,62.63,1007.48,-468,Admin
+BATCH-1497,Iron Syrup,Tablet,2024-04-24,2026-07-17,64,Packets,Cold Storage,DISCARDED,BioPharma India,32.67,44.36,1014.85,248,Admin
+BATCH-1498,Cetirizine,Capsule,2024-03-31,2026-03-05,430,Strips,Fridge-1,CONSUMED,BioPharma India,29.63,70.06,1033.62,114,Admin
+BATCH-1499,Cough Syrup,Capsule,2023-10-15,2025-06-08,334,Bottles,Shelf-C,DISCARDED,MediCare Ltd,28.63,60.24,1018.93,-156,Admin
+BATCH-1500,Amoxicillin,Tablet,2025-04-20,2027-09-23,315,Vials,Fridge-2,EXPIRED,MediCare Ltd,27.34,44.49,1004.82,681,Store Manager
+BATCH-1501,Ibuprofen,Injection,2024-09-21,2026-09-13,473,Bottles,Shelf-B,CONSUMED,HealthPlus Pharma,24.99,48.3,1008.47,306,Store Manager
+BATCH-1502,Ibuprofen,Tablet,2024-10-22,2027-07-06,419,Strips,Fridge-2,REJECTED,BioPharma India,27.09,59.55,1013.88,602,Admin
+BATCH-1503,Cetirizine,Tablet,2024-08-12,2025-09-16,111,Vials,Shelf-C,DISCARDED,HealthPlus Pharma,29.43,38.58,1011.06,-56,Admin
+BATCH-1504,Amoxicillin,Injection,2023-07-31,2024-08-05,470,Bottles,Shelf-C,REJECTED,CureWell Labs,22.85,31.33,1012.17,-463,Store Manager
+BATCH-1505,Omeprazole,Injection,2023-05-16,2025-10-30,88,Packets,Shelf-C,REJECTED,HealthPlus Pharma,24.63,65.13,1019.31,-12,Admin
+BATCH-1506,Vitamin C,Syrup,2024-09-11,2027-07-07,388,Vials,Shelf-C,DISCARDED,HealthPlus Pharma,21.93,68.54,1025.21,603,Store Manager
+BATCH-1507,Metformin,Capsule,2024-01-25,2025-11-22,406,Packets,Fridge-1,EXPIRED,MediCare Ltd,26.75,47.74,1003.41,11,Admin
+BATCH-1508,Calcium Tablet,Tablet,2024-07-12,2027-10-04,433,Bottles,Fridge-2,CONSUMED,SunLife Drugs,23.88,60.89,1031.85,692,Admin
+BATCH-1509,Iron Syrup,Tablet,2025-04-06,2028-06-18,269,Strips,Fridge-2,EXPIRED,CureWell Labs,29.63,45.11,1001.8,950,Admin
+BATCH-1510,Paracetamol,Injection,2023-10-17,2026-02-15,251,Bottles,Shelf-C,REJECTED,HealthPlus Pharma,25.42,32.32,1016.23,96,Store Manager
+BATCH-1511,Cough Syrup,Capsule,2023-11-29,2026-02-28,56,Vials,Shelf-C,EXPIRED,MediCare Ltd,24.56,45.34,997.05,109,Admin
+BATCH-1512,Pain Relief Gel,Syrup,2023-03-12,2025-06-15,81,Vials,Shelf-B,CONSUMED,BioPharma India,26.54,44.67,1001.3,-149,Admin
+BATCH-1513,Iron Syrup,Capsule,2024-04-23,2025-03-30,122,Vials,Shelf-B,AVAILABLE,SunLife Drugs,16.38,49.72,1030.72,-226,Store Manager
+BATCH-1514,Ibuprofen,Tablet,2023-06-11,2024-11-03,275,Packets,Fridge-1,REJECTED,CureWell Labs,29.98,45.43,1006.98,-373,Admin
+BATCH-1515,Paracetamol,Injection,2025-01-10,2027-10-27,276,Packets,Cold Storage,DISCARDED,BioPharma India,26.41,40.02,1016.02,715,Admin
+BATCH-1516,Azithromycin,Capsule,2024-04-16,2026-10-04,344,Strips,Fridge-2,DISCARDED,CureWell Labs,27.3,62.27,1012.0,327,Admin
+BATCH-1517,Atorvastatin,Capsule,2024-04-29,2027-06-09,454,Packets,Fridge-1,REJECTED,BioPharma India,24.39,41.22,1004.73,575,Admin
+BATCH-1518,Atorvastatin,Syrup,2024-01-31,2025-05-14,127,Strips,Fridge-2,DISCARDED,HealthPlus Pharma,24.32,53.67,1022.14,-181,Admin
+BATCH-1519,Cough Syrup,Syrup,2024-04-20,2026-10-23,377,Strips,Cold Storage,CONSUMED,CureWell Labs,22.59,64.93,1010.29,346,Store Manager
+BATCH-1520,Iron Syrup,Tablet,2023-12-19,2026-09-05,255,Vials,Shelf-B,EXPIRED,HealthPlus Pharma,24.94,42.53,988.76,298,Store Manager
+BATCH-1521,Paracetamol,Syrup,2025-03-12,2026-05-16,303,Bottles,Shelf-B,EXPIRED,MediCare Ltd,27.65,57.37,1010.19,186,Admin
+BATCH-1522,Paracetamol,Syrup,2024-08-04,2025-12-01,274,Vials,Fridge-2,EXPIRED,MediCare Ltd,25.2,55.16,997.37,20,Store Manager
+BATCH-1523,Amoxicillin,Syrup,2024-01-22,2026-07-31,251,Vials,Shelf-B,CONSUMED,CureWell Labs,23.41,57.94,1000.46,262,Admin
+BATCH-1524,Insulin,Syrup,2023-07-27,2026-03-28,271,Packets,Shelf-B,DISCARDED,CureWell Labs,25.88,36.43,1017.66,137,Admin
+BATCH-1525,Ibuprofen,Capsule,2024-03-27,2025-06-05,65,Strips,Shelf-B,EXPIRED,BioPharma India,24.89,33.85,1024.65,-159,Store Manager
+BATCH-1526,Pain Relief Gel,Syrup,2023-08-14,2024-09-15,100,Vials,Fridge-2,EXPIRED,MediCare Ltd,22.8,41.9,1015.01,-422,Admin
+BATCH-1527,Amoxicillin,Capsule,2023-06-20,2024-08-26,471,Strips,Cold Storage,REJECTED,BioPharma India,28.45,39.84,1013.62,-442,Store Manager
+BATCH-1528,Vitamin C,Tablet,2023-05-12,2025-08-31,229,Bottles,Fridge-1,REJECTED,SunLife Drugs,26.29,56.93,1014.76,-72,Admin
+BATCH-1529,Azithromycin,Syrup,2024-08-08,2026-10-05,402,Bottles,Shelf-A,DISCARDED,BioPharma India,23.9,41.72,1013.86,328,Store Manager
+BATCH-1530,Cetirizine,Syrup,2025-04-20,2028-02-10,390,Strips,Fridge-2,EXPIRED,MediCare Ltd,21.78,20.79,1017.37,821,Admin
+BATCH-1531,Azithromycin,Syrup,2023-05-22,2026-06-18,171,Vials,Shelf-C,AVAILABLE,HealthPlus Pharma,27.71,26.37,1002.9,219,Store Manager
+BATCH-1532,Calcium Tablet,Injection,2024-08-01,2027-10-20,284,Vials,Fridge-2,DISCARDED,BioPharma India,26.86,70.57,1013.21,708,Store Manager
+BATCH-1533,Calcium Tablet,Capsule,2023-03-14,2024-08-03,221,Vials,Shelf-B,DISCARDED,BioPharma India,22.82,48.17,1026.75,-465,Store Manager
+BATCH-1534,Cetirizine,Injection,2023-09-12,2025-06-25,406,Vials,Cold Storage,CONSUMED,MediCare Ltd,23.06,42.01,1008.17,-139,Admin
+BATCH-1535,Metformin,Syrup,2025-01-13,2026-06-16,270,Vials,Shelf-C,EXPIRED,BioPharma India,22.14,51.23,1029.25,217,Admin
+BATCH-1536,Cough Syrup,Capsule,2023-07-14,2024-05-14,421,Strips,Shelf-B,REJECTED,BioPharma India,25.97,47.48,1010.08,-546,Store Manager
+BATCH-1537,Amoxicillin,Tablet,2024-07-30,2026-01-08,199,Strips,Fridge-2,AVAILABLE,CureWell Labs,20.31,58.83,1012.22,58,Store Manager
+BATCH-1538,Omeprazole,Injection,2023-04-28,2025-10-25,39,Bottles,Cold Storage,REJECTED,CureWell Labs,24.46,81.93,1015.99,-17,Admin
+BATCH-1539,Ibuprofen,Injection,2024-10-08,2025-09-07,411,Bottles,Fridge-2,CONSUMED,MediCare Ltd,22.74,45.74,1024.48,-65,Store Manager
+BATCH-1540,Ibuprofen,Tablet,2024-11-15,2025-12-08,151,Vials,Shelf-C,REJECTED,CureWell Labs,25.34,35.62,1022.19,27,Admin
+BATCH-1541,Atorvastatin,Tablet,2023-04-02,2026-01-16,45,Strips,Fridge-2,DISCARDED,BioPharma India,23.0,68.73,1023.8,66,Store Manager
+BATCH-1542,Vitamin C,Injection,2024-09-06,2027-03-15,109,Vials,Fridge-1,EXPIRED,MediCare Ltd,23.66,62.81,1013.68,489,Store Manager
+BATCH-1543,Cough Syrup,Capsule,2023-11-24,2025-01-06,296,Strips,Fridge-2,DISCARDED,SunLife Drugs,27.56,54.85,1004.54,-309,Admin
+BATCH-1544,Insulin,Injection,2023-10-23,2026-11-28,416,Packets,Cold Storage,REJECTED,CureWell Labs,23.07,60.3,1009.65,382,Store Manager
+BATCH-1545,Insulin,Syrup,2023-03-12,2024-12-18,407,Vials,Cold Storage,REJECTED,BioPharma India,23.79,40.45,1017.24,-328,Admin
+BATCH-1546,Metformin,Tablet,2024-08-04,2025-08-08,205,Bottles,Cold Storage,CONSUMED,SunLife Drugs,31.19,39.32,1013.24,-95,Store Manager
+BATCH-1547,Vitamin C,Tablet,2023-05-09,2026-07-04,144,Bottles,Shelf-C,AVAILABLE,CureWell Labs,29.24,49.2,1017.52,235,Store Manager
+BATCH-1548,Amoxicillin,Syrup,2023-12-25,2025-09-06,191,Bottles,Fridge-2,DISCARDED,HealthPlus Pharma,21.81,54.28,1011.13,-66,Admin
+BATCH-1549,Metformin,Syrup,2024-08-28,2027-07-17,133,Packets,Shelf-B,CONSUMED,HealthPlus Pharma,27.96,61.87,1038.9,613,Admin
+BATCH-1550,Pain Relief Gel,Injection,2024-11-17,2027-11-19,64,Strips,Shelf-A,REJECTED,BioPharma India,26.74,53.26,1014.94,738,Admin
+BATCH-1551,Insulin,Tablet,2023-12-19,2025-10-29,327,Packets,Fridge-1,EXPIRED,SunLife Drugs,23.94,53.38,1010.05,-13,Store Manager
+BATCH-1552,Cough Syrup,Injection,2024-03-14,2025-08-23,394,Bottles,Shelf-A,EXPIRED,CureWell Labs,25.51,63.18,1002.93,-80,Store Manager
+BATCH-1553,Atorvastatin,Tablet,2023-11-28,2025-09-13,211,Bottles,Fridge-1,AVAILABLE,BioPharma India,28.42,63.17,1011.82,-59,Store Manager
+BATCH-1554,Vitamin C,Tablet,2025-04-13,2027-12-29,117,Vials,Fridge-2,AVAILABLE,SunLife Drugs,18.63,43.92,1025.97,778,Store Manager
+BATCH-1555,Omeprazole,Injection,2024-10-16,2027-02-24,144,Bottles,Shelf-C,REJECTED,BioPharma India,24.93,40.01,1007.95,470,Store Manager
+BATCH-1556,Vitamin C,Syrup,2023-12-02,2025-12-05,117,Vials,Cold Storage,DISCARDED,SunLife Drugs,27.52,55.47,1010.61,24,Store Manager
+BATCH-1557,Cetirizine,Capsule,2024-10-23,2027-03-27,77,Bottles,Shelf-A,DISCARDED,HealthPlus Pharma,23.9,46.08,1003.78,501,Store Manager
+BATCH-1558,Pain Relief Gel,Capsule,2024-10-07,2025-12-30,419,Bottles,Fridge-1,AVAILABLE,HealthPlus Pharma,29.85,46.78,1025.17,49,Store Manager
+BATCH-1559,Metformin,Syrup,2023-07-20,2025-10-26,283,Packets,Fridge-1,DISCARDED,SunLife Drugs,29.56,59.98,1008.68,-16,Admin
+BATCH-1560,Azithromycin,Tablet,2023-05-19,2024-08-28,40,Bottles,Shelf-C,REJECTED,MediCare Ltd,26.21,49.76,1003.96,-440,Store Manager
+BATCH-1561,Iron Syrup,Injection,2024-08-02,2026-06-02,194,Packets,Shelf-C,AVAILABLE,CureWell Labs,25.97,38.21,1024.88,203,Admin
+BATCH-1562,Vitamin C,Syrup,2023-09-13,2026-02-18,342,Bottles,Shelf-C,DISCARDED,SunLife Drugs,23.61,52.01,1015.83,99,Store Manager
+BATCH-1563,Insulin,Capsule,2025-02-04,2026-12-26,324,Packets,Fridge-1,CONSUMED,HealthPlus Pharma,24.22,55.87,1008.25,410,Store Manager
+BATCH-1564,Azithromycin,Capsule,2025-02-11,2026-02-27,92,Packets,Shelf-B,DISCARDED,SunLife Drugs,27.61,36.54,1014.26,108,Store Manager
+BATCH-1565,Iron Syrup,Injection,2023-08-15,2026-04-01,212,Packets,Fridge-1,DISCARDED,BioPharma India,30.82,40.0,1006.22,141,Store Manager
+BATCH-1566,Azithromycin,Syrup,2024-10-19,2028-01-06,21,Bottles,Cold Storage,CONSUMED,SunLife Drugs,26.54,51.8,1016.51,786,Admin
+BATCH-1567,Ibuprofen,Syrup,2024-03-15,2025-04-24,58,Strips,Fridge-1,EXPIRED,MediCare Ltd,26.47,56.35,1024.1,-201,Admin
+BATCH-1568,Insulin,Capsule,2023-11-06,2026-10-24,52,Strips,Shelf-C,EXPIRED,HealthPlus Pharma,26.23,47.59,1019.73,347,Admin
+BATCH-1569,Calcium Tablet,Capsule,2024-06-13,2025-11-29,136,Packets,Fridge-1,CONSUMED,HealthPlus Pharma,30.7,48.67,1003.25,18,Admin
+BATCH-1570,Paracetamol,Tablet,2023-06-16,2025-04-11,450,Packets,Fridge-1,REJECTED,BioPharma India,28.32,48.8,991.27,-214,Store Manager
+BATCH-1571,Atorvastatin,Capsule,2024-12-08,2027-09-18,286,Bottles,Fridge-2,EXPIRED,CureWell Labs,27.54,44.65,1012.09,676,Store Manager
+BATCH-1572,Atorvastatin,Injection,2024-05-05,2026-07-07,286,Bottles,Shelf-A,REJECTED,SunLife Drugs,26.0,51.9,1020.09,238,Store Manager
+BATCH-1573,Azithromycin,Injection,2024-11-17,2026-07-20,15,Strips,Fridge-2,CONSUMED,SunLife Drugs,23.69,55.13,1010.4,251,Store Manager
+BATCH-1574,Metformin,Tablet,2023-05-22,2025-08-02,494,Vials,Shelf-C,AVAILABLE,CureWell Labs,27.22,56.15,1003.65,-101,Store Manager
+BATCH-1575,Omeprazole,Syrup,2025-04-18,2027-08-27,201,Bottles,Fridge-1,EXPIRED,CureWell Labs,28.26,44.64,1021.08,654,Store Manager
+BATCH-1576,Ibuprofen,Syrup,2023-04-24,2026-03-13,340,Vials,Fridge-1,CONSUMED,SunLife Drugs,26.1,68.38,1010.77,122,Admin
+BATCH-1577,Azithromycin,Syrup,2023-11-13,2026-10-30,419,Packets,Shelf-C,EXPIRED,SunLife Drugs,23.95,49.81,1009.97,353,Store Manager
+BATCH-1578,Ibuprofen,Tablet,2024-10-21,2026-01-03,158,Strips,Cold Storage,REJECTED,BioPharma India,27.4,33.84,1002.46,53,Store Manager
+BATCH-1579,Cetirizine,Capsule,2024-10-15,2026-07-05,19,Bottles,Shelf-A,EXPIRED,MediCare Ltd,21.8,59.5,1030.11,236,Admin
+BATCH-1580,Amoxicillin,Injection,2024-07-24,2025-09-25,376,Vials,Cold Storage,AVAILABLE,HealthPlus Pharma,24.69,48.31,1013.7,-47,Admin
+BATCH-1581,Cough Syrup,Tablet,2023-12-07,2025-05-12,185,Vials,Shelf-C,REJECTED,SunLife Drugs,28.49,40.73,1015.38,-183,Store Manager
+BATCH-1582,Iron Syrup,Tablet,2024-05-22,2025-06-08,441,Bottles,Shelf-A,DISCARDED,CureWell Labs,27.93,55.01,1014.9,-156,Admin
+BATCH-1583,Atorvastatin,Capsule,2024-10-22,2026-03-02,468,Packets,Fridge-1,AVAILABLE,MediCare Ltd,28.0,22.97,1019.78,111,Admin
+BATCH-1584,Azithromycin,Capsule,2024-08-15,2027-07-06,27,Bottles,Fridge-1,AVAILABLE,BioPharma India,23.04,31.69,1018.11,602,Admin
+BATCH-1585,Metformin,Capsule,2023-05-29,2025-02-06,489,Packets,Shelf-B,AVAILABLE,BioPharma India,29.12,48.63,1022.53,-278,Admin
+BATCH-1586,Cetirizine,Capsule,2023-07-12,2025-03-08,111,Packets,Shelf-A,CONSUMED,MediCare Ltd,29.84,63.15,1029.4,-248,Admin
+BATCH-1587,Calcium Tablet,Capsule,2024-05-28,2025-04-08,95,Packets,Fridge-2,AVAILABLE,CureWell Labs,27.23,50.75,996.98,-217,Admin
+BATCH-1588,Paracetamol,Tablet,2023-09-08,2026-09-14,363,Vials,Cold Storage,EXPIRED,HealthPlus Pharma,24.26,41.57,1034.71,307,Store Manager
+BATCH-1589,Insulin,Tablet,2024-08-14,2025-11-18,265,Strips,Cold Storage,EXPIRED,SunLife Drugs,24.47,51.23,1018.51,7,Admin
+BATCH-1590,Paracetamol,Injection,2023-07-05,2024-10-04,369,Strips,Shelf-B,REJECTED,HealthPlus Pharma,25.13,66.95,1006.77,-403,Store Manager
+BATCH-1591,Atorvastatin,Injection,2024-02-01,2026-12-17,108,Strips,Cold Storage,REJECTED,SunLife Drugs,25.58,42.58,999.8,401,Admin
+BATCH-1592,Cetirizine,Tablet,2023-12-16,2026-10-04,234,Packets,Fridge-2,REJECTED,HealthPlus Pharma,23.16,49.63,1008.71,327,Admin
+BATCH-1593,Atorvastatin,Injection,2024-05-29,2027-04-13,249,Packets,Fridge-2,EXPIRED,HealthPlus Pharma,22.92,35.94,1012.17,518,Admin
+BATCH-1594,Atorvastatin,Syrup,2024-01-21,2025-09-14,429,Packets,Fridge-2,DISCARDED,CureWell Labs,20.49,57.6,1013.82,-58,Admin
+BATCH-1595,Insulin,Capsule,2023-04-05,2024-08-06,462,Strips,Fridge-2,DISCARDED,BioPharma India,20.63,46.91,1005.48,-462,Admin
+BATCH-1596,Vitamin C,Tablet,2023-06-21,2025-10-19,429,Vials,Shelf-B,EXPIRED,CureWell Labs,25.96,63.4,994.25,-23,Admin
+BATCH-1597,Omeprazole,Injection,2024-05-30,2026-05-19,338,Packets,Shelf-A,AVAILABLE,BioPharma India,25.35,48.4,1019.71,189,Admin
+BATCH-1598,Paracetamol,Syrup,2024-10-25,2028-02-01,26,Bottles,Shelf-A,REJECTED,HealthPlus Pharma,25.64,42.48,1009.81,812,Admin
+BATCH-1599,Paracetamol,Capsule,2023-06-22,2025-08-31,279,Packets,Shelf-A,DISCARDED,HealthPlus Pharma,22.61,60.76,1013.21,-72,Admin
+BATCH-1600,Paracetamol,Syrup,2023-06-24,2025-09-04,485,Strips,Fridge-1,AVAILABLE,SunLife Drugs,30.7,49.39,1005.92,-68,Store Manager
+BATCH-1601,Pain Relief Gel,Injection,2023-05-01,2024-04-24,431,Packets,Fridge-2,AVAILABLE,MediCare Ltd,20.46,31.97,997.16,-566,Store Manager
+BATCH-1602,Amoxicillin,Syrup,2023-11-11,2024-12-14,61,Bottles,Fridge-2,REJECTED,HealthPlus Pharma,25.8,55.09,997.19,-332,Admin
+BATCH-1603,Atorvastatin,Syrup,2023-09-20,2026-04-17,495,Bottles,Fridge-2,EXPIRED,CureWell Labs,27.69,45.17,1014.47,157,Admin
+BATCH-1604,Insulin,Injection,2023-06-05,2025-07-13,369,Vials,Shelf-A,CONSUMED,HealthPlus Pharma,29.84,58.97,1010.31,-121,Store Manager
+BATCH-1605,Atorvastatin,Injection,2023-06-22,2024-09-25,283,Vials,Shelf-C,DISCARDED,BioPharma India,22.33,28.48,1005.81,-412,Store Manager
+BATCH-1606,Pain Relief Gel,Injection,2024-02-28,2027-02-14,334,Vials,Cold Storage,DISCARDED,BioPharma India,24.37,40.13,1011.69,460,Admin
+BATCH-1607,Omeprazole,Syrup,2024-04-06,2027-03-26,291,Packets,Shelf-C,REJECTED,CureWell Labs,25.23,47.75,1006.5,500,Store Manager
+BATCH-1608,Paracetamol,Tablet,2024-07-08,2027-01-04,18,Bottles,Shelf-C,AVAILABLE,SunLife Drugs,25.51,54.42,1002.1,419,Admin
+BATCH-1609,Ibuprofen,Injection,2025-04-03,2028-03-28,430,Packets,Fridge-2,EXPIRED,BioPharma India,29.23,49.01,1013.19,868,Admin
+BATCH-1610,Amoxicillin,Tablet,2024-01-10,2025-11-04,89,Bottles,Shelf-C,DISCARDED,BioPharma India,27.12,52.33,1022.53,-7,Admin
+BATCH-1611,Ibuprofen,Injection,2024-06-22,2025-07-21,302,Vials,Fridge-2,CONSUMED,MediCare Ltd,25.86,43.88,1016.62,-113,Store Manager
+BATCH-1612,Insulin,Capsule,2024-10-30,2027-01-07,432,Strips,Fridge-2,DISCARDED,MediCare Ltd,21.57,51.09,1012.67,422,Store Manager
+BATCH-1613,Amoxicillin,Tablet,2023-02-26,2024-11-29,188,Vials,Fridge-1,AVAILABLE,HealthPlus Pharma,24.38,48.71,994.18,-347,Admin
+BATCH-1614,Calcium Tablet,Capsule,2025-03-01,2026-11-03,278,Strips,Shelf-C,EXPIRED,BioPharma India,23.35,50.93,1014.6,357,Admin
+BATCH-1615,Vitamin C,Syrup,2024-11-20,2025-11-06,354,Vials,Fridge-1,EXPIRED,BioPharma India,21.92,62.66,1004.34,-5,Admin
+BATCH-1616,Ibuprofen,Capsule,2024-07-03,2027-07-13,211,Bottles,Shelf-B,DISCARDED,MediCare Ltd,27.91,54.27,1006.54,609,Store Manager
+BATCH-1617,Omeprazole,Tablet,2023-10-12,2025-09-19,144,Strips,Fridge-1,EXPIRED,CureWell Labs,30.33,38.06,1022.19,-53,Admin
+BATCH-1618,Insulin,Syrup,2023-12-20,2026-05-10,111,Vials,Fridge-1,EXPIRED,HealthPlus Pharma,28.0,43.29,1026.92,180,Admin
+BATCH-1619,Ibuprofen,Tablet,2024-07-27,2027-07-27,230,Packets,Cold Storage,EXPIRED,MediCare Ltd,24.25,52.89,1015.6,623,Admin
+BATCH-1620,Calcium Tablet,Capsule,2024-02-17,2025-12-22,188,Bottles,Shelf-C,DISCARDED,BioPharma India,24.6,58.11,1020.93,41,Admin
+BATCH-1621,Insulin,Injection,2024-11-03,2026-08-23,325,Vials,Fridge-2,CONSUMED,CureWell Labs,19.75,63.04,996.38,285,Admin
+BATCH-1622,Pain Relief Gel,Syrup,2024-10-03,2027-07-01,201,Bottles,Cold Storage,AVAILABLE,MediCare Ltd,28.1,61.27,1002.09,597,Admin
+BATCH-1623,Ibuprofen,Syrup,2024-07-05,2025-05-15,185,Strips,Shelf-C,REJECTED,CureWell Labs,23.77,38.94,1010.85,-180,Admin
+BATCH-1624,Vitamin C,Syrup,2023-03-30,2025-07-27,118,Bottles,Fridge-2,EXPIRED,SunLife Drugs,24.08,57.8,1026.1,-107,Store Manager
+BATCH-1625,Omeprazole,Syrup,2023-05-15,2026-02-23,352,Strips,Fridge-1,EXPIRED,BioPharma India,29.19,44.38,1010.91,104,Admin
+BATCH-1626,Cetirizine,Syrup,2025-02-23,2026-10-06,112,Packets,Shelf-A,REJECTED,MediCare Ltd,19.95,41.94,1022.65,329,Admin
+BATCH-1627,Azithromycin,Injection,2023-06-17,2026-09-01,477,Packets,Shelf-A,AVAILABLE,SunLife Drugs,29.85,37.66,1007.08,294,Store Manager
+BATCH-1628,Ibuprofen,Capsule,2023-11-22,2026-09-13,60,Packets,Fridge-1,EXPIRED,BioPharma India,24.92,52.8,1004.9,306,Admin
+BATCH-1629,Cough Syrup,Syrup,2023-11-30,2026-01-06,297,Strips,Shelf-A,CONSUMED,BioPharma India,26.27,45.26,1012.86,56,Store Manager
+BATCH-1630,Vitamin C,Capsule,2024-03-19,2027-02-14,90,Strips,Shelf-C,DISCARDED,SunLife Drugs,26.64,50.06,1008.64,460,Store Manager
+BATCH-1631,Ibuprofen,Injection,2025-02-21,2027-09-19,141,Vials,Shelf-A,EXPIRED,SunLife Drugs,24.67,49.12,1009.3,677,Admin
+BATCH-1632,Cough Syrup,Injection,2024-03-19,2026-11-16,80,Strips,Cold Storage,REJECTED,BioPharma India,24.22,65.99,1018.61,370,Admin
+BATCH-1633,Azithromycin,Syrup,2023-09-17,2024-12-16,228,Packets,Fridge-2,DISCARDED,CureWell Labs,24.11,56.97,1009.66,-330,Admin
+BATCH-1634,Ibuprofen,Syrup,2023-09-09,2026-01-10,360,Bottles,Shelf-B,DISCARDED,BioPharma India,28.52,53.7,1011.93,60,Admin
+BATCH-1635,Azithromycin,Syrup,2023-06-24,2025-11-18,479,Bottles,Shelf-C,AVAILABLE,BioPharma India,26.34,34.29,1001.73,7,Admin
+BATCH-1636,Cough Syrup,Injection,2024-11-27,2027-10-07,25,Packets,Fridge-1,REJECTED,SunLife Drugs,21.42,51.43,1030.33,695,Store Manager
+BATCH-1637,Iron Syrup,Injection,2024-11-21,2027-11-23,106,Strips,Shelf-B,CONSUMED,MediCare Ltd,31.69,56.38,1018.01,742,Store Manager
+BATCH-1638,Omeprazole,Syrup,2023-08-24,2025-02-11,128,Strips,Shelf-C,AVAILABLE,CureWell Labs,19.6,44.57,1005.12,-273,Admin
+BATCH-1639,Atorvastatin,Capsule,2023-04-27,2025-12-17,201,Bottles,Fridge-1,REJECTED,CureWell Labs,23.14,48.32,1008.28,36,Admin
+BATCH-1640,Cough Syrup,Syrup,2024-09-06,2025-08-05,219,Strips,Shelf-C,REJECTED,HealthPlus Pharma,19.06,57.48,1002.27,-98,Admin
+BATCH-1641,Insulin,Syrup,2025-02-17,2026-06-13,484,Vials,Fridge-2,REJECTED,SunLife Drugs,25.72,70.74,1003.81,214,Store Manager
+BATCH-1642,Ibuprofen,Capsule,2024-03-07,2027-03-06,31,Vials,Cold Storage,DISCARDED,CureWell Labs,17.41,47.14,1024.01,480,Admin
+BATCH-1643,Atorvastatin,Tablet,2024-01-19,2026-02-24,433,Strips,Shelf-B,EXPIRED,BioPharma India,30.88,37.7,1017.97,105,Store Manager
+BATCH-1644,Iron Syrup,Tablet,2023-10-02,2025-08-28,274,Strips,Shelf-B,DISCARDED,CureWell Labs,23.6,48.94,1039.44,-75,Store Manager
+BATCH-1645,Cetirizine,Injection,2024-01-09,2025-04-23,226,Packets,Fridge-2,AVAILABLE,BioPharma India,20.49,52.54,1017.68,-202,Admin
+BATCH-1646,Metformin,Capsule,2025-01-23,2027-11-28,266,Strips,Shelf-B,EXPIRED,BioPharma India,28.26,50.98,1016.08,747,Admin
+BATCH-1647,Azithromycin,Capsule,2024-05-29,2026-06-29,22,Bottles,Fridge-1,EXPIRED,HealthPlus Pharma,23.83,52.69,1009.57,230,Store Manager
+BATCH-1648,Amoxicillin,Injection,2024-05-29,2027-03-03,342,Bottles,Cold Storage,AVAILABLE,MediCare Ltd,26.86,46.3,1016.77,477,Admin
+BATCH-1649,Iron Syrup,Capsule,2023-07-16,2025-05-17,53,Vials,Cold Storage,EXPIRED,BioPharma India,24.91,61.26,1012.49,-178,Admin
+BATCH-1650,Azithromycin,Capsule,2025-03-12,2028-03-02,97,Packets,Fridge-2,CONSUMED,HealthPlus Pharma,19.68,62.62,1003.94,842,Admin
+BATCH-1651,Cough Syrup,Tablet,2024-02-21,2025-10-28,168,Vials,Shelf-C,CONSUMED,MediCare Ltd,23.04,44.04,1026.74,-14,Admin
+BATCH-1652,Ibuprofen,Tablet,2023-07-28,2026-07-15,139,Strips,Fridge-1,REJECTED,CureWell Labs,18.59,81.38,1023.56,246,Admin
+BATCH-1653,Omeprazole,Capsule,2024-08-25,2026-01-29,311,Vials,Fridge-1,REJECTED,CureWell Labs,25.67,49.45,1015.86,79,Admin
+BATCH-1654,Omeprazole,Tablet,2024-08-18,2026-12-26,152,Bottles,Shelf-A,CONSUMED,HealthPlus Pharma,26.56,56.45,1018.56,410,Admin
+BATCH-1655,Calcium Tablet,Injection,2025-03-19,2026-06-10,447,Strips,Cold Storage,EXPIRED,BioPharma India,25.27,48.03,1011.49,211,Store Manager
+BATCH-1656,Vitamin C,Tablet,2025-03-06,2026-04-21,223,Bottles,Shelf-B,DISCARDED,BioPharma India,24.42,61.34,1018.94,161,Admin
+BATCH-1657,Metformin,Injection,2025-03-20,2026-04-19,403,Packets,Shelf-C,DISCARDED,CureWell Labs,16.18,56.56,1014.95,159,Admin
+BATCH-1658,Insulin,Capsule,2023-10-10,2024-10-10,159,Vials,Shelf-B,AVAILABLE,SunLife Drugs,24.94,46.11,1024.24,-397,Store Manager
+BATCH-1659,Atorvastatin,Capsule,2023-11-05,2025-04-02,366,Bottles,Fridge-2,AVAILABLE,MediCare Ltd,27.84,42.27,1017.07,-223,Admin
+BATCH-1660,Metformin,Injection,2024-02-13,2026-08-24,444,Packets,Shelf-C,EXPIRED,BioPharma India,22.09,36.2,1006.73,286,Store Manager
+BATCH-1661,Cough Syrup,Capsule,2023-11-10,2026-09-21,333,Vials,Fridge-1,CONSUMED,BioPharma India,27.59,59.53,1018.13,314,Admin
+BATCH-1662,Iron Syrup,Injection,2024-10-09,2025-08-06,70,Strips,Fridge-1,AVAILABLE,HealthPlus Pharma,27.18,55.16,1006.59,-97,Store Manager
+BATCH-1663,Azithromycin,Tablet,2024-05-19,2026-03-08,296,Bottles,Shelf-A,CONSUMED,SunLife Drugs,26.3,58.0,1020.54,117,Store Manager
+BATCH-1664,Insulin,Tablet,2024-06-14,2026-02-11,269,Packets,Shelf-A,AVAILABLE,SunLife Drugs,28.57,57.08,1016.51,92,Store Manager
+BATCH-1665,Azithromycin,Tablet,2024-10-28,2026-03-10,179,Packets,Cold Storage,REJECTED,CureWell Labs,28.21,49.73,1004.18,119,Admin
+BATCH-1666,Calcium Tablet,Syrup,2023-12-19,2025-03-22,331,Vials,Fridge-2,DISCARDED,CureWell Labs,24.51,42.55,1006.25,-234,Store Manager
+BATCH-1667,Iron Syrup,Tablet,2023-11-09,2025-07-07,299,Packets,Fridge-2,EXPIRED,MediCare Ltd,24.57,42.08,1009.92,-127,Admin
+BATCH-1668,Omeprazole,Injection,2024-04-28,2025-04-30,86,Packets,Shelf-A,DISCARDED,CureWell Labs,19.32,52.13,1013.01,-195,Admin
+BATCH-1669,Omeprazole,Capsule,2024-10-16,2027-04-13,69,Packets,Cold Storage,DISCARDED,MediCare Ltd,22.55,56.59,1022.38,518,Store Manager
+BATCH-1670,Azithromycin,Tablet,2023-12-04,2027-03-16,131,Packets,Fridge-1,DISCARDED,HealthPlus Pharma,20.18,42.37,1005.31,490,Store Manager
+BATCH-1671,Cough Syrup,Tablet,2024-04-07,2027-04-15,29,Bottles,Shelf-A,REJECTED,BioPharma India,22.18,58.29,1011.06,520,Admin
+BATCH-1672,Insulin,Capsule,2023-11-30,2025-03-01,107,Packets,Fridge-1,EXPIRED,SunLife Drugs,24.21,29.96,1019.35,-255,Store Manager
+BATCH-1673,Cough Syrup,Tablet,2023-11-14,2026-08-02,77,Bottles,Cold Storage,AVAILABLE,CureWell Labs,21.28,50.6,1015.77,264,Store Manager
+BATCH-1674,Iron Syrup,Tablet,2025-04-21,2026-12-30,487,Strips,Cold Storage,EXPIRED,MediCare Ltd,29.08,36.91,982.8,414,Store Manager
+BATCH-1675,Metformin,Tablet,2025-01-10,2027-04-23,402,Packets,Shelf-A,EXPIRED,SunLife Drugs,25.55,68.01,1025.39,528,Admin
+BATCH-1676,Vitamin C,Syrup,2024-10-10,2026-05-26,151,Packets,Fridge-1,AVAILABLE,SunLife Drugs,25.63,45.08,1021.07,196,Admin
+BATCH-1677,Cough Syrup,Injection,2024-12-29,2025-11-09,500,Strips,Shelf-B,EXPIRED,SunLife Drugs,22.08,54.76,1018.05,-2,Store Manager
+BATCH-1678,Cetirizine,Syrup,2023-05-05,2026-06-01,155,Bottles,Shelf-B,AVAILABLE,SunLife Drugs,28.18,77.6,1016.92,202,Store Manager
+BATCH-1679,Atorvastatin,Capsule,2025-03-05,2026-05-12,24,Vials,Cold Storage,AVAILABLE,MediCare Ltd,23.47,49.74,995.31,182,Store Manager
+BATCH-1680,Paracetamol,Tablet,2024-02-14,2026-01-15,101,Vials,Fridge-2,DISCARDED,SunLife Drugs,22.92,45.91,1007.76,65,Store Manager
+BATCH-1681,Pain Relief Gel,Syrup,2023-04-26,2026-04-06,353,Strips,Fridge-1,EXPIRED,HealthPlus Pharma,25.46,41.78,1024.21,146,Admin
+BATCH-1682,Pain Relief Gel,Capsule,2025-01-16,2027-02-21,168,Vials,Fridge-1,CONSUMED,HealthPlus Pharma,25.0,49.91,1009.72,467,Admin
+BATCH-1683,Pain Relief Gel,Injection,2024-04-18,2026-03-20,103,Packets,Shelf-C,REJECTED,CureWell Labs,25.47,58.25,1004.33,129,Admin
+BATCH-1684,Amoxicillin,Capsule,2024-12-31,2026-10-21,255,Vials,Shelf-B,DISCARDED,SunLife Drugs,23.03,46.96,999.54,344,Admin
+BATCH-1685,Atorvastatin,Tablet,2024-03-06,2027-04-17,375,Strips,Shelf-C,EXPIRED,MediCare Ltd,22.54,45.24,1021.74,522,Store Manager
+BATCH-1686,Atorvastatin,Capsule,2024-03-11,2026-09-01,221,Bottles,Fridge-2,CONSUMED,BioPharma India,25.79,51.94,1021.51,294,Admin
+BATCH-1687,Metformin,Capsule,2025-02-17,2026-11-27,116,Vials,Fridge-1,EXPIRED,SunLife Drugs,24.59,53.9,1011.97,381,Admin
+BATCH-1688,Cough Syrup,Tablet,2023-03-30,2026-01-21,303,Vials,Shelf-A,EXPIRED,BioPharma India,25.8,44.17,988.61,71,Store Manager
+BATCH-1689,Vitamin C,Tablet,2024-01-26,2025-05-20,167,Vials,Shelf-A,EXPIRED,MediCare Ltd,24.6,64.23,1022.26,-175,Store Manager
+BATCH-1690,Vitamin C,Capsule,2023-07-05,2026-03-07,41,Strips,Shelf-B,CONSUMED,BioPharma India,27.9,62.36,1013.89,116,Admin
+BATCH-1691,Insulin,Syrup,2023-06-19,2024-09-13,241,Packets,Fridge-1,EXPIRED,BioPharma India,25.59,43.82,1009.84,-424,Store Manager
+BATCH-1692,Ibuprofen,Syrup,2023-05-29,2026-09-08,172,Packets,Fridge-2,DISCARDED,CureWell Labs,26.85,62.04,1011.61,301,Store Manager
+BATCH-1693,Amoxicillin,Tablet,2023-08-08,2025-11-07,216,Bottles,Shelf-C,AVAILABLE,SunLife Drugs,23.65,50.01,1019.01,-4,Admin
+BATCH-1694,Paracetamol,Injection,2025-01-03,2028-03-29,154,Strips,Shelf-B,REJECTED,BioPharma India,20.67,27.04,1007.49,869,Store Manager
+BATCH-1695,Calcium Tablet,Injection,2023-04-28,2025-03-19,217,Vials,Fridge-1,EXPIRED,HealthPlus Pharma,21.34,44.92,1011.52,-237,Admin
+BATCH-1696,Metformin,Syrup,2024-10-15,2027-03-02,206,Packets,Fridge-1,CONSUMED,SunLife Drugs,23.64,64.52,1016.27,476,Admin
+BATCH-1697,Cough Syrup,Tablet,2025-02-11,2027-10-02,18,Bottles,Cold Storage,REJECTED,CureWell Labs,25.9,56.22,1001.61,690,Admin
+BATCH-1698,Amoxicillin,Syrup,2023-07-08,2026-08-06,222,Vials,Cold Storage,EXPIRED,CureWell Labs,28.12,49.24,1019.7,268,Admin
+BATCH-1699,Metformin,Capsule,2023-10-08,2026-11-20,240,Vials,Shelf-C,CONSUMED,HealthPlus Pharma,21.78,34.46,1021.18,374,Store Manager
+BATCH-1700,Omeprazole,Tablet,2023-09-12,2025-11-30,443,Bottles,Cold Storage,EXPIRED,SunLife Drugs,26.13,40.98,1004.3,19,Store Manager
+BATCH-1701,Atorvastatin,Injection,2025-03-22,2026-02-23,300,Vials,Cold Storage,DISCARDED,MediCare Ltd,28.38,38.11,1029.43,104,Store Manager
+BATCH-1702,Iron Syrup,Tablet,2024-12-01,2027-10-14,384,Packets,Fridge-1,EXPIRED,MediCare Ltd,22.3,56.38,1009.71,702,Admin
+BATCH-1703,Ibuprofen,Capsule,2023-07-20,2026-06-13,349,Strips,Cold Storage,EXPIRED,BioPharma India,26.81,44.56,1011.37,214,Store Manager
+BATCH-1704,Omeprazole,Tablet,2024-05-09,2026-09-03,408,Strips,Fridge-1,REJECTED,BioPharma India,25.12,39.98,1020.41,296,Store Manager
+BATCH-1705,Omeprazole,Injection,2024-02-19,2025-12-11,418,Packets,Shelf-C,CONSUMED,MediCare Ltd,23.46,47.71,1003.06,30,Store Manager
+BATCH-1706,Iron Syrup,Injection,2025-02-22,2027-09-24,252,Bottles,Fridge-2,AVAILABLE,SunLife Drugs,17.31,48.09,1037.13,682,Admin
+BATCH-1707,Cetirizine,Capsule,2025-01-31,2026-04-05,268,Strips,Shelf-C,DISCARDED,HealthPlus Pharma,27.35,49.81,1010.37,145,Store Manager
+BATCH-1708,Cetirizine,Injection,2025-04-11,2028-03-05,67,Bottles,Fridge-2,CONSUMED,CureWell Labs,25.07,55.47,1001.19,845,Store Manager
+BATCH-1709,Insulin,Syrup,2024-08-01,2027-08-07,368,Bottles,Fridge-1,CONSUMED,BioPharma India,28.34,57.15,1020.18,634,Admin
+BATCH-1710,Vitamin C,Tablet,2024-11-28,2027-05-26,488,Bottles,Fridge-1,REJECTED,CureWell Labs,26.32,50.2,1019.73,561,Admin
+BATCH-1711,Calcium Tablet,Capsule,2023-04-13,2025-11-20,95,Bottles,Fridge-2,DISCARDED,MediCare Ltd,26.78,46.46,1007.26,9,Store Manager
+BATCH-1712,Insulin,Tablet,2025-03-03,2026-06-17,247,Vials,Fridge-1,DISCARDED,CureWell Labs,25.31,65.49,1000.61,218,Admin
+BATCH-1713,Azithromycin,Capsule,2023-12-27,2025-07-17,84,Vials,Shelf-A,DISCARDED,CureWell Labs,20.6,51.65,1013.51,-117,Store Manager
+BATCH-1714,Calcium Tablet,Injection,2023-10-31,2026-07-26,499,Strips,Shelf-A,EXPIRED,SunLife Drugs,25.52,52.44,1010.77,257,Store Manager
+BATCH-1715,Omeprazole,Injection,2024-05-17,2025-12-14,146,Strips,Shelf-C,EXPIRED,CureWell Labs,29.47,33.99,1004.72,33,Store Manager
+BATCH-1716,Insulin,Syrup,2023-04-05,2025-12-18,311,Bottles,Fridge-2,DISCARDED,HealthPlus Pharma,24.69,33.57,1011.24,37,Store Manager
+BATCH-1717,Atorvastatin,Tablet,2023-06-07,2024-04-10,435,Strips,Shelf-A,REJECTED,MediCare Ltd,29.98,50.21,1015.31,-580,Admin
+BATCH-1718,Calcium Tablet,Capsule,2024-05-01,2025-10-07,381,Packets,Shelf-C,CONSUMED,MediCare Ltd,21.22,43.84,1009.25,-35,Admin
+BATCH-1719,Omeprazole,Tablet,2025-02-26,2027-08-23,346,Bottles,Fridge-2,AVAILABLE,MediCare Ltd,24.05,62.82,1018.58,650,Admin
+BATCH-1720,Pain Relief Gel,Syrup,2024-04-06,2026-12-04,401,Bottles,Shelf-A,CONSUMED,SunLife Drugs,21.67,52.47,1017.98,388,Store Manager
+BATCH-1721,Metformin,Tablet,2023-07-11,2025-08-13,482,Packets,Fridge-1,DISCARDED,SunLife Drugs,28.42,65.81,1002.85,-90,Admin
+BATCH-1722,Insulin,Tablet,2024-07-16,2027-07-16,41,Vials,Fridge-1,DISCARDED,MediCare Ltd,22.57,37.42,1010.66,612,Store Manager
+BATCH-1723,Pain Relief Gel,Injection,2024-10-25,2026-11-15,45,Vials,Shelf-B,EXPIRED,CureWell Labs,26.4,59.87,1012.24,369,Admin
+BATCH-1724,Calcium Tablet,Capsule,2025-01-04,2026-03-27,286,Vials,Shelf-B,EXPIRED,MediCare Ltd,24.04,51.52,1004.65,136,Store Manager
+BATCH-1725,Iron Syrup,Injection,2025-01-10,2025-12-11,47,Strips,Fridge-2,DISCARDED,CureWell Labs,31.27,33.92,1014.85,30,Admin
+BATCH-1726,Metformin,Syrup,2023-06-27,2026-02-06,10,Strips,Cold Storage,REJECTED,SunLife Drugs,31.07,50.07,1011.1,87,Admin
+BATCH-1727,Iron Syrup,Injection,2024-03-21,2026-08-26,11,Vials,Fridge-1,REJECTED,CureWell Labs,23.93,48.2,1026.73,288,Admin
+BATCH-1728,Atorvastatin,Syrup,2025-04-22,2027-03-16,498,Vials,Shelf-A,EXPIRED,BioPharma India,18.36,65.33,998.76,490,Store Manager
+BATCH-1729,Vitamin C,Injection,2024-03-11,2025-03-02,333,Strips,Shelf-C,EXPIRED,SunLife Drugs,24.2,45.71,1018.89,-254,Admin
+BATCH-1730,Pain Relief Gel,Capsule,2023-03-09,2026-02-25,158,Bottles,Shelf-B,EXPIRED,MediCare Ltd,20.21,54.62,1033.24,106,Store Manager
+BATCH-1731,Calcium Tablet,Syrup,2024-06-23,2027-04-01,209,Strips,Cold Storage,DISCARDED,CureWell Labs,20.91,51.9,1006.38,506,Admin
+BATCH-1732,Calcium Tablet,Capsule,2023-04-04,2024-08-10,81,Strips,Shelf-B,AVAILABLE,BioPharma India,26.28,50.19,1006.59,-458,Admin
+BATCH-1733,Metformin,Capsule,2025-02-20,2028-03-07,286,Packets,Fridge-1,EXPIRED,CureWell Labs,26.46,68.04,1011.09,847,Admin
+BATCH-1734,Paracetamol,Injection,2025-02-27,2026-12-04,413,Strips,Fridge-1,AVAILABLE,HealthPlus Pharma,27.16,37.07,1003.44,388,Store Manager
+BATCH-1735,Calcium Tablet,Syrup,2023-03-29,2025-09-07,129,Strips,Shelf-A,CONSUMED,CureWell Labs,26.42,64.84,1016.56,-65,Admin
+BATCH-1736,Metformin,Tablet,2024-08-20,2027-06-04,342,Bottles,Shelf-A,CONSUMED,MediCare Ltd,24.06,49.99,1000.5,570,Store Manager
+BATCH-1737,Pain Relief Gel,Tablet,2024-01-14,2026-07-27,97,Strips,Shelf-A,AVAILABLE,CureWell Labs,26.81,58.82,1008.48,258,Admin
+BATCH-1738,Amoxicillin,Syrup,2024-02-14,2025-11-20,425,Vials,Shelf-C,AVAILABLE,BioPharma India,23.59,52.66,1008.63,9,Admin
+BATCH-1739,Vitamin C,Syrup,2023-03-05,2024-02-14,313,Bottles,Shelf-C,AVAILABLE,MediCare Ltd,24.8,71.0,1010.53,-636,Store Manager
+BATCH-1740,Cough Syrup,Capsule,2024-11-04,2027-08-14,199,Bottles,Fridge-1,CONSUMED,BioPharma India,23.92,43.52,1020.44,641,Admin
+BATCH-1741,Cough Syrup,Tablet,2023-07-18,2026-01-30,202,Bottles,Shelf-A,REJECTED,MediCare Ltd,24.46,43.51,1026.21,80,Admin
+BATCH-1742,Paracetamol,Syrup,2025-01-24,2027-11-13,343,Packets,Fridge-1,REJECTED,HealthPlus Pharma,29.26,44.0,994.33,732,Admin
+BATCH-1743,Cough Syrup,Injection,2023-11-07,2025-12-07,220,Bottles,Shelf-B,EXPIRED,MediCare Ltd,28.02,43.15,1020.91,26,Admin
+BATCH-1744,Iron Syrup,Capsule,2023-08-08,2024-09-01,331,Packets,Shelf-C,REJECTED,MediCare Ltd,19.09,58.93,1000.89,-436,Admin
+BATCH-1745,Ibuprofen,Tablet,2023-10-31,2024-12-01,326,Packets,Fridge-2,EXPIRED,HealthPlus Pharma,27.19,50.14,1003.46,-345,Store Manager
+BATCH-1746,Insulin,Syrup,2024-07-16,2025-07-05,109,Strips,Shelf-B,REJECTED,CureWell Labs,23.78,56.86,1014.06,-129,Admin
+BATCH-1747,Cough Syrup,Tablet,2025-03-01,2027-10-17,196,Packets,Shelf-B,REJECTED,SunLife Drugs,26.75,69.76,997.36,705,Store Manager
+BATCH-1748,Omeprazole,Capsule,2025-03-12,2026-04-22,389,Strips,Fridge-2,CONSUMED,HealthPlus Pharma,29.85,51.04,1004.01,162,Admin
+BATCH-1749,Metformin,Tablet,2025-02-12,2026-08-06,379,Vials,Fridge-2,EXPIRED,SunLife Drugs,21.01,48.11,1022.22,268,Store Manager
+BATCH-1750,Ibuprofen,Injection,2024-09-02,2027-09-04,66,Packets,Shelf-B,AVAILABLE,HealthPlus Pharma,24.62,65.11,998.49,662,Store Manager
+BATCH-1751,Pain Relief Gel,Syrup,2024-04-06,2025-09-13,47,Vials,Fridge-2,REJECTED,MediCare Ltd,24.96,37.48,1016.64,-59,Store Manager
+BATCH-1752,Cough Syrup,Syrup,2023-08-10,2025-09-13,101,Vials,Shelf-C,CONSUMED,CureWell Labs,27.66,45.79,986.96,-59,Admin
+BATCH-1753,Calcium Tablet,Injection,2024-07-23,2025-12-12,181,Bottles,Shelf-A,EXPIRED,MediCare Ltd,25.6,54.37,1017.04,31,Store Manager
+BATCH-1754,Cough Syrup,Tablet,2024-01-05,2026-02-12,224,Bottles,Shelf-C,CONSUMED,SunLife Drugs,28.71,39.29,1019.8,93,Admin
+BATCH-1755,Insulin,Syrup,2023-09-12,2026-01-25,447,Bottles,Shelf-A,REJECTED,BioPharma India,28.58,32.21,1016.2,75,Store Manager
+BATCH-1756,Pain Relief Gel,Syrup,2023-08-29,2025-10-21,438,Vials,Shelf-C,AVAILABLE,CureWell Labs,23.49,49.18,1016.48,-21,Admin
+BATCH-1757,Ibuprofen,Injection,2024-02-06,2026-07-18,123,Bottles,Fridge-2,AVAILABLE,CureWell Labs,23.54,43.24,1013.34,249,Admin
+BATCH-1758,Paracetamol,Capsule,2023-04-05,2026-03-27,268,Strips,Fridge-1,EXPIRED,CureWell Labs,21.74,39.14,1019.79,136,Store Manager
+BATCH-1759,Insulin,Tablet,2024-01-18,2026-04-04,133,Strips,Fridge-2,AVAILABLE,CureWell Labs,21.55,56.66,1017.63,144,Admin
+BATCH-1760,Cough Syrup,Injection,2024-06-27,2025-12-23,341,Strips,Shelf-A,REJECTED,SunLife Drugs,19.82,43.22,1024.94,42,Admin
+BATCH-1761,Iron Syrup,Capsule,2023-09-19,2026-08-19,308,Strips,Fridge-1,REJECTED,HealthPlus Pharma,22.06,45.36,1017.62,281,Store Manager
+BATCH-1762,Cough Syrup,Injection,2023-07-24,2025-09-06,370,Strips,Cold Storage,AVAILABLE,CureWell Labs,27.35,47.48,1007.02,-66,Store Manager
+BATCH-1763,Atorvastatin,Tablet,2024-06-26,2026-07-02,395,Packets,Cold Storage,EXPIRED,BioPharma India,29.27,67.39,1022.79,233,Admin
+BATCH-1764,Insulin,Tablet,2023-07-30,2025-05-03,386,Strips,Fridge-2,DISCARDED,MediCare Ltd,25.26,41.92,1004.7,-192,Admin
+BATCH-1765,Azithromycin,Injection,2024-01-05,2026-07-26,30,Packets,Shelf-C,CONSUMED,BioPharma India,26.57,54.18,1027.02,257,Admin
+BATCH-1766,Atorvastatin,Syrup,2024-12-05,2026-09-08,132,Strips,Cold Storage,REJECTED,BioPharma India,26.95,34.97,1023.52,301,Admin
+BATCH-1767,Insulin,Syrup,2024-06-01,2026-03-24,469,Packets,Fridge-2,REJECTED,SunLife Drugs,22.01,46.16,1015.5,133,Admin
+BATCH-1768,Amoxicillin,Injection,2024-05-07,2026-06-09,258,Strips,Fridge-1,EXPIRED,BioPharma India,30.99,81.1,1019.07,210,Store Manager
+BATCH-1769,Metformin,Injection,2023-06-06,2026-03-11,424,Strips,Shelf-B,REJECTED,MediCare Ltd,24.45,55.35,1021.88,120,Admin
+BATCH-1770,Azithromycin,Syrup,2024-07-04,2025-07-17,65,Bottles,Shelf-C,AVAILABLE,HealthPlus Pharma,24.04,67.95,1015.3,-117,Store Manager
+BATCH-1771,Cough Syrup,Syrup,2023-11-09,2026-06-08,21,Packets,Fridge-1,EXPIRED,HealthPlus Pharma,26.49,56.66,1017.22,209,Store Manager
+BATCH-1772,Vitamin C,Capsule,2024-01-27,2026-12-17,340,Strips,Shelf-C,CONSUMED,MediCare Ltd,27.52,43.83,1007.42,401,Admin
+BATCH-1773,Pain Relief Gel,Syrup,2023-11-10,2026-06-27,181,Vials,Fridge-2,DISCARDED,SunLife Drugs,21.7,54.4,1020.79,228,Store Manager
+BATCH-1774,Omeprazole,Capsule,2024-01-13,2025-09-15,300,Bottles,Shelf-C,CONSUMED,SunLife Drugs,26.37,66.74,1012.94,-57,Admin
+BATCH-1775,Metformin,Injection,2024-07-04,2027-06-27,442,Strips,Shelf-B,DISCARDED,SunLife Drugs,27.01,39.08,1009.13,593,Store Manager
+BATCH-1776,Cough Syrup,Syrup,2023-04-28,2025-08-23,156,Bottles,Shelf-B,CONSUMED,HealthPlus Pharma,27.09,58.49,1010.06,-80,Admin
+BATCH-1777,Amoxicillin,Tablet,2024-06-05,2026-11-10,74,Vials,Shelf-C,DISCARDED,HealthPlus Pharma,24.79,34.82,1009.43,364,Admin
+BATCH-1778,Atorvastatin,Tablet,2023-06-14,2025-02-27,186,Bottles,Shelf-C,REJECTED,BioPharma India,27.67,55.75,1018.01,-257,Admin
+BATCH-1779,Atorvastatin,Injection,2024-12-22,2025-11-12,217,Vials,Shelf-B,REJECTED,SunLife Drugs,25.15,50.07,1006.4,1,Admin
+BATCH-1780,Paracetamol,Injection,2023-07-03,2026-04-20,161,Vials,Shelf-C,EXPIRED,HealthPlus Pharma,27.1,54.21,1017.92,160,Store Manager
+BATCH-1781,Vitamin C,Tablet,2023-04-07,2025-06-05,470,Strips,Shelf-B,EXPIRED,MediCare Ltd,23.42,28.47,1023.97,-159,Store Manager
+BATCH-1782,Paracetamol,Capsule,2023-08-02,2026-10-06,122,Vials,Shelf-C,AVAILABLE,SunLife Drugs,23.56,41.37,1019.93,329,Admin
+BATCH-1783,Omeprazole,Syrup,2023-09-06,2025-12-23,123,Packets,Shelf-B,AVAILABLE,MediCare Ltd,23.82,60.6,1019.17,42,Store Manager
+BATCH-1784,Calcium Tablet,Tablet,2023-11-18,2025-10-21,109,Vials,Shelf-C,EXPIRED,BioPharma India,27.05,36.34,1025.12,-21,Admin
+BATCH-1785,Calcium Tablet,Injection,2024-03-14,2025-06-08,376,Vials,Shelf-C,REJECTED,SunLife Drugs,25.78,46.31,1014.43,-156,Admin
+BATCH-1786,Cetirizine,Injection,2024-05-01,2026-01-06,238,Strips,Shelf-B,REJECTED,CureWell Labs,19.67,54.09,1002.71,56,Store Manager
+BATCH-1787,Cetirizine,Syrup,2023-04-11,2025-04-14,383,Vials,Shelf-B,EXPIRED,BioPharma India,20.94,34.78,1024.13,-211,Admin
+BATCH-1788,Cough Syrup,Syrup,2024-06-19,2026-08-14,454,Packets,Shelf-A,EXPIRED,CureWell Labs,23.11,65.34,1007.64,276,Admin
+BATCH-1789,Paracetamol,Capsule,2023-07-11,2025-02-09,222,Bottles,Fridge-2,REJECTED,BioPharma India,19.88,38.83,1025.36,-275,Admin
+BATCH-1790,Ibuprofen,Syrup,2024-03-31,2025-11-17,293,Vials,Shelf-A,DISCARDED,BioPharma India,24.53,44.52,1014.6,6,Store Manager
+BATCH-1791,Metformin,Capsule,2024-09-08,2025-08-01,415,Strips,Shelf-B,DISCARDED,SunLife Drugs,26.51,61.17,1027.48,-102,Store Manager
+BATCH-1792,Amoxicillin,Injection,2024-02-23,2025-06-20,261,Bottles,Shelf-A,AVAILABLE,SunLife Drugs,23.92,36.74,1008.87,-144,Store Manager
+BATCH-1793,Amoxicillin,Injection,2023-09-08,2025-11-08,299,Vials,Shelf-C,REJECTED,MediCare Ltd,25.78,40.36,1003.43,-3,Store Manager
+BATCH-1794,Atorvastatin,Tablet,2024-08-03,2025-11-12,307,Strips,Shelf-B,DISCARDED,CureWell Labs,26.03,49.51,1013.33,1,Admin
+BATCH-1795,Vitamin C,Syrup,2025-03-02,2026-10-02,194,Vials,Cold Storage,DISCARDED,MediCare Ltd,22.72,47.7,1003.76,325,Store Manager
+BATCH-1796,Cetirizine,Tablet,2023-11-16,2025-03-28,402,Bottles,Shelf-A,EXPIRED,HealthPlus Pharma,27.67,60.35,994.54,-228,Store Manager
+BATCH-1797,Pain Relief Gel,Injection,2023-05-25,2026-06-17,164,Packets,Cold Storage,DISCARDED,MediCare Ltd,22.21,35.03,1006.5,218,Store Manager
+BATCH-1798,Pain Relief Gel,Syrup,2025-04-12,2026-06-26,275,Packets,Shelf-C,REJECTED,CureWell Labs,24.75,35.5,1003.78,227,Store Manager
+BATCH-1799,Cough Syrup,Tablet,2024-09-14,2025-12-16,267,Bottles,Shelf-B,EXPIRED,BioPharma India,21.99,52.07,1013.69,35,Admin
+BATCH-1800,Azithromycin,Capsule,2025-02-06,2026-04-01,429,Bottles,Shelf-A,REJECTED,SunLife Drugs,22.83,51.77,1007.53,141,Store Manager
+BATCH-1801,Iron Syrup,Injection,2024-12-04,2028-01-14,236,Packets,Shelf-B,DISCARDED,MediCare Ltd,24.19,66.73,1026.4,794,Admin
+BATCH-1802,Ibuprofen,Syrup,2023-05-16,2024-08-03,362,Bottles,Shelf-C,CONSUMED,HealthPlus Pharma,21.1,58.3,1021.11,-465,Admin
+BATCH-1803,Amoxicillin,Capsule,2023-05-19,2026-05-04,411,Strips,Shelf-A,AVAILABLE,CureWell Labs,21.56,58.19,1028.38,174,Store Manager
+BATCH-1804,Paracetamol,Syrup,2025-01-05,2025-12-04,416,Strips,Fridge-1,AVAILABLE,SunLife Drugs,21.63,40.82,1023.18,23,Admin
+BATCH-1805,Amoxicillin,Injection,2023-06-12,2024-04-17,396,Strips,Shelf-A,EXPIRED,HealthPlus Pharma,25.81,55.51,1016.41,-573,Admin
+BATCH-1806,Cough Syrup,Injection,2025-03-27,2026-04-23,84,Packets,Fridge-2,DISCARDED,SunLife Drugs,26.17,36.74,1023.47,163,Admin
+BATCH-1807,Pain Relief Gel,Syrup,2023-11-25,2026-04-26,44,Strips,Fridge-2,AVAILABLE,BioPharma India,28.51,47.71,1012.57,166,Admin
+BATCH-1808,Iron Syrup,Syrup,2024-07-11,2025-10-29,471,Strips,Cold Storage,AVAILABLE,HealthPlus Pharma,20.41,55.14,1018.72,-13,Store Manager
+BATCH-1809,Vitamin C,Syrup,2024-01-31,2026-10-16,500,Strips,Shelf-B,DISCARDED,CureWell Labs,24.81,61.24,1009.66,339,Store Manager
+BATCH-1810,Ibuprofen,Syrup,2024-03-04,2025-04-23,399,Packets,Shelf-A,REJECTED,MediCare Ltd,26.69,39.8,1012.76,-202,Admin
+BATCH-1811,Metformin,Injection,2023-05-05,2024-12-20,295,Strips,Shelf-A,DISCARDED,CureWell Labs,24.48,52.25,1009.3,-326,Admin
+BATCH-1812,Azithromycin,Injection,2024-01-14,2026-07-16,386,Packets,Cold Storage,REJECTED,HealthPlus Pharma,24.61,58.26,1008.63,247,Store Manager
+BATCH-1813,Cetirizine,Capsule,2024-10-14,2028-01-04,45,Vials,Cold Storage,DISCARDED,HealthPlus Pharma,20.18,67.5,1026.81,784,Admin
+BATCH-1814,Calcium Tablet,Capsule,2023-06-07,2024-07-18,212,Vials,Fridge-2,AVAILABLE,MediCare Ltd,21.12,56.9,1007.97,-481,Admin
+BATCH-1815,Azithromycin,Capsule,2023-05-15,2025-11-04,62,Bottles,Shelf-A,DISCARDED,HealthPlus Pharma,25.79,52.94,1010.66,-7,Store Manager
+BATCH-1816,Ibuprofen,Capsule,2024-12-21,2026-06-12,439,Vials,Cold Storage,REJECTED,SunLife Drugs,22.65,43.09,1003.84,213,Store Manager
+BATCH-1817,Insulin,Capsule,2024-04-26,2026-06-22,351,Vials,Fridge-1,EXPIRED,SunLife Drugs,22.5,49.33,1005.84,223,Admin
+BATCH-1818,Insulin,Capsule,2025-01-05,2026-03-06,138,Vials,Fridge-1,CONSUMED,HealthPlus Pharma,27.05,64.87,1007.2,115,Admin
+BATCH-1819,Amoxicillin,Tablet,2025-02-15,2027-05-06,357,Strips,Shelf-B,REJECTED,BioPharma India,25.72,55.0,1017.72,541,Store Manager
+BATCH-1820,Cough Syrup,Injection,2023-07-29,2026-02-21,59,Strips,Cold Storage,EXPIRED,CureWell Labs,25.23,57.43,1017.82,102,Store Manager
+BATCH-1821,Ibuprofen,Injection,2023-06-18,2025-09-04,261,Packets,Fridge-2,DISCARDED,BioPharma India,21.29,58.69,1021.87,-68,Admin
+BATCH-1822,Insulin,Tablet,2024-02-10,2025-04-06,206,Vials,Shelf-C,REJECTED,CureWell Labs,22.71,50.38,1019.83,-219,Store Manager
+BATCH-1823,Paracetamol,Tablet,2024-10-26,2027-03-15,347,Packets,Cold Storage,CONSUMED,CureWell Labs,24.37,60.73,1036.64,489,Store Manager
+BATCH-1824,Cough Syrup,Injection,2023-04-24,2025-03-22,259,Strips,Fridge-2,REJECTED,BioPharma India,22.64,36.19,1016.04,-234,Store Manager
+BATCH-1825,Metformin,Syrup,2023-11-24,2024-11-15,210,Packets,Fridge-1,EXPIRED,CureWell Labs,27.16,47.69,1027.53,-361,Store Manager
+BATCH-1826,Insulin,Injection,2024-06-01,2025-05-29,24,Strips,Shelf-B,DISCARDED,SunLife Drugs,20.98,56.93,1006.94,-166,Admin
+BATCH-1827,Insulin,Injection,2024-04-01,2025-05-05,229,Packets,Shelf-C,REJECTED,SunLife Drugs,30.16,69.93,1005.33,-190,Admin
+BATCH-1828,Calcium Tablet,Syrup,2024-08-15,2026-02-06,341,Packets,Fridge-2,AVAILABLE,MediCare Ltd,23.35,58.6,1009.13,87,Store Manager
+BATCH-1829,Amoxicillin,Injection,2024-11-03,2025-09-19,285,Packets,Shelf-A,REJECTED,CureWell Labs,24.86,50.25,993.8,-53,Store Manager
+BATCH-1830,Cetirizine,Tablet,2023-05-14,2025-07-02,311,Strips,Shelf-C,REJECTED,BioPharma India,24.96,43.1,1008.07,-132,Store Manager
+BATCH-1831,Vitamin C,Tablet,2023-12-12,2025-01-17,363,Bottles,Shelf-C,REJECTED,BioPharma India,29.33,37.43,1021.13,-298,Store Manager
+BATCH-1832,Cough Syrup,Injection,2024-04-18,2026-05-04,113,Vials,Cold Storage,AVAILABLE,BioPharma India,24.16,47.2,1020.9,174,Admin
+BATCH-1833,Cetirizine,Injection,2025-03-08,2026-11-02,303,Vials,Shelf-B,EXPIRED,MediCare Ltd,26.02,55.71,1022.68,356,Admin
+BATCH-1834,Omeprazole,Injection,2024-07-20,2025-07-23,300,Vials,Fridge-1,CONSUMED,SunLife Drugs,24.01,43.88,1002.15,-111,Admin
+BATCH-1835,Calcium Tablet,Injection,2023-11-26,2026-12-23,163,Vials,Cold Storage,EXPIRED,SunLife Drugs,22.52,79.49,1025.45,407,Admin
+BATCH-1836,Azithromycin,Capsule,2024-08-11,2027-03-08,273,Vials,Cold Storage,EXPIRED,HealthPlus Pharma,20.95,36.78,1017.82,482,Admin
+BATCH-1837,Calcium Tablet,Syrup,2023-09-13,2025-12-02,119,Vials,Shelf-C,EXPIRED,BioPharma India,26.64,55.49,1010.45,21,Store Manager
+BATCH-1838,Omeprazole,Tablet,2023-11-08,2025-03-27,196,Vials,Shelf-B,CONSUMED,HealthPlus Pharma,24.62,53.28,1013.86,-229,Store Manager
+BATCH-1839,Pain Relief Gel,Capsule,2024-03-01,2025-11-17,450,Strips,Cold Storage,CONSUMED,CureWell Labs,18.34,47.7,1004.49,6,Store Manager
+BATCH-1840,Pain Relief Gel,Injection,2023-07-04,2024-10-10,141,Bottles,Fridge-1,CONSUMED,MediCare Ltd,25.53,79.85,1016.67,-397,Admin
+BATCH-1841,Ibuprofen,Tablet,2024-08-17,2027-09-07,433,Packets,Fridge-1,REJECTED,BioPharma India,24.06,59.22,1017.83,665,Store Manager
+BATCH-1842,Azithromycin,Tablet,2024-10-01,2026-01-07,149,Bottles,Shelf-A,DISCARDED,SunLife Drugs,26.26,56.07,1033.57,57,Admin
+BATCH-1843,Calcium Tablet,Tablet,2023-04-17,2025-06-22,410,Strips,Shelf-A,AVAILABLE,SunLife Drugs,21.61,54.74,1003.74,-142,Store Manager
+BATCH-1844,Pain Relief Gel,Tablet,2024-03-05,2026-01-06,353,Strips,Fridge-1,CONSUMED,HealthPlus Pharma,26.67,40.81,1008.83,56,Admin
+BATCH-1845,Omeprazole,Tablet,2023-11-08,2026-07-15,434,Packets,Fridge-1,AVAILABLE,HealthPlus Pharma,24.11,59.76,1022.18,246,Admin
+BATCH-1846,Insulin,Injection,2024-05-23,2027-07-19,309,Vials,Cold Storage,CONSUMED,CureWell Labs,21.26,50.55,1005.9,615,Admin
+BATCH-1847,Cough Syrup,Tablet,2024-10-28,2026-03-31,150,Vials,Fridge-1,DISCARDED,BioPharma India,21.22,47.83,1009.92,140,Admin
+BATCH-1848,Metformin,Injection,2023-05-10,2024-06-28,172,Vials,Fridge-1,CONSUMED,SunLife Drugs,32.28,54.33,999.22,-501,Admin
+BATCH-1849,Vitamin C,Capsule,2023-04-24,2025-02-28,430,Packets,Shelf-A,EXPIRED,MediCare Ltd,23.31,60.21,1033.88,-256,Admin
+BATCH-1850,Iron Syrup,Syrup,2024-08-09,2026-12-22,206,Packets,Cold Storage,DISCARDED,MediCare Ltd,20.24,31.2,1031.71,406,Admin
+BATCH-1851,Pain Relief Gel,Capsule,2024-03-24,2025-01-26,475,Vials,Shelf-C,DISCARDED,MediCare Ltd,26.17,41.32,1018.35,-289,Admin
+BATCH-1852,Cetirizine,Syrup,2024-11-12,2026-12-01,333,Packets,Cold Storage,REJECTED,MediCare Ltd,17.09,50.03,1016.28,385,Store Manager
+BATCH-1853,Pain Relief Gel,Tablet,2023-02-17,2025-04-30,251,Vials,Shelf-C,REJECTED,MediCare Ltd,27.77,39.86,1013.86,-195,Admin
+BATCH-1854,Iron Syrup,Injection,2023-11-24,2024-11-25,190,Vials,Fridge-2,EXPIRED,SunLife Drugs,22.22,52.55,1004.05,-351,Store Manager
+BATCH-1855,Iron Syrup,Tablet,2023-03-07,2024-02-23,338,Bottles,Cold Storage,REJECTED,HealthPlus Pharma,23.78,40.04,1019.51,-627,Admin
+BATCH-1856,Azithromycin,Syrup,2023-07-22,2025-03-25,170,Strips,Shelf-A,CONSUMED,HealthPlus Pharma,27.58,47.65,1013.38,-231,Admin
+BATCH-1857,Pain Relief Gel,Capsule,2024-06-02,2026-07-04,254,Bottles,Shelf-C,CONSUMED,BioPharma India,20.65,47.0,1012.5,235,Store Manager
+BATCH-1858,Insulin,Injection,2024-10-04,2025-10-25,222,Packets,Shelf-B,REJECTED,CureWell Labs,32.86,38.88,1027.64,-17,Admin
+BATCH-1859,Paracetamol,Tablet,2023-10-02,2026-05-21,323,Bottles,Shelf-A,REJECTED,HealthPlus Pharma,27.99,52.81,1030.59,191,Store Manager
+BATCH-1860,Iron Syrup,Syrup,2025-03-06,2027-02-14,326,Vials,Fridge-2,DISCARDED,HealthPlus Pharma,26.12,53.89,1012.47,460,Admin
+BATCH-1861,Vitamin C,Syrup,2023-09-23,2024-11-16,17,Vials,Fridge-1,REJECTED,MediCare Ltd,28.67,60.96,1006.74,-360,Admin
+BATCH-1862,Iron Syrup,Syrup,2024-10-12,2028-01-07,426,Packets,Shelf-C,REJECTED,CureWell Labs,21.04,47.97,1005.0,787,Admin
+BATCH-1863,Azithromycin,Syrup,2023-08-20,2025-01-21,431,Packets,Cold Storage,CONSUMED,CureWell Labs,24.81,62.37,1008.43,-294,Admin
+BATCH-1864,Azithromycin,Syrup,2025-03-27,2026-11-14,144,Bottles,Fridge-2,REJECTED,HealthPlus Pharma,24.87,50.58,1021.48,368,Store Manager
+BATCH-1865,Omeprazole,Capsule,2025-01-28,2025-12-04,250,Bottles,Shelf-C,REJECTED,HealthPlus Pharma,18.26,43.93,1015.11,23,Store Manager
+BATCH-1866,Iron Syrup,Capsule,2023-04-03,2025-09-30,141,Strips,Shelf-A,EXPIRED,MediCare Ltd,28.6,45.08,994.23,-42,Admin
+BATCH-1867,Vitamin C,Syrup,2023-12-30,2025-10-22,320,Strips,Shelf-A,DISCARDED,BioPharma India,26.86,43.65,1001.1,-20,Store Manager
+BATCH-1868,Cetirizine,Capsule,2023-06-08,2025-04-17,77,Strips,Fridge-2,CONSUMED,SunLife Drugs,23.13,48.15,1006.95,-208,Admin
+BATCH-1869,Atorvastatin,Capsule,2024-05-13,2027-08-24,249,Bottles,Shelf-A,DISCARDED,BioPharma India,18.38,58.97,1025.75,651,Store Manager
+BATCH-1870,Cough Syrup,Injection,2024-12-27,2026-09-08,32,Bottles,Fridge-1,DISCARDED,SunLife Drugs,26.95,38.62,1010.99,301,Store Manager
+BATCH-1871,Cetirizine,Injection,2023-08-07,2026-09-29,399,Packets,Fridge-2,DISCARDED,CureWell Labs,24.98,55.99,1019.68,322,Admin
+BATCH-1872,Vitamin C,Capsule,2023-03-05,2024-06-01,294,Vials,Shelf-A,CONSUMED,HealthPlus Pharma,22.8,50.82,1017.57,-528,Admin
+BATCH-1873,Ibuprofen,Syrup,2025-03-20,2027-05-10,143,Bottles,Cold Storage,REJECTED,CureWell Labs,29.37,57.05,1020.89,545,Admin
+BATCH-1874,Metformin,Tablet,2024-01-29,2025-11-24,373,Vials,Fridge-1,REJECTED,MediCare Ltd,25.25,64.1,1017.1,13,Admin
+BATCH-1875,Amoxicillin,Injection,2025-01-20,2026-06-12,454,Packets,Shelf-B,CONSUMED,BioPharma India,22.42,64.03,1019.98,213,Store Manager
+BATCH-1876,Omeprazole,Syrup,2023-09-06,2024-07-06,279,Bottles,Fridge-1,AVAILABLE,HealthPlus Pharma,23.67,45.21,1015.97,-493,Store Manager
+BATCH-1877,Calcium Tablet,Tablet,2024-05-24,2025-04-15,155,Strips,Fridge-1,DISCARDED,BioPharma India,26.39,51.97,1016.11,-210,Admin
+BATCH-1878,Pain Relief Gel,Injection,2024-11-19,2025-10-14,51,Vials,Cold Storage,REJECTED,CureWell Labs,30.1,60.72,1014.91,-28,Store Manager
+BATCH-1879,Omeprazole,Tablet,2024-05-23,2025-05-02,345,Vials,Shelf-C,EXPIRED,HealthPlus Pharma,27.82,39.67,1016.98,-193,Admin
+BATCH-1880,Pain Relief Gel,Tablet,2023-07-06,2025-02-14,175,Strips,Cold Storage,AVAILABLE,BioPharma India,30.43,47.82,1004.52,-270,Store Manager
+BATCH-1881,Amoxicillin,Capsule,2024-08-07,2025-12-02,132,Vials,Shelf-A,AVAILABLE,HealthPlus Pharma,23.04,39.1,1005.15,21,Admin
+BATCH-1882,Azithromycin,Capsule,2024-07-08,2027-02-25,395,Bottles,Shelf-A,DISCARDED,CureWell Labs,23.89,35.94,1013.16,471,Store Manager
+BATCH-1883,Iron Syrup,Injection,2023-05-25,2025-11-27,77,Packets,Cold Storage,AVAILABLE,SunLife Drugs,27.71,40.92,1028.19,16,Admin
+BATCH-1884,Metformin,Capsule,2024-03-24,2026-05-20,147,Vials,Shelf-A,REJECTED,SunLife Drugs,26.53,60.31,1006.42,190,Admin
+BATCH-1885,Azithromycin,Capsule,2025-01-20,2025-12-27,272,Packets,Fridge-1,CONSUMED,HealthPlus Pharma,27.56,39.08,1021.9,46,Store Manager
+BATCH-1886,Atorvastatin,Tablet,2024-07-02,2026-08-20,233,Strips,Fridge-1,DISCARDED,HealthPlus Pharma,25.52,55.53,1001.24,282,Admin
+BATCH-1887,Calcium Tablet,Injection,2024-08-14,2026-11-27,228,Packets,Fridge-2,AVAILABLE,BioPharma India,22.31,55.97,1003.52,381,Admin
+BATCH-1888,Paracetamol,Tablet,2023-11-20,2025-11-24,221,Strips,Fridge-1,EXPIRED,SunLife Drugs,26.39,36.33,1021.48,13,Store Manager
+BATCH-1889,Cetirizine,Tablet,2023-02-28,2025-05-23,18,Strips,Cold Storage,REJECTED,HealthPlus Pharma,21.3,55.52,1019.26,-172,Admin
+BATCH-1890,Pain Relief Gel,Capsule,2025-03-10,2026-03-30,223,Packets,Shelf-C,EXPIRED,CureWell Labs,22.91,55.82,1015.6,139,Store Manager
+BATCH-1891,Omeprazole,Injection,2024-05-11,2027-08-16,424,Bottles,Shelf-B,CONSUMED,MediCare Ltd,23.38,39.91,993.37,643,Store Manager
+BATCH-1892,Pain Relief Gel,Tablet,2024-02-06,2026-06-02,19,Strips,Fridge-1,AVAILABLE,MediCare Ltd,26.05,34.35,1013.95,203,Admin
+BATCH-1893,Calcium Tablet,Capsule,2024-01-10,2026-10-14,217,Vials,Shelf-C,EXPIRED,BioPharma India,24.21,56.79,1009.98,337,Store Manager
+BATCH-1894,Iron Syrup,Capsule,2024-06-20,2025-07-14,74,Bottles,Shelf-A,CONSUMED,MediCare Ltd,24.01,57.32,1016.35,-120,Admin
+BATCH-1895,Iron Syrup,Syrup,2025-03-29,2026-08-25,256,Bottles,Cold Storage,CONSUMED,CureWell Labs,25.95,54.69,997.64,287,Admin
+BATCH-1896,Amoxicillin,Injection,2023-02-27,2025-04-11,85,Vials,Fridge-1,AVAILABLE,MediCare Ltd,27.27,56.12,1002.83,-214,Admin
+BATCH-1897,Cough Syrup,Capsule,2023-12-16,2026-02-05,20,Vials,Fridge-2,CONSUMED,HealthPlus Pharma,24.27,49.61,1011.66,86,Store Manager
+BATCH-1898,Omeprazole,Capsule,2025-03-04,2026-12-05,14,Strips,Cold Storage,REJECTED,CureWell Labs,26.0,64.31,1023.82,389,Store Manager
+BATCH-1899,Iron Syrup,Injection,2025-03-19,2027-05-27,214,Vials,Fridge-2,EXPIRED,BioPharma India,21.06,56.22,1026.29,562,Store Manager
+BATCH-1900,Ibuprofen,Tablet,2023-11-02,2024-09-16,226,Packets,Fridge-2,AVAILABLE,SunLife Drugs,26.16,60.91,1033.12,-421,Store Manager
+BATCH-1901,Metformin,Tablet,2023-12-06,2026-06-30,490,Packets,Fridge-1,REJECTED,MediCare Ltd,28.07,52.49,1023.45,231,Admin
+BATCH-1902,Cetirizine,Syrup,2024-01-01,2025-10-14,234,Bottles,Fridge-2,CONSUMED,BioPharma India,25.43,50.24,1009.49,-28,Store Manager
+BATCH-1903,Omeprazole,Capsule,2024-12-12,2026-08-04,380,Vials,Fridge-1,DISCARDED,CureWell Labs,29.69,41.82,1028.32,266,Admin
+BATCH-1904,Omeprazole,Syrup,2024-07-10,2027-04-13,393,Strips,Cold Storage,REJECTED,HealthPlus Pharma,26.5,36.01,1016.68,518,Admin
+BATCH-1905,Ibuprofen,Syrup,2023-08-14,2025-10-25,61,Vials,Fridge-1,DISCARDED,HealthPlus Pharma,18.7,56.26,1021.85,-17,Admin
+BATCH-1906,Atorvastatin,Tablet,2025-04-07,2027-02-03,461,Packets,Shelf-C,CONSUMED,HealthPlus Pharma,23.22,51.24,1032.54,449,Admin
+BATCH-1907,Insulin,Tablet,2024-05-15,2026-05-25,68,Bottles,Shelf-A,EXPIRED,HealthPlus Pharma,23.48,39.41,1027.82,195,Store Manager
+BATCH-1908,Cetirizine,Injection,2024-04-27,2027-04-19,33,Packets,Shelf-B,EXPIRED,BioPharma India,30.89,50.04,1023.11,524,Admin
+BATCH-1909,Iron Syrup,Tablet,2024-02-02,2027-02-24,244,Strips,Shelf-A,EXPIRED,BioPharma India,29.02,42.58,1008.15,470,Admin
+BATCH-1910,Pain Relief Gel,Tablet,2023-11-23,2025-01-03,95,Strips,Shelf-B,DISCARDED,HealthPlus Pharma,28.69,66.85,1018.63,-312,Store Manager
+BATCH-1911,Iron Syrup,Capsule,2023-03-07,2025-06-02,265,Strips,Shelf-B,DISCARDED,SunLife Drugs,22.36,69.87,1007.69,-162,Admin
+BATCH-1912,Amoxicillin,Syrup,2024-02-01,2026-01-26,403,Strips,Shelf-B,REJECTED,SunLife Drugs,23.99,53.42,1028.54,76,Store Manager
+BATCH-1913,Atorvastatin,Syrup,2025-01-28,2026-08-23,200,Vials,Shelf-C,CONSUMED,HealthPlus Pharma,27.56,54.15,1017.63,285,Store Manager
+BATCH-1914,Insulin,Syrup,2024-12-05,2027-12-31,229,Vials,Fridge-1,REJECTED,BioPharma India,25.13,55.58,987.7,780,Store Manager
+BATCH-1915,Paracetamol,Capsule,2024-11-27,2027-11-20,15,Strips,Shelf-A,DISCARDED,SunLife Drugs,24.11,52.41,1001.49,739,Store Manager
+BATCH-1916,Insulin,Syrup,2024-02-06,2025-02-02,211,Strips,Cold Storage,CONSUMED,BioPharma India,26.16,47.96,1030.55,-282,Admin
+BATCH-1917,Calcium Tablet,Injection,2024-02-21,2026-02-01,463,Packets,Cold Storage,DISCARDED,SunLife Drugs,29.72,45.34,1011.49,82,Admin
+BATCH-1918,Pain Relief Gel,Injection,2023-11-02,2026-05-15,481,Bottles,Cold Storage,REJECTED,CureWell Labs,24.78,45.48,1014.95,185,Admin
+BATCH-1919,Atorvastatin,Capsule,2023-05-12,2025-02-23,464,Vials,Shelf-B,DISCARDED,MediCare Ltd,22.73,38.69,1019.23,-261,Admin
+BATCH-1920,Atorvastatin,Injection,2024-03-22,2027-01-28,378,Bottles,Fridge-2,EXPIRED,SunLife Drugs,26.89,41.96,1021.95,443,Admin
+BATCH-1921,Amoxicillin,Injection,2023-11-09,2025-08-18,397,Bottles,Shelf-A,AVAILABLE,BioPharma India,23.11,52.53,1021.2,-85,Store Manager
+BATCH-1922,Ibuprofen,Injection,2023-04-13,2025-04-14,268,Strips,Cold Storage,AVAILABLE,SunLife Drugs,24.9,54.55,1007.84,-211,Store Manager
+BATCH-1923,Calcium Tablet,Injection,2024-12-20,2025-12-03,397,Strips,Fridge-1,DISCARDED,BioPharma India,24.41,47.94,1005.53,22,Admin
+BATCH-1924,Metformin,Injection,2024-08-27,2027-09-25,391,Bottles,Shelf-C,DISCARDED,SunLife Drugs,24.47,34.51,1008.09,683,Admin
+BATCH-1925,Iron Syrup,Capsule,2023-11-10,2026-09-30,136,Strips,Shelf-C,EXPIRED,BioPharma India,24.15,47.44,1010.59,323,Admin
+BATCH-1926,Pain Relief Gel,Injection,2024-01-16,2025-02-19,85,Vials,Fridge-1,AVAILABLE,MediCare Ltd,24.81,54.79,1021.75,-265,Admin
+BATCH-1927,Azithromycin,Syrup,2023-12-25,2025-05-27,238,Strips,Shelf-C,EXPIRED,CureWell Labs,23.05,37.97,1002.58,-168,Store Manager
+BATCH-1928,Pain Relief Gel,Injection,2023-09-05,2025-11-23,335,Vials,Fridge-1,REJECTED,CureWell Labs,23.54,46.48,1005.3,12,Admin
+BATCH-1929,Cough Syrup,Syrup,2023-12-16,2026-10-09,244,Bottles,Cold Storage,EXPIRED,BioPharma India,21.11,45.44,1014.81,332,Admin
+BATCH-1930,Iron Syrup,Syrup,2024-01-15,2026-03-09,26,Bottles,Fridge-2,DISCARDED,MediCare Ltd,26.79,44.43,1008.87,118,Store Manager
+BATCH-1931,Amoxicillin,Tablet,2024-04-12,2026-09-14,158,Strips,Fridge-2,CONSUMED,MediCare Ltd,22.22,49.69,1004.52,307,Store Manager
+BATCH-1932,Cetirizine,Injection,2024-06-19,2026-02-10,258,Strips,Shelf-B,CONSUMED,BioPharma India,26.72,32.14,1009.4,91,Store Manager
+BATCH-1933,Paracetamol,Injection,2024-07-09,2025-12-11,103,Vials,Shelf-A,AVAILABLE,BioPharma India,25.9,51.84,1039.93,30,Store Manager
+BATCH-1934,Amoxicillin,Tablet,2024-02-23,2026-04-25,303,Packets,Fridge-2,REJECTED,SunLife Drugs,26.05,39.96,1012.05,165,Store Manager
+BATCH-1935,Metformin,Syrup,2023-03-07,2024-05-21,268,Vials,Fridge-1,REJECTED,HealthPlus Pharma,19.67,49.19,1004.67,-539,Store Manager
+BATCH-1936,Amoxicillin,Capsule,2024-03-25,2025-09-14,470,Vials,Shelf-C,EXPIRED,MediCare Ltd,27.75,44.5,1011.83,-58,Store Manager
+BATCH-1937,Iron Syrup,Injection,2023-07-04,2024-07-28,453,Bottles,Cold Storage,AVAILABLE,BioPharma India,23.09,67.39,1009.79,-471,Store Manager
+BATCH-1938,Atorvastatin,Tablet,2023-07-06,2025-11-24,53,Bottles,Fridge-2,EXPIRED,BioPharma India,30.5,58.14,1017.82,13,Admin
+BATCH-1939,Omeprazole,Syrup,2023-03-19,2025-05-14,267,Strips,Shelf-A,EXPIRED,HealthPlus Pharma,26.11,53.94,993.72,-181,Admin
+BATCH-1940,Cetirizine,Syrup,2024-08-17,2027-10-10,371,Vials,Shelf-A,EXPIRED,BioPharma India,24.16,58.45,1012.51,698,Store Manager
+BATCH-1941,Azithromycin,Tablet,2023-12-09,2027-03-05,488,Strips,Shelf-C,REJECTED,HealthPlus Pharma,20.78,49.48,1030.04,479,Store Manager
+BATCH-1942,Paracetamol,Injection,2024-03-30,2025-10-14,56,Strips,Shelf-A,EXPIRED,HealthPlus Pharma,28.74,49.38,1022.51,-28,Store Manager
+BATCH-1943,Cough Syrup,Syrup,2024-08-07,2027-07-29,55,Bottles,Shelf-C,REJECTED,HealthPlus Pharma,23.9,32.96,1003.76,625,Admin
+BATCH-1944,Omeprazole,Injection,2024-10-22,2025-09-14,375,Strips,Shelf-C,REJECTED,MediCare Ltd,29.69,47.26,1010.57,-58,Store Manager
+BATCH-1945,Cough Syrup,Capsule,2024-05-29,2025-12-14,202,Strips,Shelf-A,CONSUMED,HealthPlus Pharma,24.1,69.04,1029.26,33,Admin
+BATCH-1946,Metformin,Capsule,2024-12-29,2026-07-27,41,Packets,Fridge-1,EXPIRED,CureWell Labs,31.66,48.41,1015.96,258,Admin
+BATCH-1947,Metformin,Tablet,2024-03-04,2026-10-08,129,Strips,Shelf-C,EXPIRED,BioPharma India,20.45,64.77,1001.32,331,Admin
+BATCH-1948,Ibuprofen,Syrup,2024-06-18,2026-11-16,218,Vials,Shelf-A,EXPIRED,HealthPlus Pharma,25.65,39.03,1007.11,370,Admin
+BATCH-1949,Vitamin C,Syrup,2023-02-15,2024-08-19,285,Vials,Fridge-2,REJECTED,MediCare Ltd,22.49,43.92,1007.61,-449,Admin
+BATCH-1950,Pain Relief Gel,Capsule,2023-07-30,2025-03-17,344,Bottles,Shelf-A,AVAILABLE,CureWell Labs,23.36,58.33,1001.95,-239,Store Manager
+BATCH-1951,Omeprazole,Injection,2023-05-30,2025-04-18,189,Bottles,Fridge-2,EXPIRED,SunLife Drugs,25.66,62.18,1007.87,-207,Admin
+BATCH-1952,Cough Syrup,Tablet,2024-06-22,2025-07-18,212,Strips,Shelf-B,EXPIRED,SunLife Drugs,22.85,47.69,1024.8,-116,Store Manager
+BATCH-1953,Ibuprofen,Injection,2023-05-28,2025-03-08,335,Packets,Cold Storage,REJECTED,SunLife Drugs,25.58,44.69,1017.84,-248,Admin
+BATCH-1954,Calcium Tablet,Injection,2024-05-11,2025-10-08,245,Packets,Shelf-A,CONSUMED,MediCare Ltd,21.69,56.81,1017.09,-34,Store Manager
+BATCH-1955,Paracetamol,Tablet,2023-06-07,2024-09-26,221,Vials,Fridge-1,EXPIRED,MediCare Ltd,24.08,41.61,1004.13,-411,Admin
+BATCH-1956,Atorvastatin,Tablet,2023-06-08,2025-07-02,354,Strips,Shelf-C,REJECTED,BioPharma India,26.6,62.29,1006.63,-132,Store Manager
+BATCH-1957,Azithromycin,Syrup,2023-03-01,2026-04-05,366,Strips,Shelf-A,REJECTED,SunLife Drugs,26.38,29.13,1007.15,145,Admin
+BATCH-1958,Metformin,Tablet,2024-09-11,2027-08-07,20,Packets,Cold Storage,DISCARDED,HealthPlus Pharma,24.91,40.9,1003.63,634,Admin
+BATCH-1959,Pain Relief Gel,Injection,2023-04-21,2024-09-28,129,Vials,Shelf-C,AVAILABLE,SunLife Drugs,23.0,52.92,1011.13,-409,Store Manager
+BATCH-1960,Iron Syrup,Syrup,2025-04-18,2026-08-31,430,Vials,Shelf-A,DISCARDED,BioPharma India,18.29,28.79,1006.93,293,Store Manager
+BATCH-1961,Cough Syrup,Syrup,2023-06-20,2026-05-11,299,Bottles,Shelf-A,EXPIRED,HealthPlus Pharma,26.37,22.52,1008.0,181,Admin
+BATCH-1962,Cough Syrup,Injection,2023-09-20,2026-12-09,126,Packets,Shelf-B,AVAILABLE,BioPharma India,23.42,63.88,1009.15,393,Store Manager
+BATCH-1963,Calcium Tablet,Capsule,2025-04-23,2027-04-30,338,Strips,Shelf-C,REJECTED,CureWell Labs,26.15,51.41,991.69,535,Store Manager
+BATCH-1964,Amoxicillin,Capsule,2023-12-05,2025-10-05,274,Strips,Cold Storage,CONSUMED,MediCare Ltd,27.3,52.15,1018.08,-37,Store Manager
+BATCH-1965,Azithromycin,Capsule,2024-06-06,2025-04-07,210,Bottles,Shelf-C,AVAILABLE,BioPharma India,36.78,29.16,1030.25,-218,Admin
+BATCH-1966,Iron Syrup,Syrup,2023-05-20,2025-05-22,500,Strips,Shelf-B,CONSUMED,HealthPlus Pharma,24.14,52.87,1012.54,-173,Store Manager
+BATCH-1967,Cetirizine,Tablet,2023-07-24,2026-02-18,59,Strips,Fridge-1,REJECTED,MediCare Ltd,23.73,44.3,1016.3,99,Store Manager
+BATCH-1968,Pain Relief Gel,Injection,2024-08-15,2025-09-29,252,Bottles,Shelf-C,AVAILABLE,SunLife Drugs,20.45,57.51,1008.84,-43,Admin
+BATCH-1969,Amoxicillin,Capsule,2023-03-05,2024-04-05,330,Vials,Fridge-2,AVAILABLE,MediCare Ltd,21.61,45.5,1025.57,-585,Admin
+BATCH-1970,Paracetamol,Capsule,2024-06-09,2027-08-21,365,Strips,Shelf-B,AVAILABLE,CureWell Labs,23.39,53.58,1005.69,648,Admin
+BATCH-1971,Cetirizine,Capsule,2025-02-17,2026-03-28,356,Strips,Fridge-2,AVAILABLE,SunLife Drugs,27.27,56.86,1031.49,137,Store Manager
+BATCH-1972,Azithromycin,Tablet,2023-08-02,2026-07-07,220,Bottles,Fridge-2,EXPIRED,MediCare Ltd,24.47,56.69,1013.98,238,Store Manager
+BATCH-1973,Azithromycin,Capsule,2024-02-12,2026-09-04,327,Strips,Shelf-C,AVAILABLE,CureWell Labs,28.89,42.81,1020.45,297,Store Manager
+BATCH-1974,Omeprazole,Syrup,2025-01-05,2026-02-14,16,Strips,Fridge-2,CONSUMED,BioPharma India,24.42,49.36,1013.92,95,Admin
+BATCH-1975,Calcium Tablet,Injection,2024-04-27,2026-04-28,256,Vials,Shelf-B,CONSUMED,HealthPlus Pharma,25.76,48.84,1015.15,168,Admin
+BATCH-1976,Paracetamol,Syrup,2024-06-10,2026-11-25,233,Packets,Shelf-C,EXPIRED,BioPharma India,29.73,59.85,1021.69,379,Admin
+BATCH-1977,Cough Syrup,Capsule,2024-06-13,2026-12-17,185,Packets,Shelf-C,AVAILABLE,BioPharma India,23.63,41.11,1022.55,401,Admin
+BATCH-1978,Paracetamol,Syrup,2023-11-23,2027-01-04,437,Strips,Fridge-1,DISCARDED,HealthPlus Pharma,27.63,64.73,1006.96,419,Admin
+BATCH-1979,Calcium Tablet,Syrup,2025-02-14,2026-11-25,106,Vials,Cold Storage,REJECTED,BioPharma India,24.31,33.61,1009.08,379,Store Manager
+BATCH-1980,Pain Relief Gel,Injection,2023-08-04,2025-04-01,224,Packets,Shelf-B,AVAILABLE,CureWell Labs,27.99,45.34,1019.4,-224,Admin
+BATCH-1981,Metformin,Syrup,2025-04-22,2027-12-02,124,Bottles,Fridge-1,EXPIRED,HealthPlus Pharma,24.43,53.24,1001.52,751,Admin
+BATCH-1982,Metformin,Injection,2023-03-30,2025-02-11,115,Vials,Shelf-B,AVAILABLE,SunLife Drugs,25.26,20.09,1011.13,-273,Admin
+BATCH-1983,Amoxicillin,Injection,2025-03-26,2027-08-11,68,Bottles,Shelf-C,REJECTED,HealthPlus Pharma,20.11,62.06,1020.77,638,Store Manager
+BATCH-1984,Paracetamol,Tablet,2024-10-04,2026-02-18,155,Bottles,Shelf-B,DISCARDED,HealthPlus Pharma,26.4,65.21,1003.51,99,Store Manager
+BATCH-1985,Pain Relief Gel,Syrup,2024-10-25,2026-03-09,21,Bottles,Shelf-C,AVAILABLE,MediCare Ltd,30.24,59.32,1010.63,118,Admin
+BATCH-1986,Azithromycin,Tablet,2024-05-14,2025-10-11,166,Vials,Shelf-B,DISCARDED,SunLife Drugs,28.41,38.94,1004.75,-31,Admin
+BATCH-1987,Atorvastatin,Capsule,2023-04-28,2024-04-28,70,Bottles,Shelf-B,CONSUMED,HealthPlus Pharma,23.17,44.71,1002.43,-562,Store Manager
+BATCH-1988,Iron Syrup,Injection,2024-06-04,2026-12-04,229,Bottles,Shelf-A,EXPIRED,BioPharma India,28.67,47.41,1016.53,388,Admin
+BATCH-1989,Pain Relief Gel,Injection,2024-11-24,2026-08-21,136,Strips,Cold Storage,DISCARDED,HealthPlus Pharma,23.29,31.79,1015.7,283,Store Manager
+BATCH-1990,Ibuprofen,Tablet,2023-12-31,2027-01-13,349,Strips,Shelf-B,EXPIRED,CureWell Labs,19.26,49.31,999.32,428,Store Manager
+BATCH-1991,Metformin,Capsule,2024-10-24,2026-07-15,374,Packets,Fridge-2,REJECTED,CureWell Labs,30.96,59.11,1014.06,246,Store Manager
+BATCH-1992,Cetirizine,Capsule,2023-07-12,2026-07-25,308,Strips,Shelf-B,CONSUMED,HealthPlus Pharma,28.79,41.54,1018.43,256,Store Manager
+BATCH-1993,Pain Relief Gel,Syrup,2024-03-16,2025-08-21,166,Vials,Fridge-1,EXPIRED,HealthPlus Pharma,25.6,52.64,1025.72,-82,Store Manager
+BATCH-1994,Cetirizine,Tablet,2024-12-09,2027-11-13,53,Packets,Fridge-1,EXPIRED,SunLife Drugs,27.2,52.89,996.45,732,Admin
+BATCH-1995,Omeprazole,Tablet,2024-01-05,2026-04-08,328,Packets,Fridge-1,REJECTED,CureWell Labs,22.12,48.77,1013.93,148,Store Manager
+BATCH-1996,Azithromycin,Injection,2023-12-03,2025-08-18,149,Vials,Shelf-A,CONSUMED,CureWell Labs,21.61,74.12,1028.16,-85,Admin
+BATCH-1997,Cetirizine,Tablet,2024-04-23,2025-05-12,160,Strips,Shelf-C,CONSUMED,MediCare Ltd,26.81,50.72,1010.88,-183,Admin
+BATCH-1998,Amoxicillin,Injection,2025-03-17,2027-07-24,112,Packets,Shelf-B,DISCARDED,SunLife Drugs,22.14,50.77,1015.58,620,Store Manager
+BATCH-1999,Iron Syrup,Injection,2024-10-12,2027-07-31,319,Bottles,Cold Storage,EXPIRED,SunLife Drugs,21.27,53.34,1011.45,627,Admin

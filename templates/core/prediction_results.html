@@ -1,0 +1,104 @@
+{% extends 'core/base.html' %}
+{% block title %}Health Prediction Results - PharmaShield{% endblock %}
+
+{% block content %}
+<div class="max-w-3xl mx-auto mt-10 bg-white shadow-2xl rounded-2xl p-8 transition-transform duration-300 hover:scale-[1.01]">
+    <h1 class="text-3xl font-bold text-center mb-4 text-green-700">
+        🩺 Health Risk Assessment Report
+    </h1>
+    <p class="text-center text-slate-600 mb-6">
+        Here’s your personalized AI-powered health forecast.
+    </p>
+
+    <!-- Overall Risk -->
+    <div class="bg-green-50 p-6 rounded-xl text-center mb-6 border border-green-100 shadow-sm">
+        <h2 class="text-2xl font-semibold text-green-800 mb-2">
+            Your Health Risk Level
+        </h2>
+        <p class="text-5xl font-extrabold mt-2 
+            {% if overall_risk == 'Low' %}text-green-600
+            {% elif overall_risk == 'Moderate' %}text-yellow-600
+            {% elif overall_risk == 'High' %}text-orange-600
+            {% else %}text-red-600{% endif %}">
+            {{ overall_risk }}
+        </p>
+        <p class="mt-3 text-slate-700 font-medium">
+            Confidence Level: <span class="font-semibold">{{ confidence_level }}%</span>
+        </p>
+    </div>
+
+    <!-- Risk Probability -->
+    <div class="mt-8">
+        <h3 class="text-xl font-bold text-slate-900 mb-3">📊 Risk Probability Distribution</h3>
+        <div class="space-y-3">
+            <div>
+                <div class="flex justify-between mb-1">
+                    <span class="font-medium">Low Risk</span>
+                    <span>{{ risk_distribution.Low|default:"0" }}%</span>
+                </div>
+                <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                    <div class="bg-green-500 h-3 rounded-full transition-all duration-700"
+                         style="width: {{ risk_distribution.Low|default:'0' }}%"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex justify-between mb-1 mt-2">
+                    <span class="font-medium">Moderate Risk</span>
+                    <span>{{ risk_distribution.Moderate|default:"0" }}%</span>
+                </div>
+                <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                    <div class="bg-yellow-500 h-3 rounded-full transition-all duration-700"
+                         style="width: {{ risk_distribution.Moderate|default:'0' }}%"></div>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex justify-between mb-1 mt-2">
+                    <span class="font-medium">High Risk</span>
+                    <span>{{ risk_distribution.High|default:"0" }}%</span>
+                </div>
+                <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                    <div class="bg-orange-500 h-3 rounded-full transition-all duration-700"
+                         style="width: {{ risk_distribution.High|default:'0' }}%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recommendations -->
+    <div class="mt-10">
+        <h3 class="text-xl font-bold text-slate-900 mb-4">💡 Personalized Health Recommendations</h3>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 leading-relaxed">
+            {% for tip in recommendations %}
+                <li>{{ tip }}</li>
+            {% empty %}
+                <li class="text-slate-500 italic">No personalized recommendations available.</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="mt-10 flex justify-center gap-4">
+        <a href="{% url 'download_or_email_report' 'download' %}" 
+           class="px-6 py-3 bg-green-600 text-white rounded-lg shadow hover:bg-green-700 hover:shadow-lg transition">
+            📥 Download Report
+        </a>
+        <a href="{% url 'download_or_email_report' 'email' %}" 
+           class="px-6 py-3 bg-green-600 text-white rounded-lg shadow hover:bg-green-700 hover:shadow-lg transition">
+            📧 Email Report
+        </a>
+    </div>
+
+    <p class="text-center mt-5 text-slate-600 text-sm">
+        Report will be sent to: <span class="font-medium">{{ user_email }}</span>
+    </p>
+
+    <div class="text-center mt-8">
+        <a href="{% url 'dashboard' %}" 
+           class="text-green-600 hover:underline hover:text-green-800 transition">
+            ← Back to Dashboard
+        </a>
+    </div>
+</div>
+{% endblock %}
